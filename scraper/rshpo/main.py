@@ -12,7 +12,7 @@ import os
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import classify, feeds, gencat, parse, telegram
+from . import classify, feeds, gencat, oficines, parse, telegram
 from .fetch import BASE, Fetcher
 
 NEWS_LIST = BASE + "/registre/noticias/03_noticias.jsp"
@@ -85,7 +85,8 @@ def update_news(f: Fetcher, prev: list[dict], finder, max_pages: int) -> tuple[l
         events.append(
             event(
                 "anunci_nou", str(item["id"]), item["titol"], data=item["data"], url=doc_url,
-                municipi=item["municipi"], regim=item["regim"], text=item["cos"] or None,
+                municipi=item["municipi"], regim=item["regim"], modalitat=item.get("modalitat"),
+                text=item["cos"] or None,
             )
         )
     # Tornem a classificar tot l'històric: així les millores del classificador s'hi apliquen.
@@ -107,24 +108,27 @@ def update_procedures(f: Fetcher, prev: list[dict]) -> tuple[list[dict], list[di
             p["ambit"] = amb["ambit"]
             p["id"] = proc_id(amb["ambit"], p)
             p["url"] = f"{SORTEOS}?&ambito={amb['ambit']}"
+            tip = " ".join(p.get("tipologia") or [])
+            p["modalitat"] = classify.modalitat(tip)
+            p["qualificacio"] = classify.qualificacio(tip)
             before = old.get(p["id"])
             p["detectat"] = before.get("detectat", now()) if before else now()
             current[p["id"]] = p
             label = f"{p.get('municipi', '')} · {p['titol']}"
             regim = ", ".join(p.get("tipologia") or []) or None
+            common = {"url": p["url"], "municipi": p.get("municipi"), "proc": p["id"], "modalitat": p["modalitat"]}
             if not before:
                 if p["estat"] == "actiu":
-                    events.append(event("procediment_nou", p["id"], label, url=p["url"], municipi=p.get("municipi"),
-                                        regim=regim, text=_terminis(p)))
+                    events.append(event("procediment_nou", p["id"], label, regim=regim, text=_terminis(p), **common))
                 continue
             if before.get("estat") == "actiu" and p["estat"] == "tancat":
-                events.append(event("procediment_tancat", p["id"], label, url=p["url"], municipi=p.get("municipi")))
+                events.append(event("procediment_tancat", p["id"], label, **common))
             old_urls = {u["url"] for u in _all_links(before)}
             for doc in _all_links(p):
                 if doc["url"] not in old_urls:
                     events.append(event("document_nou", f"{p['id']}:{hashlib.sha1(doc['url'].encode()).hexdigest()[:8]}",
-                                        label, url=doc["url"], municipi=p.get("municipi"),
-                                        text=f"Nou document: {doc.get('nom', 'document')}"))
+                                        label, text=f"Nou document: {doc.get('nom', 'document')}",
+                                        **dict(common, url=doc["url"])))
     # Els procediments que ja no surten a cap pàgina es mantenen com a "retirat".
     for pid, p in old.items():
         if pid not in current:
@@ -218,8 +222,27 @@ def write_feeds(feeds_dir: Path, events: list[dict], site_url: str) -> None:
         )
 
 
+OVERRIDES = Path(__file__).resolve().parent.parent / "oficines_locals.json"
+
+
+def update_oficines(f: Fetcher | None, data_dir: Path) -> int:
+    """Descarrega (si f no és None) i fusiona les oficines amb les correccions locals."""
+    raw_path = data_dir / "oficines_oficial.json"
+    if f is not None:
+        raw = oficines.scrape(f)
+        if len(raw) > 900:  # Només desem una descàrrega completa.
+            save(raw_path, raw)
+    raw = load(raw_path, {})
+    if not raw:
+        return 0
+    merged = oficines.apply_overrides(json.loads(json.dumps(raw)), OVERRIDES)
+    save(data_dir / "oficines.json", merged)
+    return len(merged)
+
+
 def run(data_dir: Path, feeds_dir: Path, max_pages: int, site_url: str, notify: bool) -> dict:
     f = Fetcher(delay=float(os.environ.get("RSHPO_DELAY", "1.5")))
+    update_oficines(None, data_dir)
     prev_news = load(data_dir / "anuncis.json", [])
     prev_procs = load(data_dir / "procediments.json", [])
     prev_gencat = load(data_dir / "generalitat.json", {})
@@ -274,7 +297,13 @@ def main() -> None:
                     help="Pàgines d'anuncis a llegir com a màxim (5 anuncis per pàgina)")
     ap.add_argument("--site-url", default=os.environ.get("RSHPO_SITE_URL", "https://example.org/rshpo"))
     ap.add_argument("--no-notify", action="store_true")
+    ap.add_argument("--oficines", action="store_true",
+                    help="Torna a descarregar el directori d'oficines (≈950 peticions; un cop al mes n'hi ha prou)")
     args = ap.parse_args()
+    if args.oficines:
+        n = update_oficines(Fetcher(delay=float(os.environ.get("RSHPO_DELAY", "1.0"))), args.data)
+        print(json.dumps({"oficines_municipis": n}))
+        return
     meta = run(args.data, args.feeds, args.max_pages, args.site_url, notify=not args.no_notify)
     print(json.dumps(meta, ensure_ascii=False))
 

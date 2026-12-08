@@ -10,7 +10,11 @@
   "tipus": "anul·lacio",
   "regim": null,
   "habitatges": null,
-  "municipi": "Badalona"
+  "municipi": "Badalona",
+  "modalitat": null,
+  "qualificacio": null,
+  "promotor": "TITAN ACTIVOS",
+  "tipus_promotor": "privat"
  },
  {
   "id": 11122,
@@ -28,7 +32,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": null,
-  "municipi": "Montgat"
+  "municipi": "Montgat",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "Habitatge Metròpolis Barcelona, S.A",
+  "tipus_promotor": "public"
  },
  {
   "id": 11102,
@@ -46,7 +54,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 48,
-  "municipi": "Girona"
+  "municipi": "Girona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 11083,
@@ -59,7 +71,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Llinars del Vallès"
+  "municipi": "Llinars del Vallès",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "URBELAN PROYECTOS E INVERSIONES, SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 11082,
@@ -72,7 +88,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Llinars del Vallès"
+  "municipi": "Llinars del Vallès",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "URBELAN PROYECTOS E INVERSIONES, SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 11062,
@@ -85,7 +105,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Salou"
+  "municipi": "Salou",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "GR HOMES INVERSIONES",
+  "tipus_promotor": "privat"
  },
  {
   "id": 11042,
@@ -103,7 +127,11 @@
   "tipus": "anul·lacio",
   "regim": "lloguer",
   "habitatges": 52,
-  "municipi": "Palau-solità i Plegamans"
+  "municipi": "Palau-solità i Plegamans",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 11023,
@@ -116,7 +144,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Alella"
+  "municipi": "Alella",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "2AE INBAR MARESME S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 11003,
@@ -134,7 +166,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 66,
-  "municipi": "Mataró"
+  "municipi": "Mataró",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10982,
@@ -152,7 +188,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 7,
-  "municipi": "Badalona"
+  "municipi": "Badalona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "REALIA BUSINESS, S.A",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10963,
@@ -165,7 +205,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Pallejà"
+  "municipi": "Pallejà",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "WAY HOUSE S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10943,
@@ -183,7 +227,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 52,
-  "municipi": "Palau-solità i Plegamans"
+  "municipi": "Palau-solità i Plegamans",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10923,
@@ -201,7 +249,11 @@
   "tipus": "inici",
   "regim": "dret de superfície",
   "habitatges": 51,
-  "municipi": "Terrassa"
+  "municipi": "Terrassa",
+  "modalitat": "dret_superficie",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10903,
@@ -214,7 +266,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Tossa de Mar"
+  "municipi": "Tossa de Mar",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "TURISSA HABITATGES, SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10882,
@@ -227,7 +283,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Vilallonga del Camp"
+  "municipi": "Vilallonga del Camp",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "WHITE AND YOU SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10864,
@@ -240,7 +300,11 @@
   "tipus": "anul·lacio",
   "regim": null,
   "habitatges": null,
-  "municipi": "Mataró"
+  "municipi": "Mataró",
+  "modalitat": null,
+  "qualificacio": null,
+  "promotor": "ELORA VALLES, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10863,
@@ -253,7 +317,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Vilafranca del Penedès"
+  "municipi": "Vilafranca del Penedès",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "LANDCOMPANY 2020, SLU",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10822,
@@ -266,7 +334,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Mataró"
+  "municipi": "Mataró",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "PROMIMAT 2020 S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10789,
@@ -284,7 +356,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 36,
-  "municipi": "Santa Susanna"
+  "municipi": "Santa Susanna",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10787,
@@ -302,7 +378,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 20,
-  "municipi": "Gironella"
+  "municipi": "Gironella",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10785,
@@ -320,7 +400,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": null,
-  "municipi": "Montgat"
+  "municipi": "Montgat",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "HABITATGE METRÒPOLIS BARCELONA, S.A",
+  "tipus_promotor": "public"
  },
  {
   "id": 10782,
@@ -338,7 +422,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 72,
-  "municipi": "El Prat de Llobregat"
+  "municipi": "El Prat de Llobregat",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "PRAT ESPAIS SLU",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10762,
@@ -356,7 +444,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": null,
-  "municipi": "Molins de Rei"
+  "municipi": "Molins de Rei",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "l'IMPSOL",
+  "tipus_promotor": "public"
  },
  {
   "id": 10743,
@@ -374,7 +466,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 80,
-  "municipi": "Sant Joan Despí"
+  "municipi": "Sant Joan Despí",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10723,
@@ -392,7 +488,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 132,
-  "municipi": "Reus"
+  "municipi": "Reus",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10703,
@@ -410,7 +510,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 106,
-  "municipi": "Terrassa"
+  "municipi": "Terrassa",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10683,
@@ -428,7 +532,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 6,
-  "municipi": "Montgat"
+  "municipi": "Montgat",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "CEVASA Proyectos Inmobiliarios, S.L.U",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10663,
@@ -446,7 +554,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 3,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "FICTION STUDIO, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10645,
@@ -464,7 +576,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": null,
-  "municipi": "Tàrrega"
+  "municipi": "Tàrrega",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "l'Ajuntament",
+  "tipus_promotor": "public"
  },
  {
   "id": 10643,
@@ -482,7 +598,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 2,
-  "municipi": "Sabadell"
+  "municipi": "Sabadell",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "JOSEP PONS CALLEJO",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10624,
@@ -500,7 +620,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": null,
-  "municipi": "La Garriga"
+  "municipi": "La Garriga",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10623,
@@ -518,7 +642,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": null,
-  "municipi": "La Garriga"
+  "municipi": "La Garriga",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10603,
@@ -531,7 +659,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Badalona"
+  "municipi": "Badalona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "Realia Bussines, S.A",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10587,
@@ -544,7 +676,11 @@
   "tipus": "anul·lacio",
   "regim": "venda",
   "habitatges": 3,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "FICTION STUDIO SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10584,
@@ -562,7 +698,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 25,
-  "municipi": "Terrassa"
+  "municipi": "Terrassa",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "PROMOCIONES HABITAT, S.A.U",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10583,
@@ -580,7 +720,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 96,
-  "municipi": "Arenys de Mar"
+  "municipi": "Arenys de Mar",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "METROVACESA, S.A",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10563,
@@ -593,7 +737,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Montgat"
+  "municipi": "Montgat",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "CEVASA PROYECTOS INMOBILIARIOS, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10542,
@@ -606,7 +754,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Mataró"
+  "municipi": "Mataró",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ELORA VALLÈS, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10523,
@@ -624,7 +776,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 120,
-  "municipi": "Viladecans"
+  "municipi": "Viladecans",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "l'IMPSOL",
+  "tipus_promotor": "public"
  },
  {
   "id": 10505,
@@ -637,7 +793,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Badalona"
+  "municipi": "Badalona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "TITAN ACTIVOS INMOBILIARIOS, S.L.U",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10503,
@@ -655,7 +815,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 110,
-  "municipi": "Calafell"
+  "municipi": "Calafell",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10366,
@@ -673,7 +837,11 @@
   "tipus": "anul·lacio",
   "regim": "lloguer",
   "habitatges": 19,
-  "municipi": "Martorell"
+  "municipi": "Martorell",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10364,
@@ -691,7 +859,11 @@
   "tipus": "anul·lacio",
   "regim": "lloguer",
   "habitatges": 9,
-  "municipi": "Martorell"
+  "municipi": "Martorell",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10483,
@@ -709,7 +881,11 @@
   "tipus": "anul·lacio",
   "regim": "lloguer",
   "habitatges": 28,
-  "municipi": "Olesa de Montserrat"
+  "municipi": "Olesa de Montserrat",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10463,
@@ -722,7 +898,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": 2,
-  "municipi": "Sabadell"
+  "municipi": "Sabadell",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "JOSEP PONS CALLEJO",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10443,
@@ -740,7 +920,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 28,
-  "municipi": "Olesa de Montserrat"
+  "municipi": "Olesa de Montserrat",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10422,
@@ -758,7 +942,11 @@
   "tipus": "anul·lacio",
   "regim": "lloguer",
   "habitatges": 35,
-  "municipi": "Montmeló"
+  "municipi": "Montmeló",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "la Fundació Privada Salas",
+  "tipus_promotor": "social"
  },
  {
   "id": 10404,
@@ -776,7 +964,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 24,
-  "municipi": "Sant Pere de Ribes"
+  "municipi": "Sant Pere de Ribes",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10402,
@@ -794,7 +986,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 42,
-  "municipi": "Sant Pere de Ribes"
+  "municipi": "Sant Pere de Ribes",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10387,
@@ -807,7 +1003,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Terrassa"
+  "municipi": "Terrassa",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "PROMOCIONES HABITAT S.A",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10384,
@@ -820,7 +1020,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Arenys de Mar"
+  "municipi": "Arenys de Mar",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "METROVACESA S.A",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10382,
@@ -833,7 +1037,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": 3,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "FICTION STUDIO SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10367,
@@ -851,7 +1059,11 @@
   "tipus": "anul·lacio",
   "regim": "lloguer",
   "habitatges": 19,
-  "municipi": "Martorell"
+  "municipi": "Martorell",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10365,
@@ -869,7 +1081,11 @@
   "tipus": "anul·lacio",
   "regim": "lloguer",
   "habitatges": 9,
-  "municipi": "Martorell"
+  "municipi": "Martorell",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10362,
@@ -887,7 +1103,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 36,
-  "municipi": "Vilafranca del Penedès"
+  "municipi": "Vilafranca del Penedès",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10345,
@@ -905,7 +1125,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 19,
-  "municipi": "Martorell"
+  "municipi": "Martorell",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10344,
@@ -923,7 +1147,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 9,
-  "municipi": "Martorell"
+  "municipi": "Martorell",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10343,
@@ -941,7 +1169,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 192,
-  "municipi": "Tarragona"
+  "municipi": "Tarragona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10323,
@@ -959,7 +1191,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 2,
-  "municipi": "Montcada I Reixac"
+  "municipi": "Montcada I Reixac",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "Marmara Masters, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10304,
@@ -977,7 +1213,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 8,
-  "municipi": "Badalona"
+  "municipi": "Badalona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10303,
@@ -995,7 +1235,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Montmeló"
+  "municipi": "Montmeló",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "CASA X CASA 1980 S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10282,
@@ -1013,7 +1257,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 4,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "TAMUZ INVESTMENTS 5783, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10262,
@@ -1031,7 +1279,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 38,
-  "municipi": "Montmeló"
+  "municipi": "Montmeló",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "la Fundació Privada Salas",
+  "tipus_promotor": "social"
  },
  {
   "id": 10242,
@@ -1049,7 +1301,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 10,
-  "municipi": "Sant Boi de Llobregat"
+  "municipi": "Sant Boi de Llobregat",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10222,
@@ -1067,7 +1323,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 31,
-  "municipi": "Terrassa"
+  "municipi": "Terrassa",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "METROVACESA, S.A",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10202,
@@ -1085,7 +1345,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 50,
-  "municipi": "Arenys de Mar"
+  "municipi": "Arenys de Mar",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10182,
@@ -1103,7 +1367,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 135,
-  "municipi": "El Prat de Llobregat"
+  "municipi": "El Prat de Llobregat",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 10162,
@@ -1116,7 +1384,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": 4,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "TAMUZ INVESTMENTS 5783, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10142,
@@ -1134,7 +1406,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 7,
-  "municipi": "Martorell"
+  "municipi": "Martorell",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ESPAI LA SINIA SETBE, SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10122,
@@ -1147,7 +1423,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": 2,
-  "municipi": "Montcada I Reixac"
+  "municipi": "Montcada I Reixac",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "MARMARA MASTER, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10103,
@@ -1165,7 +1445,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 8,
-  "municipi": "Sant Joan Despí"
+  "municipi": "Sant Joan Despí",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "MIMA INDUSTRIAL LLOBREGAT, SRL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10102,
@@ -1183,7 +1467,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 42,
-  "municipi": "Sant Boi de Llobregat"
+  "municipi": "Sant Boi de Llobregat",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "l'IMPSOL",
+  "tipus_promotor": "public"
  },
  {
   "id": 10082,
@@ -1196,7 +1484,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Montmeló"
+  "municipi": "Montmeló",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "CASA X CASA 1980 S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10042,
@@ -1214,7 +1506,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 3,
-  "municipi": "Parets del Vallès"
+  "municipi": "Parets del Vallès",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "CASAS NUEVAS LOW COST, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10062,
@@ -1232,7 +1528,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 3,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "REALTOR GESTION, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10023,
@@ -1250,7 +1550,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 3,
-  "municipi": "Pineda de Mar"
+  "municipi": "Pineda de Mar",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ARQURA HOMES FAB",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10022,
@@ -1268,7 +1572,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 4,
-  "municipi": "Mataró"
+  "municipi": "Mataró",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "MARESME PARK 2000, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 10002,
@@ -1286,7 +1594,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 79,
-  "municipi": "Lleida"
+  "municipi": "Lleida",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9982,
@@ -1304,7 +1616,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Mataró"
+  "municipi": "Mataró",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "PLAINVILLE INVEST S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9963,
@@ -1322,7 +1638,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Vallromanes"
+  "municipi": "Vallromanes",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "RESIDENCIAL FORUM MAR S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9962,
@@ -1340,7 +1660,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": null,
-  "municipi": "Esplugues de Llobregat"
+  "municipi": "Esplugues de Llobregat",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9942,
@@ -1353,7 +1677,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Terrassa"
+  "municipi": "Terrassa",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "METROVACESA S.A",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9922,
@@ -1371,7 +1699,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 36,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9884,
@@ -1389,7 +1721,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 32,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ACCIONA INMOBILIARIA SLU",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9883,
@@ -1407,7 +1743,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 47,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ACCIONA INMOBILIARIA SLU",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9882,
@@ -1425,7 +1765,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 8,
-  "municipi": "Sant Andreu de Llavaneres"
+  "municipi": "Sant Andreu de Llavaneres",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9862,
@@ -1438,7 +1782,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Martorell"
+  "municipi": "Martorell",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ESPAI LA SINIA SETBE, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9842,
@@ -1451,7 +1799,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Sant Joan Despí"
+  "municipi": "Sant Joan Despí",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "MIMA INDUSTRIAL LLOBREGAT, SRL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9822,
@@ -1464,7 +1816,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Parets del Vallès"
+  "municipi": "Parets del Vallès",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "CASAS NUEVAS LOW COST, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9802,
@@ -1482,7 +1838,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 6,
-  "municipi": "El Port de la Selva"
+  "municipi": "El Port de la Selva",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9783,
@@ -1495,7 +1855,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Mataró"
+  "municipi": "Mataró",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "MARESME PARK 2000 S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9782,
@@ -1508,7 +1872,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Pineda de Mar"
+  "municipi": "Pineda de Mar",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ARQURA HOMES FAB",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9763,
@@ -1521,7 +1889,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Vallromanes"
+  "municipi": "Vallromanes",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "RESIDENCIAL FORUM MAR, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9762,
@@ -1539,7 +1911,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 4,
-  "municipi": "Badalona"
+  "municipi": "Badalona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "MPH EUROPE INVESTMENTS, SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9742,
@@ -1557,7 +1933,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 24,
-  "municipi": "Sant Quirze del Vallès"
+  "municipi": "Sant Quirze del Vallès",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "FATEBO ITG, SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9723,
@@ -1575,7 +1955,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 76,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9722,
@@ -1593,7 +1977,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 30,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9702,
@@ -1611,7 +1999,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 4,
-  "municipi": "Cabrera de Mar"
+  "municipi": "Cabrera de Mar",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "CABRERA SUSTAINABLE DEVELOPMENT S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9682,
@@ -1629,7 +2021,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 4,
-  "municipi": "Sant Joan Despí"
+  "municipi": "Sant Joan Despí",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "PROMARBE INVERSIONES, S. L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9663,
@@ -1647,7 +2043,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 110,
-  "municipi": "Sant Boi de Llobregat"
+  "municipi": "Sant Boi de Llobregat",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "Habitatge Metròpolis Barcelona, S.A",
+  "tipus_promotor": "public"
  },
  {
   "id": 9662,
@@ -1665,7 +2065,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 3,
-  "municipi": "Aiguafreda"
+  "municipi": "Aiguafreda",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9622,
@@ -1678,7 +2082,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ACCIONA INMOBILIARIA SLU",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9602,
@@ -1696,7 +2104,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 17,
-  "municipi": "Granollers"
+  "municipi": "Granollers",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9582,
@@ -1714,7 +2126,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 3,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "SOCIETAT DE ARRENDAMENTS 2007 NN, S.L.U",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9562,
@@ -1732,7 +2148,11 @@
   "tipus": "inici",
   "regim": "dret de superfície",
   "habitatges": 11,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "dret_superficie",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9502,
@@ -1750,7 +2170,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 15,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9482,
@@ -1763,7 +2187,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Sant Quirze del Vallès"
+  "municipi": "Sant Quirze del Vallès",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "FATEBO ITG S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9462,
@@ -1781,7 +2209,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 46,
-  "municipi": "Malgrat de Mar"
+  "municipi": "Malgrat de Mar",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "VISOREN, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9442,
@@ -1799,7 +2231,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 19,
-  "municipi": "Sant Feliu de Llobregat"
+  "municipi": "Sant Feliu de Llobregat",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9422,
@@ -1817,7 +2253,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 40,
-  "municipi": "Sant Boi de Llobregat"
+  "municipi": "Sant Boi de Llobregat",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9403,
@@ -1830,7 +2270,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Sant Joan Despí"
+  "municipi": "Sant Joan Despí",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "PROMARBE INVERSIONES, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9382,
@@ -1843,7 +2287,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Cabrera de Mar"
+  "municipi": "Cabrera de Mar",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "CABRERA SUSTAINABLE DEVELOPMENT S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9363,
@@ -1861,7 +2309,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 20,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9362,
@@ -1879,7 +2331,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 44,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9342,
@@ -1897,7 +2353,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 77,
-  "municipi": "El Prat de Llobregat"
+  "municipi": "El Prat de Llobregat",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "MAS VILANOVA, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9322,
@@ -1910,7 +2370,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Terrassa"
+  "municipi": "Terrassa",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "METROVACESA, S.A",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9302,
@@ -1928,7 +2392,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 12,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9282,
@@ -1946,7 +2414,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 46,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9262,
@@ -1964,7 +2436,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 75,
-  "municipi": "Llinars del Vallès"
+  "municipi": "Llinars del Vallès",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "URBELAN PROYECTOS E INVERSIONES, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9242,
@@ -1982,7 +2458,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Santa Coloma de Gramenet"
+  "municipi": "Santa Coloma de Gramenet",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "JOSE MARIA CAMPOS GARCIA",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9222,
@@ -2000,7 +2480,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 18,
-  "municipi": "Montmeló"
+  "municipi": "Montmeló",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9202,
@@ -2018,7 +2502,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 13,
-  "municipi": "Terrassa"
+  "municipi": "Terrassa",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ARQURA HOMES, FONDO DE ACTIVOS BANCARIOS",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9182,
@@ -2036,7 +2524,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 43,
-  "municipi": "Viladecans"
+  "municipi": "Viladecans",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ESPARVER PROJECTES IMMOBILIARIS, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9162,
@@ -2049,7 +2541,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "El Prat de Llobregat"
+  "municipi": "El Prat de Llobregat",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "MAS VILANOVA, SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9142,
@@ -2067,7 +2563,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 44,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9126,
@@ -2080,7 +2580,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Santa Coloma de Gramenet"
+  "municipi": "Santa Coloma de Gramenet",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "JOSE MARIA CAMPOS GARCIA",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9102,
@@ -2093,7 +2597,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Llinars del Vallès"
+  "municipi": "Llinars del Vallès",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "URBELAN PROYECTOS E INVERSIONES, SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9082,
@@ -2111,7 +2619,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 24,
-  "municipi": "Igualada"
+  "municipi": "Igualada",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9062,
@@ -2129,7 +2641,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 6,
-  "municipi": "Martorell"
+  "municipi": "Martorell",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "PRAM 21, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 9042,
@@ -2147,7 +2663,11 @@
   "tipus": "altres",
   "regim": "lloguer",
   "habitatges": 72,
-  "municipi": "Montcada I Reixac"
+  "municipi": "Montcada I Reixac",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9023,
@@ -2165,7 +2685,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 172,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9022,
@@ -2183,7 +2707,11 @@
   "tipus": "inici",
   "regim": "dret de superfície",
   "habitatges": 62,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "dret_superficie",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 9002,
@@ -2201,7 +2729,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 45,
-  "municipi": "Viladecans"
+  "municipi": "Viladecans",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "GLUKE INVESTMENTS S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8982,
@@ -2219,7 +2751,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 45,
-  "municipi": "Viladecans"
+  "municipi": "Viladecans",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "GLUKE INVESTMENTS S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8962,
@@ -2237,7 +2773,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 26,
-  "municipi": "L'Hospitalet de Llobregat"
+  "municipi": "L'Hospitalet de Llobregat",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "INMOBILIARIA MAR, S.L.U",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8942,
@@ -2255,7 +2795,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 13,
-  "municipi": "Mataró"
+  "municipi": "Mataró",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8922,
@@ -2273,7 +2817,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": null,
-  "municipi": "Sant Andreu de Llavaneres"
+  "municipi": "Sant Andreu de Llavaneres",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8902,
@@ -2291,7 +2839,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 72,
-  "municipi": "Montcada I Reixac"
+  "municipi": "Montcada I Reixac",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8882,
@@ -2304,7 +2856,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Terrassa"
+  "municipi": "Terrassa",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ARQURA HOMES, FAB",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8863,
@@ -2322,7 +2878,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 5,
-  "municipi": "Girona"
+  "municipi": "Girona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ANGLO MONTCADA, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8862,
@@ -2340,7 +2900,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 8,
-  "municipi": "Montcada I Reixac"
+  "municipi": "Montcada I Reixac",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "GAYA&SALAT S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8842,
@@ -2353,7 +2917,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Viladecans"
+  "municipi": "Viladecans",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ESPARVER PROJECTES IMMOBILIARIS, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8822,
@@ -2366,7 +2934,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Martorell"
+  "municipi": "Martorell",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "PRAM 21 SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8803,
@@ -2384,7 +2956,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 5,
-  "municipi": "Terrassa"
+  "municipi": "Terrassa",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "CIMEXCO, S.A.U",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8802,
@@ -2402,7 +2978,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 14,
-  "municipi": "Vilassar de Mar"
+  "municipi": "Vilassar de Mar",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "QUATRE CAMINS PASSIVE S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8782,
@@ -2415,7 +2995,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Viladecans"
+  "municipi": "Viladecans",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "GLUKE INVESTMENTS S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8762,
@@ -2428,7 +3012,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "L'Hospitalet de Llobregat"
+  "municipi": "L'Hospitalet de Llobregat",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "INMOBILIARIA MAR, S.L.U",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8742,
@@ -2446,7 +3034,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 43,
-  "municipi": "Viladecans"
+  "municipi": "Viladecans",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ESPARVER PROJECTES IMMOBILIARIS S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8722,
@@ -2464,7 +3056,11 @@
   "tipus": "sorteig",
   "regim": "lloguer",
   "habitatges": null,
-  "municipi": "Sabadell"
+  "municipi": "Sabadell",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8702,
@@ -2482,7 +3078,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 36,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "lloguer",
+  "qualificacio": "preu concertat",
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8682,
@@ -2500,7 +3100,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 12,
-  "municipi": "Igualada"
+  "municipi": "Igualada",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "la Promotora Municipal Igualadina d'Habitatges, SLU",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8662,
@@ -2518,7 +3122,11 @@
   "tipus": "sorteig",
   "regim": "lloguer",
   "habitatges": null,
-  "municipi": "Sabadell"
+  "municipi": "Sabadell",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8642,
@@ -2531,7 +3139,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Girona"
+  "municipi": "Girona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ANGLO MONTCADA, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8622,
@@ -2549,7 +3161,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 77,
-  "municipi": "Martorell"
+  "municipi": "Martorell",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8602,
@@ -2567,7 +3183,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 101,
-  "municipi": "El Prat de Llobregat"
+  "municipi": "El Prat de Llobregat",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8582,
@@ -2585,7 +3205,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 5,
-  "municipi": "Manlleu"
+  "municipi": "Manlleu",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8562,
@@ -2598,7 +3222,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Terrassa"
+  "municipi": "Terrassa",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "CIMEXCO, SAU",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8542,
@@ -2611,7 +3239,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Montcada I Reixac"
+  "municipi": "Montcada I Reixac",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "GAYA & SALAT, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8522,
@@ -2624,7 +3256,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Vilassar de Mar"
+  "municipi": "Vilassar de Mar",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "QUATRE CAMINS PASSIVE S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8502,
@@ -2642,7 +3278,11 @@
   "tipus": "anul·lacio",
   "regim": "lloguer",
   "habitatges": 124,
-  "municipi": "Cubelles"
+  "municipi": "Cubelles",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "la Fundació Privada Salas",
+  "tipus_promotor": "social"
  },
  {
   "id": 8482,
@@ -2660,7 +3300,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 124,
-  "municipi": "Cubelles"
+  "municipi": "Cubelles",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "la Fundació Privada Salas",
+  "tipus_promotor": "social"
  },
  {
   "id": 8462,
@@ -2678,7 +3322,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 5,
-  "municipi": "Badalona"
+  "municipi": "Badalona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8442,
@@ -2696,7 +3344,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 13,
-  "municipi": "Badalona"
+  "municipi": "Badalona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "INMOBILIARIA MAR, S.L.U",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8422,
@@ -2709,7 +3361,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Viladecans"
+  "municipi": "Viladecans",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ESPARVER PROJECTES IMMOBILIARIS, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8402,
@@ -2727,7 +3383,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 4,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "NISAN INVESTMENTS, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8382,
@@ -2740,7 +3400,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ACCIONA INMOBILIARIA, S.L.U",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8362,
@@ -2758,7 +3422,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 9,
-  "municipi": "Mataró"
+  "municipi": "Mataró",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "PROCERCASA LAAN SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8344,
@@ -2776,7 +3444,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 16,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8343,
@@ -2794,7 +3466,11 @@
   "tipus": "inici",
   "regim": "dret de superfície",
   "habitatges": 113,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "dret_superficie",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8342,
@@ -2812,7 +3488,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 72,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8322,
@@ -2830,7 +3510,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 24,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "AZDIN INVESTMENTS S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8302,
@@ -2856,7 +3540,11 @@
   "tipus": "altres",
   "regim": "lloguer",
   "habitatges": null,
-  "municipi": "Sabadell"
+  "municipi": "Sabadell",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8282,
@@ -2869,7 +3557,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Badalona"
+  "municipi": "Badalona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "INMOBILIARIA MAR S.L.U",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8262,
@@ -2882,7 +3574,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "AZDIN INVESTMENTS SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8242,
@@ -2895,7 +3591,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "NISAN INVESTMENTS 5782 SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8222,
@@ -2913,7 +3613,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 5,
-  "municipi": "Mataró"
+  "municipi": "Mataró",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8202,
@@ -2931,7 +3635,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 45,
-  "municipi": "Cornellà de Llobregat"
+  "municipi": "Cornellà de Llobregat",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "CAN MERCADER PARC S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8182,
@@ -2949,7 +3657,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 53,
-  "municipi": "Cornellà de Llobregat"
+  "municipi": "Cornellà de Llobregat",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8162,
@@ -2962,7 +3674,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Mataró"
+  "municipi": "Mataró",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "PROCERCASA LAAN S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8143,
@@ -2980,7 +3696,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 31,
-  "municipi": "El Masnou"
+  "municipi": "El Masnou",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "l'IMPSOL",
+  "tipus_promotor": "public"
  },
  {
   "id": 8142,
@@ -2998,7 +3718,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 36,
-  "municipi": "El Masnou"
+  "municipi": "El Masnou",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "l'IMPSOL",
+  "tipus_promotor": "public"
  },
  {
   "id": 8122,
@@ -3016,7 +3740,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 8,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8102,
@@ -3034,7 +3762,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 5,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ANTEA ACTIVOS INMOBILIARIOS SLU",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8082,
@@ -3052,7 +3784,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 3,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "FICTION STUDIO S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8062,
@@ -3070,7 +3806,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 24,
-  "municipi": "Rubí"
+  "municipi": "Rubí",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 8042,
@@ -3083,7 +3823,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Cornellà de Llobregat"
+  "municipi": "Cornellà de Llobregat",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "CAN MERCADER PARC S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8022,
@@ -3101,7 +3845,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 63,
-  "municipi": "Pallejà"
+  "municipi": "Pallejà",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "PROHABIT MONTCAU, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 8002,
@@ -3119,7 +3867,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 70,
-  "municipi": "Castelldefels"
+  "municipi": "Castelldefels",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "l'IMPSOL",
+  "tipus_promotor": "public"
  },
  {
   "id": 7982,
@@ -3137,7 +3889,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 13,
-  "municipi": "Arenys de Mar"
+  "municipi": "Arenys de Mar",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "RESI MARIS, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 7962,
@@ -3155,7 +3911,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 12,
-  "municipi": "Badalona"
+  "municipi": "Badalona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "PREMIER ESPAÑA. S.A.U",
+  "tipus_promotor": "privat"
  },
  {
   "id": 7943,
@@ -3173,7 +3933,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 10,
-  "municipi": "Granollers"
+  "municipi": "Granollers",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "GRAU-SANT HIPÒLIT, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 7942,
@@ -3191,7 +3955,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 4,
-  "municipi": "Granollers"
+  "municipi": "Granollers",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "GRAU-SANT HIPÒLIT, S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 7922,
@@ -3209,7 +3977,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 5,
-  "municipi": "Cornellà de Llobregat"
+  "municipi": "Cornellà de Llobregat",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ES VEDRA BAIX LLOBREGAT CAPITAL MANAGEMENT, SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 7902,
@@ -3222,7 +3994,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "AZDIN INVESTMENTS S.L",
+  "tipus_promotor": "privat"
  },
  {
   "id": 7882,
@@ -3235,7 +4011,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "ANTEA ACTIVOS INMOBILIARIOS, S.L.U",
+  "tipus_promotor": "privat"
  },
  {
   "id": 7862,
@@ -3248,7 +4028,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Pallejà"
+  "municipi": "Pallejà",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "PROHABIT MONTCAU SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 7842,
@@ -3266,7 +4050,11 @@
   "tipus": "inici",
   "regim": "lloguer",
   "habitatges": 4,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
  },
  {
   "id": 7822,
@@ -3284,7 +4072,11 @@
   "tipus": "inici",
   "regim": "venda",
   "habitatges": 36,
-  "municipi": "Sabadell"
+  "municipi": "Sabadell",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "PROHABIT FORUM SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 7802,
@@ -3297,7 +4089,11 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Barcelona"
+  "municipi": "Barcelona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "FICTION STUDIO SL",
+  "tipus_promotor": "privat"
  },
  {
   "id": 7782,
@@ -3310,6 +4106,10 @@
   "tipus": "alerta",
   "regim": "venda",
   "habitatges": null,
-  "municipi": "Badalona"
+  "municipi": "Badalona",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "PREMIER ESPAÑA, SA",
+  "tipus_promotor": "privat"
  }
 ]

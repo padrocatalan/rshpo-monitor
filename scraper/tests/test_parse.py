@@ -118,3 +118,37 @@ def test_feed_and_telegram_format():
     msg = telegram.format_message(ev)
     assert "#sant_boi_de_llobregat" in msg and "&lt;&amp;&gt;" in msg
     assert feeds.slug("L'Ampolla") == "l-ampolla"
+
+
+def test_modalitat_qualificacio_promotor():
+    assert classify.modalitat("EN LLOGUER AMB OPCIÓ DE COMPRA") == "opcio_compra"
+    assert classify.modalitat("PROPIETAT DE PREU CONCERTAT") == "compra"
+    assert classify.modalitat("habitatges d'HPO amb dret de superfície") == "dret_superficie"
+    assert classify.modalitat("en règim de lloguer al municipi de Girona") == "lloguer"
+    assert classify.qualificacio("PROPIETAT DE RÈGIM GENERAL") == "general"
+    t = "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per URBELAN PROYECTOS E INVERSIONES, SL a Llinars del Vallès."
+    assert classify.promotor(t) == "URBELAN PROYECTOS E INVERSIONES, SL"
+    assert classify.tipus_promotor("l'IMPSOL") == "public"
+    assert classify.tipus_promotor("Habitatge Metròpolis Barcelona, S.A") == "public"
+    assert classify.tipus_promotor("la Fundació Privada Salas") == "social"
+    assert classify.tipus_promotor("METROVACESA, S.A") == "privat"
+
+
+def test_oficines(tmp_path):
+    import json
+
+    from rshpo import oficines
+
+    offs = oficines.parse_offices(read("citaprevia_llinars.html"))
+    assert [o["tipus"] for o in offs] == ["agencia", "comarcal"]
+    assert offs[1]["nom"] == "Consell Comarcal del Vallès Oriental"
+    assert offs[1]["ciutat"] == "Granollers" and offs[1]["telefon"] == "938 600 700"
+    over = tmp_path / "o.json"
+    over.write_text(json.dumps({
+        "registre_propi": {"municipis": ["Badalona"], "nota": "propi"},
+        "oficines": [{"nom": "Oficina X", "municipis": ["Llinars del Vallès"], "confirmat": False}],
+    }))
+    data = oficines.apply_overrides({"Llinars del Vallès": {"oficines": offs}}, over)
+    assert data["Llinars del Vallès"]["oficines"][0]["nom"] == "Oficina X"
+    assert len(data["Llinars del Vallès"]["oficines"]) == 3
+    assert data["Badalona"]["registre_propi"]["nota"] == "propi"

@@ -1,0 +1,1616 @@
+
+
+ 
+
+ 
+ 
+
+
+
+
+
+ 
+
+ 
+
+
+
+
+
+ 
+ 
+
+
+
+    
+        
+            
+                
+                
+                
+            
+            
+        
+    
+    
+        
+ 
+
+ 
+    
+        
+            
+                
+                
+            
+            
+        
+    
+        
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN"
+"http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+<META HTTP-EQUIV="Expires" CONTENT="Tue,01 Jan 1980 1:00:00 GMT">
+<META HTTP-EQUIV="Pragma" CONTENT="no-cache">
+<title>Registre de Sol·licitants d'HPO - Agència de l'Habitatge de Catalunya</title>
+<link href="/registre/estilosN.css" rel="stylesheet" type="text/css">
+<script language="javascript" src="/registre/js/wnd.js"></script>
+
+<script type="text/javascript">
+  var _gaq = _gaq || [];
+  _gaq.push(['_setAccount', 'UA-2449081-9']);
+  _gaq.push(['_trackPageview']);
+ 
+  (function() {
+    var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+  })();
+ 
+</script>
+
+    <!--Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NH8MVLN');</script>
+    <!-- End Google Tag Manager -->
+
+</head>
+
+    
+    
+        
+    
+
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-NH8MVLN"
+        height="0" width="0"
+        style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<!-- Inicio Contenido Web -->
+<div id="contenedorapral">
+<!-- Inicio de la Cabecera -->
+	<div id="cabecera">
+        <a href="http://www.registresolicitants.cat/registre/index.jsp">
+            <img src="/registre/img/cabecera.png" width="777" height="84px" title="Registre de Sol·licitants d'HPO">
+        </a>
+	</div>
+<!-- Fin de la Cabecera -->
+	<div style="clear:both "></div>
+<!-- Inicio Barra Superior  -->
+
+
+    
+
+	<div id="barra" >
+                <div class="barrafecha" ><strong>dimarts, 08 de desembre 2026</strong></div>
+		
+                    
+		<div class="barraidioma"><strong><span class="txtidiomaW"  style="background-color:#4d4d4d">català</span></strong> | <a href="/registre/cambiaIdioma.jsp?idioma=es-ES&pag=/registre/apuntate/citaprevia.jsp?%26ambitos_S=947%26idProvincia=8" class="idioma">castellà</a></div>
+                    
+                    
+                
+		<div class="barratxt">
+		</div>
+		 <div class="barrabotonera">  
+                <a class="idioma" href="http://www.registresolicitants.cat/registre/paginas/mapaweb.jsp"> 
+                    Mapa web</a>
+                <a  class="idioma">|</a>
+                <a class="idioma" href="http://www.registresolicitants.cat/registre/paginas/contacto.jsp">
+                       Contacte
+                </a></div>
+	</div>
+       <!-- Fin Barra Superior -->
+        <div>
+            
+           <input type="hidden" name="version" value="">
+        </div>
+</div>	
+<div style="clear:both "></div>
+
+
+<script language="JavaScript" src="../js/generales.js"></script>
+<script language="JavaScript" src="../js/funciones.js"></script>
+<script language="javascript">
+
+
+// Recarga la página de petición de cita
+// cuando se selecciona una nueva delegación.
+// Los datos que el usuario haya rellenado se mantienen,
+// salvo el dia y hora seleccionados, que se pasan en blanco.
+
+function delegacionSelectedIndexChanged( )
+{
+    var formu = document.m_citaprevia;
+    formu.txtDiaSeleccionado.value = '';
+    formu.txtHoraSeleccionada.value = '';
+    
+    DirUrl = encodeURI('\citaprevia.jsp?txtDiaSeleccionado='+formu.txtDiaSeleccionado.value+'&txtHoraSeleccionada='+formu.txtHoraSeleccionada.value+'&txtNombreyApellidos='+formu.txtNombreyApellidos.value+'&txtNIFNIE='+formu.txtNIFNIE.value+'&txtTelefono='+formu.txtTelefono.value+'&txtEmail='+formu.txtEmail.value+'&delegaciones_S='+formu.delegaciones_S.value+'&ambitos_S='+formu.ambitos_S.value+'&diaSel='+formu.diaSel.value+'&mesSel='+formu.mesSel.value+'&anoSel='+formu.anoSel.value+'&diaSemanaSel='+formu.diaSemanaSel.value+'&mesSemanaSel='+formu.mesSemanaSel.value+'&anoSemanaSel='+formu.anoSemanaSel.value);
+    window.location=DirUrl;
+}
+
+function delegacionSelectedIndexChanged(idDelegacion)
+{
+    var formu = document.m_citaprevia;
+   // formu.txtDiaSeleccionado.value = '';
+   // formu.txtHoraSeleccionada.value = '';
+    //formu.delegaciones_S.value = idDelegacion;
+     DirUrl = encodeURI('\citaprevia.jsp?delegaciones_S='+idDelegacion+'&ambitos_S='+formu.ambitos_S.value+'&idProvincia='+formu.idProvincia.value);
+    window.location=DirUrl;
+}
+
+function ambitoSelectedIndexChanged()
+{
+    var formu = document.m_citaprevia;
+      DirUrl = encodeURI('\citaprevia.jsp?&ambitos_S='+formu.ambitos_S.value+'&idProvincia='+formu.idProvincia.value);
+     window.location=DirUrl;
+}
+
+// Completa los campos de día y hora seleccionados
+// cuando el usuario pulsa en una casilla libre del horario.
+
+function verDiaSeleccionado(hora,dia)
+{
+    var formu = document.m_citaprevia;
+    formu.txtDiaSeleccionado.value=dia;
+    formu.txtHoraSeleccionada.value=hora;
+}
+
+// Valida los datos del formulario de petición de cita y si todos son correctos
+// muestra la ventana de confirmación de cita.
+
+function confirmar( )
+{
+    var ok = true;
+    var DirUrl;
+    var formu = document.m_citaprevia;
+   
+    var msj = "Deu introduir les següents dades:\n";
+    if(!EnBlanco(formu.txtDiaSeleccionado.value) && !EnBlanco(formu.txtHoraSeleccionada.value) && !EnBlanco(formu.txtNombreyApellidos.value) && !EnBlanco(formu.txtNIFNIE.value))
+    {
+        if (!EnBlanco(formu.txtEmail.value))
+        {
+            if (!Email(formu.txtEmail.value)){
+		ok = false;
+                msj = "El email no és vàlid\n";
+            }
+	}
+	if (!NIF(formu.txtNIFNIE.value) && !NIE(formu.txtNIFNIE.value)){
+		ok = false;
+                msj = "El NIF/NIE no és correcte\n";
+	}
+        if (ok)
+	{ 
+		DirUrl = encodeURI('\citapreviaconfirm.jsp?txtDiaSeleccionado='+formu.txtDiaSeleccionado.value+'&txtHoraSeleccionada='+formu.txtHoraSeleccionada.value+'&txtNombreyApellidos='+formu.txtNombreyApellidos.value+'&txtNIFNIE='+formu.txtNIFNIE.value+'&txtTelefono='+formu.txtTelefono.value+'&txtEmail='+formu.txtEmail.value+'&IdDelegacion='+formu.delegaciones_S.value+'&ambitos_S='+formu.ambitos_S.value+'&idProvincia='+formu.idProvincia.value+'&diaSel='+formu.diaSel.value+'&mesSel='+formu.mesSel.value+'&anoSel='+formu.anoSel.value+'&diaSemanaSel='+formu.diaSemanaSel.value+'&mesSemanaSel='+formu.mesSemanaSel.value+'&anoSemanaSel='+formu.anoSemanaSel.value);
+                abreVentana(DirUrl,'citapreviaconfirm',310,440,false);
+	}
+    }
+    else
+    {
+	if(EnBlanco(formu.txtNombreyApellidos.value))
+        {
+             ok = false;
+             msj += "- Nom i cognoms\n";
+        }
+	if(EnBlanco(formu.txtNIFNIE.value))
+        {
+            ok = false;
+            msj += "- NIF/NIE\n";
+        }
+	if(EnBlanco(formu.txtDiaSeleccionado.value))
+        {
+             ok = false;
+             msj += "- Seleccionar dia de la cita\n";
+        }
+	if(EnBlanco(formu.txtHoraSeleccionada.value))
+        {
+             ok = false;
+             msj += "- Seleccionar hora de la cita\n";
+        }
+    }
+
+     if (!ok){
+             alert(msj);
+     }
+    
+     return ok;
+		
+}
+
+// Recarga la página de petición de cita
+// cuando se selecciona una nueva semana.
+// Los datos que el usuario haya rellenado se mantienen,
+// salvo el dia y hora seleccionados, que se pasan en blanco.
+
+function SeleccionarSemana(dia,mes,anyo)
+{
+    var formu = document.m_citaprevia;
+    formu.txtDiaSeleccionado.value = '';
+    formu.txtHoraSeleccionada.value = '';
+    formu.diaSemanaSel.value = dia;
+    formu.mesSemanaSel.value = mes;
+    formu.anoSemanaSel.value = anyo;
+    
+    DirUrl = encodeURI('\citaprevia.jsp?txtDiaSeleccionado='+formu.txtDiaSeleccionado.value+'&txtHoraSeleccionada='+formu.txtHoraSeleccionada.value+'&txtNombreyApellidos='+formu.txtNombreyApellidos.value+'&txtNIFNIE='+formu.txtNIFNIE.value+'&txtTelefono='+formu.txtTelefono.value+'&txtEmail='+formu.txtEmail.value+'&delegaciones_S='+formu.delegaciones_S.value+'&ambitos_S='+formu.ambitos_S.value+'&idProvincia='+formu.idProvincia.value+'&diaSel='+formu.diaSel.value+'&mesSel='+formu.mesSel.value+'&anoSel='+formu.anoSel.value+'&diaSemanaSel='+formu.diaSemanaSel.value+'&mesSemanaSel='+formu.mesSemanaSel.value+'&anoSemanaSel='+formu.anoSemanaSel.value);
+    window.location=DirUrl;
+}
+
+// Recarga la página de petición de cita
+// cuando se selecciona un nuevo mes.
+// Los datos que el usuario haya rellenado se mantienen,
+// salvo el dia y hora seleccionados, que se pasan en blanco.
+function cambiaMes(mes,anyo,valor)
+{
+     var formu = document.m_citaprevia;
+     formu.txtDiaSeleccionado.value = '';
+     formu.txtHoraSeleccionada.value = '';
+    
+     formu.mesSel.value = mes+valor;
+     formu.anoSel.value = anyo;
+     if (mes+valor==-1)
+     {  
+        formu.mesSel.value=11;
+        formu.anoSel.value=anyo-1;
+     }
+      if (mes+valor==12)
+     {  
+        formu.mesSel.value=0;
+        formu.anoSel.value=anyo+1;
+     }
+     if (valor==1)
+     {
+      formu.diaSemanaSel.value = formu.diaSemanaSelSiguiente.value;
+      formu.mesSemanaSel.value = formu.mesSemanaSelSiguiente.value;
+      formu.anoSemanaSel.value = formu.anoSemanaSelSiguiente.value;
+      }
+     else
+     {
+      formu.diaSemanaSel.value = formu.diaSemanaSelAnterior.value;
+      formu.mesSemanaSel.value = formu.mesSemanaSelAnterior.value;
+      formu.anoSemanaSel.value = formu.anoSemanaSelAnterior.value;
+      var gt = new Date();
+      //si es el mes actual, que se ponga en la semana actual
+      if(gt.getMonth()-1==formu.mesSemanaSel.value){
+            // La semana seleccionada será la semana actual si al tag de claendario le pasamos 0,0,0
+            formu.diaSemanaSel.value = 0;
+            formu.mesSemanaSel.value = 0;
+            formu.anoSemanaSel.value = 0;
+      }
+    }
+  
+    DirUrl = encodeURI('\citaprevia.jsp?txtDiaSeleccionado='+formu.txtDiaSeleccionado.value+'&txtHoraSeleccionada='+formu.txtHoraSeleccionada.value+'&txtNombreyApellidos='+formu.txtNombreyApellidos.value+'&txtNIFNIE='+formu.txtNIFNIE.value+'&txtTelefono='+formu.txtTelefono.value+'&txtEmail='+formu.txtEmail.value+'&delegaciones_S='+formu.delegaciones_S.value+'&ambitos_S='+formu.ambitos_S.value+'&idProvincia='+formu.idProvincia.value+'&diaSel='+formu.diaSel.value+'&mesSel='+formu.mesSel.value+'&anoSel='+formu.anoSel.value+'&diaSemanaSel='+formu.diaSemanaSel.value+'&mesSemanaSel='+formu.mesSemanaSel.value+'&anoSemanaSel='+formu.anoSemanaSel.value);
+    window.location=DirUrl;
+}
+
+function ponerMayusculas(obj){
+	obj.value = obj.value.toUpperCase();
+}
+
+// funciones para activar las casillas de horario por donde pasa el ratón	
+		
+    function overTD1(td){td.style.cursor='hand';td.className='horaLibreOn1';}
+    function outTD1(td,nclass){td.style.cursor='default';td.className=nclass;}
+
+ // función de redirección a la url que se le pasa por parámetro
+function irWebDelegacion(url){
+//    var RegExPattern = ^(ht|f)tp(s?)\:\/\/[0-9a-zA-Z]([-.\w]*[0-9a-zA-Z])*(:(0-9)*)*(\/?)( [a-zA-Z0-9\-\.\?\,\'\/\\\+&%\$#_]*)?$;
+//    var errorMessage = 'Url Incorrecta.';
+//    if ((url.value.match(RegExPattern)) && (url.value!='')) {
+//        alert('Password Correcta'); 
+//    } else {
+//        alert(errorMessage);
+//    } 
+ 	
+
+
+    url='//' + url;
+    window.location=url;
+ }
+
+</script>
+
+
+
+
+
+
+
+ 
+  
+
+
+
+
+
+
+
+ 
+ 
+ 
+
+
+
+
+
+<div style="clear:both "></div>
+
+<div id="contenedoraCont">
+    <div id="menupral">
+ 
+        <UL class=menuIzda> 
+         
+            
+            
+                        
+                <LI><a href="http://www.registresolicitants.cat/registre/index.jsp">
+                    Inici
+                </a></LI>
+            
+        
+		
+     <LI><A href="#" >
+            
+                
+                    <a class="desplegado" href="http://www.registresolicitants.cat/registre/paginas/02_Sghp.jsp">Què és el Registre de Sol·licitants d'HPO</a>
+                
+            
+        
+    </li>
+
+   <UL>
+    <LI  ><A href="#" >
+        
+             
+                <A class="activo"  style="FONT-WEIGHT: normal;" > 
+                    On adreçar-se
+                </A>
+        
+        
+    
+       
+          
+        
+           <a  style="FONT-WEIGHT: normal;" href="http://www.registresolicitants.cat/registre/apuntate/01_normativa.jsp">
+               Normativa en vigor
+           </a>
+       
+    
+</li>
+    </ul>
+     <LI><A href="#" >
+            
+                
+            
+                <a  href="/registre/paginas/pagina.jsp?idPagina=10">Sol·licitud d'inscripció</a>
+            
+        
+    </li>        
+   <UL> 
+       <LI>
+           <A href="#" >
+               
+                   
+                    
+                       <a  style="FONT-WEIGHT: normal;"  href="/registre/paginas/pagina.jsp?idPagina=11"> 
+                       Requisits / Documentació
+                   </a>
+                
+               
+               
+                   
+                    
+                       <a  style="FONT-WEIGHT: normal;" href="https://www.registresolicitants.cat/registre/solicitud/index.jsp">
+                           Inscripció
+                       </a>
+                   
+               
+
+
+           
+               
+               
+           </a>
+</li>
+    </ul>
+    <LI><A href="#" >
+        
+            
+            
+                <a href="https://www.registresolicitants.cat/registre/solicitud/renovacion.jsp">
+                    Renovació de la Inscripció
+                </a>
+            
+        
+    </a>
+    </li>
+   <LI><A href="#" >
+        
+            
+            
+                <a href="http://www.registresolicitants.cat/registre/paginas/04_Adjudicacion.jsp">
+                    Adjudicació
+                </a>
+            
+        
+         </a>
+    </li>
+    <!--<LI><A href="#">
+            
+                
+                
+                    <a  href="http://www.registresolicitants.cat/registre/paginas/05_ComisionReclamacion.jsp">
+                       Comissió de Reclamació d'Habitatge Protegit 
+                        
+                    </a>
+            
+        </a>
+    </li>-->
+    <li><A href="#">
+            
+                
+                
+                    <a   href="http://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp">
+                        Procediments adjudicació
+                    </a>
+                
+            
+        </a>
+    </li>
+    
+    <UL> 
+        <LI>
+            <A href="#" >
+                
+                   
+                    
+                       <a  style="FONT-WEIGHT: normal;" href="http://www.registresolicitants.cat/registre/paginas/consultaTuParticipacion.jsp">
+                           Consulta la teva participació
+                       </a>
+                   
+               
+                
+            </A>
+        </LI>
+    </UL>
+    
+    <LI><A href="#">
+        
+              
+              
+                    <a  href="http://www.registresolicitants.cat/registre/paginas/06_FormalizacionAdjudicacion.jsp">
+                      Formalització de l'adjudicació
+                    </a>
+                
+            </a></li>
+	</UL>
+  </div>
+
+
+   <div id="contInt">
+	  <div class="barraTit">Què és el Registre de Sol·licitants d'HPO</div>&nbsp;
+	  <div class="barraSubtit">&nbsp;&nbsp;&nbsp;<span class="txtNa">On adreçar-se </span></div>
+          <br>
+	  <div class="ContenidoGral">
+	   
+             
+                
+                
+                
+            
+            
+            
+            
+           
+              
+                 
+                 
+                 
+                 
+                 
+                     
+              
+              
+           
+        <form  name="m_citaprevia"  action="citaprevia.jsp" method="get" class="formcero">
+            <input type="hidden" name="diaSel" value="8">
+            <input type="hidden" name="mesSel" value="11">
+            <input type="hidden" name="anoSel" value="126">
+            <input type="hidden" name="diaSemanaSel" value="">
+            <input type="hidden" name="mesSemanaSel" value="">
+            <input type="hidden" name="anoSemanaSel" value="">
+            
+            
+            
+            <input type="hidden" name="diaSemanaSelSiguiente" value="28">
+            <input type="hidden" name="mesSemanaSelSiguiente" value="11">
+            <input type="hidden" name="anoSemanaSelSiguiente" value="126">
+            <input type="hidden" name="diaSemanaSelAnterior" value="26">
+            <input type="hidden" name="mesSemanaSelAnterior" value="9">
+            <input type="hidden" name="anoSemanaSelAnterior" value="126">
+            
+        <input type="hidden" name="idAmbito" value="947">
+        <input type="hidden" name="idProvincia" value="8">
+     
+      
+            
+        <table width="100%"  border="0" cellspacing="2" cellpadding="0">
+              
+           <tr valign="middle"> 
+              <td width="1" align="right" class="txtNa">&nbsp;</td>
+                   <td align="left" class="txtNa">Seleccioni un Municipi:&nbsp;</td>
+                   <td colspan="4">  
+                       <select id="ambitos_S" name="ambitos_S" style="width:300px " onchange="javascript:ambitoSelectedIndexChanged();">
+                           <option value="0" >Seleccioni una opció</option>
+                            - 
+                               
+                               <option value="842" >  Abrera</option>
+                            - 
+                               
+                               <option value="843" >  Aguilar de Segarra</option>
+                            - 
+                               
+                               <option value="855" >  Aiguafreda</option>
+                            - 
+                               
+                               <option value="844" >  Alella</option>
+                            - 
+                               
+                               <option value="845" >  Alpens</option>
+                            - 
+                               
+                               <option value="847" >  Arenys de Mar</option>
+                            - 
+                               
+                               <option value="848" >  Arenys de Munt</option>
+                            - 
+                               
+                               <option value="849" >  Argençola</option>
+                            - 
+                               
+                               <option value="850" >  Argentona</option>
+                            - 
+                               
+                               <option value="851" >  Artés</option>
+                            - 
+                               
+                               <option value="852" >  Avià</option>
+                            - 
+                               
+                               <option value="853" >  Avinyó</option>
+                            - 
+                               
+                               <option value="854" >  Avinyonet del Penedès</option>
+                            - 
+                               
+                               <option value="856" >  Badalona</option>
+                            - 
+                               
+                               <option value="1151" >  Badia del Vallès</option>
+                            - 
+                               
+                               <option value="857" >  Bagà</option>
+                            - 
+                               
+                               <option value="859" >  Balsareny</option>
+                            - 
+                               
+                               <option value="1091" >  Barberà del Vallès</option>
+                            - 
+                               
+                               <option value="860" >  Barcelona</option>
+                            - 
+                               
+                               <option value="861" >  Begues</option>
+                            - 
+                               
+                               <option value="862" >  Bellprat</option>
+                            - 
+                               
+                               <option value="863" >  Berga</option>
+                            - 
+                               
+                               <option value="864" >  Bigues I Riells</option>
+                            - 
+                               
+                               <option value="865" >  Borredà</option>
+                            - 
+                               
+                               <option value="870" >  Cabrera de Mar</option>
+                            - 
+                               
+                               <option value="869" >  Cabrera d'Igualada</option>
+                            - 
+                               
+                               <option value="871" >  Cabrils</option>
+                            - 
+                               
+                               <option value="872" >  Calaf</option>
+                            - 
+                               
+                               <option value="875" >  Calders</option>
+                            - 
+                               
+                               <option value="874" >  Caldes de Montbui</option>
+                            - 
+                               
+                               <option value="873" >  Caldes d'Estrac</option>
+                            - 
+                               
+                               <option value="876" >  Calella</option>
+                            - 
+                               
+                               <option value="878" >  Calldetenes</option>
+                            - 
+                               
+                               <option value="879" >  Callús</option>
+                            - 
+                               
+                               <option value="877" >  Calonge de Segarra</option>
+                            - 
+                               
+                               <option value="880" >  Campins</option>
+                            - 
+                               
+                               <option value="881" >  Canet de Mar</option>
+                            - 
+                               
+                               <option value="882" >  Canovelles</option>
+                            - 
+                               
+                               <option value="883" >  Cànoves I Samalús</option>
+                            - 
+                               
+                               <option value="884" >  Canyelles</option>
+                            - 
+                               
+                               <option value="885" >  Capellades</option>
+                            - 
+                               
+                               <option value="886" >  Capolat</option>
+                            - 
+                               
+                               <option value="887" >  Cardedeu</option>
+                            - 
+                               
+                               <option value="888" >  Cardona</option>
+                            - 
+                               
+                               <option value="889" >  Carme</option>
+                            - 
+                               
+                               <option value="890" >  Casserres</option>
+                            - 
+                               
+                               <option value="898" >  Castell de L'Areny</option>
+                            - 
+                               
+                               <option value="893" >  Castellar de N'Hug</option>
+                            - 
+                               
+                               <option value="891" >  Castellar del Riu</option>
+                            - 
+                               
+                               <option value="892" >  Castellar del Vallès</option>
+                            - 
+                               
+                               <option value="894" >  Castellbell I El Vilar</option>
+                            - 
+                               
+                               <option value="895" >  Castellbisbal</option>
+                            - 
+                               
+                               <option value="896" >  Castellcir</option>
+                            - 
+                               
+                               <option value="897" >  Castelldefels</option>
+                            - 
+                               
+                               <option value="899" >  Castellet i La Gornal</option>
+                            - 
+                               
+                               <option value="901" >  Castellfollit de Riubregós</option>
+                            - 
+                               
+                               <option value="900" >  Castellfollit del Boix</option>
+                            - 
+                               
+                               <option value="902" >  Castellgalí</option>
+                            - 
+                               
+                               <option value="903" >  Castellnou de Bages</option>
+                            - 
+                               
+                               <option value="904" >  Castellolí</option>
+                            - 
+                               
+                               <option value="905" >  Castellterçol</option>
+                            - 
+                               
+                               <option value="906" >  Castellví de La Marca</option>
+                            - 
+                               
+                               <option value="907" >  Castellví de Rosanes</option>
+                            - 
+                               
+                               <option value="908" >  Centelles</option>
+                            - 
+                               
+                               <option value="1107" >  Cercs</option>
+                            - 
+                               
+                               <option value="1105" >  Cerdanyola del Vallès</option>
+                            - 
+                               
+                               <option value="909" >  Cervelló</option>
+                            - 
+                               
+                               <option value="910" >  Collbató</option>
+                            - 
+                               
+                               <option value="911" >  Collsuspina</option>
+                            - 
+                               
+                               <option value="912" >  Copons</option>
+                            - 
+                               
+                               <option value="913" >  Corbera de Llobregat</option>
+                            - 
+                               
+                               <option value="914" >  Cornellà de Llobregat</option>
+                            - 
+                               
+                               <option value="915" >  Cubelles</option>
+                            - 
+                               
+                               <option value="916" >  Dosrius</option>
+                            - 
+                               
+                               <option value="866" >  El Bruc</option>
+                            - 
+                               
+                               <option value="867" >  El Brull</option>
+                            - 
+                               
+                               <option value="959" >  El Masnou</option>
+                            - 
+                               
+                               <option value="999" >  El Papiol</option>
+                            - 
+                               
+                               <option value="1005" >  El Pla del Penedès</option>
+                            - 
+                               
+                               <option value="1022" >  El Pont de Vilomara i Rocafort</option>
+                            - 
+                               
+                               <option value="1010" >  El Prat de Llobregat</option>
+                            - 
+                               
+                               <option value="1003" >  Els Hostalets de Pierola</option>
+                            - 
+                               
+                               <option value="1011" >  Els Prats de Rei</option>
+                            - 
+                               
+                               <option value="917" >  Esparreguera</option>
+                            - 
+                               
+                               <option value="918" >  Esplugues de Llobregat</option>
+                            - 
+                               
+                               <option value="975" >  Figaró-Montmany</option>
+                            - 
+                               
+                               <option value="921" >  Fígols</option>
+                            - 
+                               
+                               <option value="923" >  Fogars de la Selva</option>
+                            - 
+                               
+                               <option value="922" >  Fogars de Montclús</option>
+                            - 
+                               
+                               <option value="924" >  Folgueroles</option>
+                            - 
+                               
+                               <option value="925" >  Fonollosa</option>
+                            - 
+                               
+                               <option value="926" >  Font-Rubí</option>
+                            - 
+                               
+                               <option value="931" >  Gaià</option>
+                            - 
+                               
+                               <option value="928" >  Gallifa</option>
+                            - 
+                               
+                               <option value="930" >  Gavà</option>
+                            - 
+                               
+                               <option value="932" >  Gelida</option>
+                            - 
+                               
+                               <option value="933" >  Gironella</option>
+                            - 
+                               
+                               <option value="934" >  Gisclareny</option>
+                            - 
+                               
+                               <option value="936" >  Granera</option>
+                            - 
+                               
+                               <option value="937" >  Granollers</option>
+                            - 
+                               
+                               <option value="938" >  Gualba</option>
+                            - 
+                               
+                               <option value="940" >  Guardiola de Berguedà</option>
+                            - 
+                               
+                               <option value="941" >  Gurb</option>
+                            - 
+                               
+                               <option value="858" >  Hostalets de Balenyà</option>
+                            - 
+                               
+                               <option value="943" >  Igualada</option>
+                            - 
+                               
+                               <option value="944" >  Jorba</option>
+                            - 
+                               
+                               <option value="929" >  La Garriga</option>
+                            - 
+                               
+                               <option value="935" >  La Granada</option>
+                            - 
+                               
+                               <option value="945" >  La Llacuna</option>
+                            - 
+                               
+                               <option value="946" >  La Llagosta</option>
+                            - 
+                               
+                               <option value="983" >  La Nou de Berguedà</option>
+                            - 
+                               
+                               <option value="10779" >  La Palma de Cervelló</option>
+                            - 
+                               
+                               <option value="1006" >  La Pobla de Claramunt</option>
+                            - 
+                               
+                               <option value="1007" >  La Pobla de Lillet</option>
+                            - 
+                               
+                               <option value="1017" >  La Quar</option>
+                            - 
+                               
+                               <option value="1021" >  La Roca del Vallès</option>
+                            - 
+                               
+                               <option value="1125" >  La Torre de Claramunt</option>
+                            - 
+                               
+                               <option value="846" >  L'Ametlla del Vallès</option>
+                            - 
+                               
+                               <option value="868" >  Les Cabanyes</option>
+                            - 
+                               
+                               <option value="927" >  Les Franqueses del Vallès</option>
+                            - 
+                               
+                               <option value="957" >  Les Masies de Roda</option>
+                            - 
+                               
+                               <option value="958" >  Les Masies de Voltregà</option>
+                            - 
+                               
+                               <option value="919" >  L'Espunyola</option>
+                            - 
+                               
+                               <option value="1093" >  L'Esquirol</option>
+                            - 
+                               
+                               <option value="920" >  L'Estany</option>
+                            - 
+                               
+                               <option value="942" >  L'Hospitalet de Llobregat</option>
+                            - 
+                               
+                               <option value="948" >  Lliçà d'Amunt</option>
+                            - 
+                               
+                               <option value="949" >  Lliçà de Vall</option>
+                            - 
+                               
+                               <option value="947"  selected>  Llinars del Vallès</option>
+                            - 
+                               
+                               <option value="950" >  Lluçà</option>
+                            - 
+                               
+                               <option value="951" >  Malgrat de Mar</option>
+                            - 
+                               
+                               <option value="952" >  Malla</option>
+                            - 
+                               
+                               <option value="953" >  Manlleu</option>
+                            - 
+                               
+                               <option value="954" >  Manresa</option>
+                            - 
+                               
+                               <option value="1081" >  Marganell</option>
+                            - 
+                               
+                               <option value="955" >  Martorell</option>
+                            - 
+                               
+                               <option value="956" >  Martorelles</option>
+                            - 
+                               
+                               <option value="960" >  Masquefa</option>
+                            - 
+                               
+                               <option value="961" >  Matadepera</option>
+                            - 
+                               
+                               <option value="962" >  Mataró</option>
+                            - 
+                               
+                               <option value="963" >  Mediona</option>
+                            - 
+                               
+                               <option value="979" >  Moià</option>
+                            - 
+                               
+                               <option value="964" >  Molins de Rei</option>
+                            - 
+                               
+                               <option value="965" >  Mollet del Vallès</option>
+                            - 
+                               
+                               <option value="969" >  Monistrol de Calders</option>
+                            - 
+                               
+                               <option value="968" >  Monistrol de Montserrat</option>
+                            - 
+                               
+                               <option value="966" >  Montcada I Reixac</option>
+                            - 
+                               
+                               <option value="971" >  Montclar</option>
+                            - 
+                               
+                               <option value="972" >  Montesquiu</option>
+                            - 
+                               
+                               <option value="967" >  Montgat</option>
+                            - 
+                               
+                               <option value="973" >  Montmajor</option>
+                            - 
+                               
+                               <option value="974" >  Montmaneu</option>
+                            - 
+                               
+                               <option value="976" >  Montmeló</option>
+                            - 
+                               
+                               <option value="977" >  Montornès del Vallès</option>
+                            - 
+                               
+                               <option value="978" >  Montseny</option>
+                            - 
+                               
+                               <option value="970" >  Muntanyola</option>
+                            - 
+                               
+                               <option value="980" >  Mura</option>
+                            - 
+                               
+                               <option value="981" >  Navarcles</option>
+                            - 
+                               
+                               <option value="982" >  Navàs</option>
+                            - 
+                               
+                               <option value="984" >  Òdena</option>
+                            - 
+                               
+                               <option value="986" >  Olèrdola</option>
+                            - 
+                               
+                               <option value="987" >  Olesa de Bonesvalls</option>
+                            - 
+                               
+                               <option value="988" >  Olesa de Montserrat</option>
+                            - 
+                               
+                               <option value="989" >  Olivella</option>
+                            - 
+                               
+                               <option value="990" >  Olost</option>
+                            - 
+                               
+                               <option value="985" >  Olvan</option>
+                            - 
+                               
+                               <option value="991" >  Orís</option>
+                            - 
+                               
+                               <option value="992" >  Oristà</option>
+                            - 
+                               
+                               <option value="993" >  Orpí</option>
+                            - 
+                               
+                               <option value="994" >  Orrius (Òrrius)</option>
+                            - 
+                               
+                               <option value="995" >  Pacs del Penedès</option>
+                            - 
+                               
+                               <option value="996" >  Palafolls</option>
+                            - 
+                               
+                               <option value="997" >  Palau-solità i Plegamans</option>
+                            - 
+                               
+                               <option value="998" >  Pallejà</option>
+                            - 
+                               
+                               <option value="1000" >  Parets del Vallès</option>
+                            - 
+                               
+                               <option value="1001" >  Perafita</option>
+                            - 
+                               
+                               <option value="1002" >  Piera</option>
+                            - 
+                               
+                               <option value="1004" >  Pineda de Mar</option>
+                            - 
+                               
+                               <option value="1008" >  Polinyà</option>
+                            - 
+                               
+                               <option value="1009" >  Pontons</option>
+                            - 
+                               
+                               <option value="1012" >  Prats de Lluçanès</option>
+                            - 
+                               
+                               <option value="1069" >  Premià de Dalt</option>
+                            - 
+                               
+                               <option value="1013" >  Premià de Mar</option>
+                            - 
+                               
+                               <option value="1014" >  Puigdàlber</option>
+                            - 
+                               
+                               <option value="1015" >  Puig-Reig</option>
+                            - 
+                               
+                               <option value="1016" >  Pujalt</option>
+                            - 
+                               
+                               <option value="1018" >  Rajadell</option>
+                            - 
+                               
+                               <option value="1019" >  Rellinars</option>
+                            - 
+                               
+                               <option value="1020" >  Ripollet</option>
+                            - 
+                               
+                               <option value="1023" >  Roda de Ter</option>
+                            - 
+                               
+                               <option value="1024" >  Rubí</option>
+                            - 
+                               
+                               <option value="1025" >  Rubió</option>
+                            - 
+                               
+                               <option value="1148" >  Rupit I Pruit</option>
+                            - 
+                               
+                               <option value="1026" >  Sabadell</option>
+                            - 
+                               
+                               <option value="1027" >  Sagàs</option>
+                            - 
+                               
+                               <option value="1029" >  Saldes</option>
+                            - 
+                               
+                               <option value="1030" >  Sallent</option>
+                            - 
+                               
+                               <option value="1033" >  Sant Adrià de Besòs</option>
+                            - 
+                               
+                               <option value="1034" >  Sant Agustí de Lluçanès</option>
+                            - 
+                               
+                               <option value="1035" >  Sant Andreu de la Barca</option>
+                            - 
+                               
+                               <option value="1036" >  Sant Andreu de Llavaneres</option>
+                            - 
+                               
+                               <option value="1037" >  Sant Antoni de Vilamajor</option>
+                            - 
+                               
+                               <option value="1038" >  Sant Bartomeu del Grau</option>
+                            - 
+                               
+                               <option value="1039" >  Sant Boi de Llobregat</option>
+                            - 
+                               
+                               <option value="1040" >  Sant Boi de Lluçanès</option>
+                            - 
+                               
+                               <option value="1042" >  Sant Cebrià de Vallalta</option>
+                            - 
+                               
+                               <option value="1041" >  Sant Celoni</option>
+                            - 
+                               
+                               <option value="1043" >  Sant Climent de Llobregat</option>
+                            - 
+                               
+                               <option value="1044" >  Sant Cugat del Vallès</option>
+                            - 
+                               
+                               <option value="1045" >  Sant Cugat Sesgarrigues</option>
+                            - 
+                               
+                               <option value="1046" >  Sant Esteve de Palautordera</option>
+                            - 
+                               
+                               <option value="1047" >  Sant Esteve Sesrovires</option>
+                            - 
+                               
+                               <option value="1049" >  Sant Feliu de Codines</option>
+                            - 
+                               
+                               <option value="1050" >  Sant Feliu de Llobregat</option>
+                            - 
+                               
+                               <option value="1051" >  Sant Feliu Sasserra</option>
+                            - 
+                               
+                               <option value="1048" >  Sant Fost de Campsentelles</option>
+                            - 
+                               
+                               <option value="1052" >  Sant Fruitós de Bages</option>
+                            - 
+                               
+                               <option value="1054" >  Sant Hipòlit de Voltregà</option>
+                            - 
+                               
+                               <option value="1032" >  Sant Iscle de Vallalta</option>
+                            - 
+                               
+                               <option value="1055" >  Sant Jaume de Frontanyà</option>
+                            - 
+                               
+                               <option value="1057" >  Sant Joan de Vilatorrada</option>
+                            - 
+                               
+                               <option value="1056" >  Sant Joan Despí</option>
+                            - 
+                               
+                               <option value="1150" >  Sant Julià de Cerdanyola</option>
+                            - 
+                               
+                               <option value="1059" >  Sant Julià de Vilatorta</option>
+                            - 
+                               
+                               <option value="1060" >  Sant Just Desvern</option>
+                            - 
+                               
+                               <option value="1061" >  Sant Llorenç d'Hortons</option>
+                            - 
+                               
+                               <option value="1062" >  Sant Llorenç Savall</option>
+                            - 
+                               
+                               <option value="1064" >  Sant Martí d'Albars</option>
+                            - 
+                               
+                               <option value="1063" >  Sant Martí de Centelles</option>
+                            - 
+                               
+                               <option value="1065" >  Sant Martí de Tous</option>
+                            - 
+                               
+                               <option value="1066" >  Sant Martí Sarroca</option>
+                            - 
+                               
+                               <option value="1067" >  Sant Martí Sesgueioles</option>
+                            - 
+                               
+                               <option value="1068" >  Sant Mateu de Bages</option>
+                            - 
+                               
+                               <option value="1070" >  Sant Pere de Ribes</option>
+                            - 
+                               
+                               <option value="1071" >  Sant Pere de Riudebitlles</option>
+                            - 
+                               
+                               <option value="1072" >  Sant Pere de Torelló</option>
+                            - 
+                               
+                               <option value="1073" >  Sant Pere de Vilamajor</option>
+                            - 
+                               
+                               <option value="1028" >  Sant Pere Sallavinera</option>
+                            - 
+                               
+                               <option value="1074" >  Sant Pol de Mar</option>
+                            - 
+                               
+                               <option value="1075" >  Sant Quintí de Mediona</option>
+                            - 
+                               
+                               <option value="1076" >  Sant Quirze de Besora</option>
+                            - 
+                               
+                               <option value="1077" >  Sant Quirze del Vallès</option>
+                            - 
+                               
+                               <option value="1078" >  Sant Quirze Safaja</option>
+                            - 
+                               
+                               <option value="1079" >  Sant Sadurní d'Anoia</option>
+                            - 
+                               
+                               <option value="1080" >  Sant Sadurní d'Osormort</option>
+                            - 
+                               
+                               <option value="939" >  Sant Salvador de Guardiola</option>
+                            - 
+                               
+                               <option value="1101" >  Sant Vicenç de Castellet</option>
+                            - 
+                               
+                               <option value="1103" >  Sant Vicenç de Montalt</option>
+                            - 
+                               
+                               <option value="1104" >  Sant Vicenç de Torelló</option>
+                            - 
+                               
+                               <option value="1102" >  Sant Vicenç dels Horts</option>
+                            - 
+                               
+                               <option value="1082" >  Santa Cecília de Voltregà</option>
+                            - 
+                               
+                               <option value="1083" >  Santa Coloma de Cervelló</option>
+                            - 
+                               
+                               <option value="1084" >  Santa Coloma de Gramenet</option>
+                            - 
+                               
+                               <option value="1085" >  Santa Eugènia de Berga</option>
+                            - 
+                               
+                               <option value="1086" >  Santa Eulàlia de Riuprimer</option>
+                            - 
+                               
+                               <option value="1087" >  Santa Eulàlia de Ronçana</option>
+                            - 
+                               
+                               <option value="1088" >  Santa Fe del Penedès</option>
+                            - 
+                               
+                               <option value="1089" >  Santa Margarida de Montbui</option>
+                            - 
+                               
+                               <option value="1090" >  Santa Margarida i Els Monjos</option>
+                            - 
+                               
+                               <option value="1092" >  Santa Maria de Besora</option>
+                            - 
+                               
+                               <option value="1095" >  Santa Maria de Martorelles</option>
+                            - 
+                               
+                               <option value="1094" >  Santa Maria de Merlès</option>
+                            - 
+                               
+                               <option value="1096" >  Santa Maria de Miralles</option>
+                            - 
+                               
+                               <option value="1098" >  Santa Maria de Palautordera</option>
+                            - 
+                               
+                               <option value="1097" >  Santa Maria d'Oló</option>
+                            - 
+                               
+                               <option value="1099" >  Santa Perpètua de Mogoda</option>
+                            - 
+                               
+                               <option value="1100" >  Santa Susanna</option>
+                            - 
+                               
+                               <option value="1031" >  Santpedor</option>
+                            - 
+                               
+                               <option value="1106" >  Sentmenat</option>
+                            - 
+                               
+                               <option value="1108" >  Seva</option>
+                            - 
+                               
+                               <option value="1109" >  Sitges</option>
+                            - 
+                               
+                               <option value="1110" >  Sobremunt</option>
+                            - 
+                               
+                               <option value="1111" >  Sora</option>
+                            - 
+                               
+                               <option value="1112" >  Subirats</option>
+                            - 
+                               
+                               <option value="1113" >  Súria</option>
+                            - 
+                               
+                               <option value="1115" >  Tagamanent</option>
+                            - 
+                               
+                               <option value="1116" >  Talamanca</option>
+                            - 
+                               
+                               <option value="1117" >  Taradell</option>
+                            - 
+                               
+                               <option value="1114" >  Tavèrnoles</option>
+                            - 
+                               
+                               <option value="1119" >  Tavertet</option>
+                            - 
+                               
+                               <option value="1120" >  Teià</option>
+                            - 
+                               
+                               <option value="1118" >  Terrassa</option>
+                            - 
+                               
+                               <option value="1121" >  Tiana</option>
+                            - 
+                               
+                               <option value="1122" >  Tona</option>
+                            - 
+                               
+                               <option value="1123" >  Tordera</option>
+                            - 
+                               
+                               <option value="1124" >  Torelló</option>
+                            - 
+                               
+                               <option value="1126" >  Torrelavit</option>
+                            - 
+                               
+                               <option value="1127" >  Torrelles de Foix</option>
+                            - 
+                               
+                               <option value="1128" >  Torrelles de Llobregat</option>
+                            - 
+                               
+                               <option value="1129" >  Ullastrell</option>
+                            - 
+                               
+                               <option value="1130" >  Vacarisses</option>
+                            - 
+                               
+                               <option value="1131" >  Vallbona d'Anoia</option>
+                            - 
+                               
+                               <option value="1132" >  Vallcebre</option>
+                            - 
+                               
+                               <option value="1133" >  Vallgorguina</option>
+                            - 
+                               
+                               <option value="1134" >  Vallirana</option>
+                            - 
+                               
+                               <option value="1135" >  Vallromanes</option>
+                            - 
+                               
+                               <option value="1136" >  Veciana</option>
+                            - 
+                               
+                               <option value="1137" >  Vic</option>
+                            - 
+                               
+                               <option value="1138" >  Vilada</option>
+                            - 
+                               
+                               <option value="1140" >  Viladecans</option>
+                            - 
+                               
+                               <option value="1139" >  Viladecavalls</option>
+                            - 
+                               
+                               <option value="1144" >  Vilafranca del Penedès</option>
+                            - 
+                               
+                               <option value="1145" >  Vilalba Sasserra</option>
+                            - 
+                               
+                               <option value="1142" >  Vilanova de Sau</option>
+                            - 
+                               
+                               <option value="1141" >  Vilanova del Camí</option>
+                            - 
+                               
+                               <option value="1149" >  Vilanova del Vallès</option>
+                            - 
+                               
+                               <option value="1146" >  Vilanova i la Geltrú</option>
+                            - 
+                               
+                               <option value="1053" >  Vilassar de Dalt</option>
+                            - 
+                               
+                               <option value="1058" >  Vilassar de Mar</option>
+                            - 
+                               
+                               <option value="1143" >  Vilobí del Penedès</option>
+                            - 
+                               
+                               <option value="1147" >  Viver I Serrateix</option>
+                             
+                       </select>
+                        
+                   </td>
+              </tr>         
+                  
+                  
+              
+                  
+                  
+                                  
+                  
+                       
+                          
+                           <tr   > 
+                          <td  colspan="4" class="datos2" > 
+                              <ul  > 
+                                <strong> <li > AGÈNCIA DE L'HABITATGE DE CATALUNYA    </li></strong> 
+                                 <br> C. Diputació, 92 - Barcelona    
+                                  <br> Barcelona     
+                                    
+                                    <br> Tel. :  93 228 72 00 
+                                  
+                                  
+                                   
+                                   
+                                    
+                                      
+                                  <br> 
+                              </ul>
+                              </td>
+                           </tr>
+                       
+                          
+                           <tr   > 
+                          <td  colspan="4" class="datos2" > 
+                              <ul  > 
+                                <strong> <li > Consell Comarcal del Vallès Oriental    </li></strong> 
+                                 <br> C/ Miquel Ricomà, 46 - Granollers    
+                                  <br> Vallès Oriental     
+                                    
+                                    <br> Tel. :  938 600 700 
+                                  
+                                  
+                                   
+                                   
+                                    
+                                      
+                                  <br> 
+                              </ul>
+                              </td>
+                           </tr>
+                      
+               
+                  
+           
+        
+	  <div class="agendadcha">
+	  	<table border="0" cellspacing="0" cellpadding="0">
+
+	  	
+<!-- HORARIO -->
+<!-- 1. Cargamos los datos genéricos de la delegación seleccionada en el desplegable -->
+
+
+<!-- Cargamos los festivos de carácter nacional -->
+
+
+
+</table>
+	    <br>
+	    <table  border="0" align="right" cellpadding="0" cellspacing="0">
+                
+        </table>
+    
+	  </div>
+	 
+           </form>
+	  </div>
+	</div>
+</div>
+
+<!-- Fin Contenidos -->
+<div style="clear:both "></div>
+
+
+
+<div style="clear:both "></div>
+<!-- Inicio Pie -->
+<div id="contenedoraPie">
+	
+    			
+        <div id="bannerpie"> </div>
+	<div id="txtlegal" style=" color: #525252;">
+                <a href="http://web.gencat.cat/ca/menu-ajuda/ajuda/avis_legal/" target="_blank">
+                    Avís legal
+                </a>
+               <img src="/registre/img/enc_color01V.GIF">
+            &copy; 1995-2018 
+            <span class="txtlegal">
+                Generalitat de Catalunya
+            </span> 
+            <img src="/registre/img/enc_color01V.GIF">
+            Tots els drets reservats 
+           
+        </div>
+</div>
+<!-- Fin Contenido Web -->
+</body>
+</html>
+
+

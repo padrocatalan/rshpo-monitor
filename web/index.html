@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RSHPO Monitor · Habitatge protegit a Catalunya</title>
-<meta name="description" content="Eina ciutadana i no oficial per seguir els procediments d'adjudicació d'habitatge amb protecció oficial a Catalunya.">
+<meta name="claude:search" content="Web no oficial per entendre i seguir l'accés a l'habitatge amb protecció oficial a Catalunya. Explica què és el Registre de Sol·licitants, com s'adjudiquen els pisos i què cal fer un cop inscrit; permet desar un perfil amb municipis i modalitats, veure l'oficina d'habitatge que correspon i seguir procediments d'adjudicació. Targetes blanques sobre fons clar amb pestanyes.">
+<meta name="description" content="Eina ciutadana i no oficial per entendre i seguir l'accés a l'habitatge amb protecció oficial a Catalunya.">
 <meta name="theme-color" content="#14532d">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -18,118 +19,265 @@
     <img src="icon.svg" alt="" width="32" height="32">
     <div>
       <h1>RSHPO Monitor</h1>
-      <p class="sub">Habitatge protegit a Catalunya, en un sol lloc</p>
+      <p class="sub">Habitatge protegit a Catalunya, explicat i vigilat</p>
     </div>
   </div>
-  <p class="unofficial" role="note"><strong>Eina no oficial.</strong> No té cap relació amb la Generalitat ni amb l'Agència de l'Habitatge. La informació vàlida és sempre la de <a href="https://www.registresolicitants.cat/registre/" rel="noopener">registresolicitants.cat</a>.</p>
+  <p class="unofficial" role="note"><strong>Eina no oficial.</strong> No té cap relació amb la Generalitat ni amb l'Agència de l'Habitatge. La informació vàlida és sempre la de <a href="https://www.registresolicitants.cat/registre/" rel="noopener">registresolicitants.cat</a> i <a href="https://habitatge.gencat.cat/ca/inici/" rel="noopener">habitatge.gencat.cat</a>.</p>
 </header>
 
 <nav class="tabs" aria-label="Seccions">
   <button data-tab="inici" aria-current="page">Inici</button>
-  <button data-tab="anuncis">Anuncis</button>
+  <button data-tab="perfil">El meu perfil</button>
   <button data-tab="procediments">Procediments</button>
-  <button data-tab="avisos">Avisos</button>
-  <button data-tab="guia">Guia</button>
+  <button data-tab="anuncis">Anuncis</button>
+  <button data-tab="vull-un-pis">Vull un pis</button>
+  <button data-tab="ja-inscrit">Ja estic inscrit/a</button>
 </nav>
 
 <main id="main" tabindex="-1">
+  <!-- ============================================================ INICI -->
   <section id="inici" class="tab">
+    <div class="start">
+      <a class="big" href="#vull-un-pis" data-go="vull-un-pis">
+        <b>Vull un pis social o protegit</b>
+        <span>Què és el Registre, qui hi pot accedir, quins tipus de pisos hi ha i com s'adjudiquen.</span>
+      </a>
+      <a class="big" href="#ja-inscrit" data-go="ja-inscrit">
+        <b>Ja estic inscrit/a. I ara què?</b>
+        <span>Terminis, renovació, canvis de municipi, llistes, al·legacions i sorteigs.</span>
+      </a>
+    </div>
     <div class="status" id="status">Carregant dades…</div>
     <div id="mine-box"></div>
-    <h2>Darreres novetats</h2>
+    <h2>Darreres novetats a tot Catalunya</h2>
     <ol class="cards" id="latest"></ol>
   </section>
 
-  <section id="anuncis" class="tab" hidden>
-    <h2>Notificacions i anuncis del Registre</h2>
-    <form class="filters" id="f-anuncis" onsubmit="return false">
-      <label>Cerca <input type="search" name="q" placeholder="Municipi, promotora, carrer…"></label>
-      <label>Municipi <select name="mun"><option value="">Tots</option></select></label>
-      <label>Tipus <select name="tipus"><option value="">Tots</option></select></label>
-      <label>Règim <select name="regim"><option value="">Tots</option></select></label>
-      <label class="check"><input type="checkbox" name="mine"> Només els meus municipis</label>
-    </form>
-    <p class="count" id="c-anuncis" aria-live="polite"></p>
-    <ol class="cards" id="l-anuncis"></ol>
-    <button class="more" id="more-anuncis" hidden>Mostra'n més</button>
+  <!-- ============================================================ PERFIL -->
+  <section id="perfil" class="tab" hidden>
+    <h2>El meu perfil</h2>
+    <p class="hint">Es desa només en aquest dispositiu. No l'enviem enlloc i no et demanem cap dada personal.</p>
+
+    <div class="panel">
+      <h3>On estàs empadronat/da?</h3>
+      <div class="picker">
+        <input type="search" id="p-residencia" list="mun-list" placeholder="Escriu el teu municipi…" aria-label="Municipi d'empadronament" autocomplete="off">
+        <datalist id="mun-list"></datalist>
+      </div>
+      <div id="p-oficina" aria-live="polite"></div>
+    </div>
+
+    <div class="panel">
+      <h3>Estàs inscrit/a al Registre?</h3>
+      <div class="seg" role="radiogroup" aria-label="Estat de la inscripció">
+        <label><input type="radio" name="inscrit" value="si"> Sí</label>
+        <label><input type="radio" name="inscrit" value="no"> Encara no</label>
+        <label><input type="radio" name="inscrit" value="nose"> No ho sé</label>
+      </div>
+      <div id="p-inscrit-si" hidden>
+        <label class="field">Data de la inscripció o de la darrera renovació
+          <input type="date" id="p-data-inscripcio"></label>
+        <p id="p-caducitat" class="small" aria-live="polite"></p>
+      </div>
+      <p id="p-inscrit-no" class="small" hidden>Mira la guia <a href="#vull-un-pis" data-go="vull-un-pis">«Vull un pis»</a> per saber com inscriure't.</p>
+      <p id="p-inscrit-nose" class="small" hidden>Ho pots comprovar a l'àrea privada oficial amb idCAT Mòbil o certificat digital: <a href="https://www.registresolicitants.cat/registre/paginas/consultaTuParticipacion.jsp" rel="noopener">Consulta la teva participació</a>, o preguntant a la teva oficina d'habitatge.</p>
+    </div>
+
+    <div class="panel">
+      <h3>Municipis on vols habitatge</h3>
+      <p class="small">Han de coincidir amb els que consten a la teva inscripció: només participes als procediments dels municipis que hi tens.</p>
+      <div class="picker">
+        <input type="search" id="mun-search" list="mun-list" placeholder="Afegeix un municipi…" aria-label="Afegeix un municipi" autocomplete="off">
+        <button id="mun-add">Afegeix</button>
+      </div>
+      <ul class="chips" id="mine-list" aria-live="polite"></ul>
+    </div>
+
+    <div class="panel">
+      <h3>Què busques?</h3>
+      <div class="checks" id="p-modalitats">
+        <label><input type="checkbox" value="compra"> Compra</label>
+        <label><input type="checkbox" value="lloguer"> Lloguer</label>
+        <label><input type="checkbox" value="opcio_compra"> Lloguer amb opció de compra</label>
+        <label><input type="checkbox" value="dret_superficie"> Dret de superfície</label>
+      </div>
+      <p class="small">Si no en marques cap, et mostrarem totes les modalitats.</p>
+    </div>
+
+    <div class="panel">
+      <h3>Vull canviar els municipis o les modalitats de la meva inscripció</h3>
+      <p>Aquesta web no modifica la teva inscripció. Per canviar els municipis, les modalitats o qualsevol dada (ingressos, unitat de convivència…) has de presentar una <strong>sol·licitud de modificació de la inscripció</strong> (instància) a l'oficina d'habitatge que et correspon. Els requisits s'han de mantenir durant tota la vigència de la inscripció.</p>
+      <div id="p-oficina-2"></div>
+    </div>
+
+    <div class="panel">
+      <h3>Procediments que segueixo</h3>
+      <p class="small">Marca «Segueix-lo» a la pestanya <a href="#procediments" data-go="procediments">Procediments</a> per als que t'interessin o on surts a les llistes.</p>
+      <ol class="cards" id="p-seguits"></ol>
+    </div>
+
+    <div class="panel" id="avisos">
+      <h3>Rep avisos dels teus municipis</h3>
+      <ul class="channels">
+        <li><b>En aquest dispositiu.</b> Si instal·les l'app (menú del navegador → «Afegeix a la pantalla d'inici») i hi dones permís, t'avisarà de les novetats dels teus municipis i dels procediments que segueixes cada vegada que l'obris.
+          <div><button id="notif-btn">Activa les notificacions</button> <span class="small" id="notif-state"></span></div></li>
+        <li><b>RSS.</b> Un canal per municipi per al teu lector de notícies: <span id="feed-list"></span></li>
+        <li><b>Telegram.</b> <span id="tg-box"></span> Cada missatge porta etiquetes del municipi (p. ex. <code>#llinars_del_valles</code>) per poder-los cercar.</li>
+      </ul>
+    </div>
   </section>
 
+  <!-- ============================================================ PROCEDIMENTS -->
   <section id="procediments" class="tab" hidden>
     <h2>Procediments d'adjudicació</h2>
-    <p class="hint">Per participar-hi cal estar inscrit al Registre <strong>abans de la data límit d'inscripció</strong> i complir els requisits de les bases de cada procediment.</p>
+    <p class="hint">Per participar-hi cal estar inscrit/a al Registre <strong>abans de l'inici del procediment</strong>, tenir-hi el municipi i complir els requisits de les bases.</p>
     <form class="filters" id="f-procs" onsubmit="return false">
       <label>Municipi <select name="mun"><option value="">Tots</option></select></label>
+      <label class="check"><input type="checkbox" name="mine"> Només els meus municipis</label>
       <label class="check"><input type="checkbox" name="tancats"> Mostra també els tancats</label>
     </form>
     <p class="count" id="c-procs" aria-live="polite"></p>
     <ol class="cards" id="l-procs"></ol>
   </section>
 
-  <section id="avisos" class="tab" hidden>
-    <h2>Rep avisos</h2>
-    <div class="panel">
-      <h3>1. Tria els teus municipis</h3>
-      <p>Els anuncis d'aquests municipis apareixeran destacats a l'inici. Es desa només en aquest dispositiu.</p>
-      <div class="picker">
-        <input type="search" id="mun-search" list="mun-list" placeholder="Escriu un municipi…" aria-label="Afegeix un municipi">
-        <datalist id="mun-list"></datalist>
-        <button id="mun-add">Afegeix</button>
-      </div>
-      <ul class="chips" id="mine-list" aria-live="polite"></ul>
-    </div>
-    <div class="panel">
-      <h3>2. Telegram</h3>
-      <p>El canal publica cada novetat amb etiquetes del municipi (p. ex. <code>#badalona</code>) i del règim (<code>#lloguer</code>, <code>#venda</code>), perquè puguis cercar-les dins del canal.</p>
-      <p id="tg-box"></p>
-    </div>
-    <div class="panel">
-      <h3>3. RSS / Atom</h3>
-      <p>Subscriu-t'hi des de qualsevol lector de notícies (Feedly, Inoreader, NetNewsWire…).</p>
-      <ul class="feeds" id="feed-list"></ul>
-    </div>
-    <div class="panel">
-      <h3>4. Notificacions en aquest dispositiu</h3>
-      <p>Si instal·les l'app (menú del navegador → «Afegeix a la pantalla d'inici») i hi dones permís, t'avisarà de les novetats dels teus municipis cada vegada que l'obris. Les notificacions push amb l'app tancada arribaran en una propera versió.</p>
-      <button id="notif-btn">Activa les notificacions</button>
-      <p class="small" id="notif-state"></p>
-    </div>
+  <!-- ============================================================ ANUNCIS -->
+  <section id="anuncis" class="tab" hidden>
+    <h2>Notificacions i anuncis del Registre</h2>
+    <form class="filters" id="f-anuncis" onsubmit="return false">
+      <label>Cerca <input type="search" name="q" placeholder="Municipi, promotora, carrer…"></label>
+      <label>Municipi <select name="mun"><option value="">Tots</option></select></label>
+      <label>Tipus <select name="tipus"><option value="">Tots</option></select></label>
+      <label>Modalitat <select name="modalitat"><option value="">Totes</option></select></label>
+      <label class="check"><input type="checkbox" name="mine"> Només el meu perfil</label>
+    </form>
+    <p class="count" id="c-anuncis" aria-live="polite"></p>
+    <ol class="cards" id="l-anuncis"></ol>
+    <button class="more" id="more-anuncis" hidden>Mostra'n més</button>
   </section>
 
-  <section id="guia" class="tab" hidden>
-    <h2>Guia per buscar habitatge protegit</h2>
+  <!-- ============================================================ VULL UN PIS -->
+  <section id="vull-un-pis" class="tab doc" hidden>
+    <h2>Vull un pis social o protegit: per on començo?</h2>
+    <p class="lead">Quan es parla de «pis social» se solen barrejar coses diferents. La via principal és l'<strong>habitatge amb protecció oficial (HPO)</strong>, i per accedir-hi cal estar inscrit/a al <strong>Registre de Sol·licitants d'HPO</strong>.</p>
+    <nav class="toc" aria-label="Apartats">
+      <a href="#g-tipus">Tipus d'ajuda</a><a href="#g-registre">El Registre</a><a href="#g-requisits">Requisits</a><a href="#g-regims">Règims i ingressos</a><a href="#g-modalitats">Modalitats</a><a href="#g-qui">Qui construeix</a><a href="#g-adjudicacio">Com s'adjudica</a><a href="#g-propi">Registres municipals</a><a href="#g-normativa">Normativa</a>
+    </nav>
+
+    <h3 id="g-tipus">1. Quin tipus d'ajuda necessito?</h3>
+    <ul class="opts">
+      <li><b>Habitatge amb protecció oficial (HPO)</b> de compra, lloguer, lloguer amb opció de compra o dret de superfície, a preu limitat. Cal inscriure's al Registre. És el que segueix aquesta web.</li>
+      <li><b>Habitatges de l'Agència de l'Habitatge</b>: l'Agència ofereix habitatges de lloguer, de compra i de lloguer amb opció de compra a preu assequible. Té un cercador propi a <a href="https://agenciahabitatge.gencat.cat" rel="noopener">agenciahabitatge.gencat.cat</a>.</li>
+      <li><b>Borses de mediació per al lloguer social</b>: fan de mediadores entre propietaris i llogaters que busquen preus assequibles.</li>
+      <li><b>Si estàs en risc de perdre l'habitatge</b> (desnonament, impagaments), adreça't de seguida a l'oficina d'habitatge o als serveis socials del teu ajuntament. Hi ha <a href="https://habitatge.gencat.cat/ca/ambits/mesures-evitar-perdua-habitatge/prestacions-especial-urgencia/" rel="noopener">prestacions d'especial urgència</a> i procediments de <a href="https://habitatge.gencat.cat/ca/ambits/mesures-evitar-perdua-habitatge/reallotjament-emergencia/" rel="noopener">reallotjament d'emergència</a>.</li>
+      <li><b>Ajuts per pagar el lloguer</b> d'un pis del mercat lliure: consulta els <a href="https://habitatge.gencat.cat/ca/ajuts/ajuts-pagament-habitatge/" rel="noopener">ajuts al pagament de l'habitatge</a>.</li>
+    </ul>
+    <p class="src">Font: <a href="https://habitatge.gencat.cat/ca/ambits/Habitatge-proteccio-oficial/faqs-acces-habitatge/" rel="noopener">habitatge.gencat.cat, preguntes freqüents d'accés a l'habitatge</a>.</p>
+
+    <h3 id="g-registre">2. Què és el Registre de Sol·licitants d'HPO</h3>
+    <ul>
+      <li>És un registre públic i <strong>permanent</strong>: no hi ha terminis per inscriure-s'hi i ho pot fer qualsevol persona que resideixi en un municipi de Catalunya, en qualsevol moment.</li>
+      <li>Estar-hi inscrit/a és <strong>imprescindible</strong> per poder ser adjudicatari/ària d'un habitatge amb protecció oficial.</li>
+      <li>Als procediments d'adjudicació hi participen les persones inscrites que compleixen els requisits i que <strong>s'havien inscrit abans de l'inici</strong> d'aquell procediment. Per això convé inscriure's com abans millor.</li>
+      <li>La inscripció té una <strong>vigència de dos anys</strong> i s'ha de renovar.</li>
+    </ul>
+    <p><a class="btn" href="https://www.registresolicitants.cat/registre/solicitud/index.jsp" rel="noopener">Sol·licitud d'inscripció (web oficial)</a> <span class="small">També la pots presentar a la teva oficina d'habitatge. Consulta <a href="#perfil" data-go="perfil">quina et correspon</a>.</span></p>
+    <p class="src">Font: <a href="https://www.registresolicitants.cat/registre/paginas/02_Sghp.jsp" rel="noopener">Què és el Registre</a> (Decret 106/2009).</p>
+
+    <h3 id="g-requisits">3. Qui s'hi pot inscriure i quins requisits cal complir</h3>
+    <p>S'hi poden inscriure persones soles o unitats de convivència (persones que viuen juntes o es comprometen a fer-ho, siguin o no família). Una persona no pot ser en dues sol·licituds alhora. Requisits:</p>
+    <ul>
+      <li>Ser major d'edat o estar emancipat/da.</li>
+      <li>Estar empadronat/da en un municipi de Catalunya.</li>
+      <li><strong>Tenir necessitat d'habitatge</strong>: no tenir-ne cap en propietat, dret de superfície o usdefruit, o que el que tens no sigui adequat (en ruïna, infrahabitatge, adjudicat a l'altre cònjuge en un divorci, abandonament del domicili per maltractaments denunciats, manca d'accessibilitat amb mobilitat reduïda, sobreocupació…). Viure de lloguer no impedeix inscriure's.</li>
+      <li>No superar el <strong>límit d'ingressos</strong> de la modalitat a què optes.</li>
+      <li>No estar en cap causa d'exclusió: qui renuncia sense causa justificada a participar en un procediment o a un habitatge adjudicat, o a qui se li revoca la inscripció, <strong>no s'hi pot tornar a inscriure durant cinc anys</strong>.</li>
+    </ul>
+    <p>Documentació habitual: sol·licitud signada per tots els majors d'edat de la unitat de convivència, DNI/NIE, llibre de família o document de convivència o de parella estable, certificat d'empadronament amb la data d'alta i justificants d'ingressos (declaració de la renda, certificats…). Els requisits s'han de mantenir durant tota la vigència de la inscripció.</p>
+    <p class="src">Font: <a href="https://www.registresolicitants.cat/registre/paginas/pagina.jsp?idPagina=11" rel="noopener">Requisits i documentació</a>.</p>
+
+    <h3 id="g-regims">4. Règims de protecció i límits d'ingressos</h3>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Règim</th><th>Ingressos familiars ponderats màxims</th></tr></thead>
+      <tbody>
+        <tr><td>Règim especial</td><td>2,5 vegades l'IRSC</td></tr>
+        <tr><td>Règim general</td><td>5 vegades l'IRSC en àrees de demanda residencial forta i acreditada; 5,5 vegades a la resta</td></tr>
+        <tr><td>Preu concertat</td><td>6,5 vegades l'IRSC</td></tr>
+      </tbody>
+    </table></div>
+    <p>L'IRSC és l'Indicador de Renda de Suficiència de Catalunya. El límit concret en euros depèn del règim, del nombre de membres de la unitat de convivència i de la zona del municipi. Una mateixa promoció pot tenir habitatges de règims diferents.</p>
+    <p><a class="btn" href="https://habitatge.gencat.cat/ca/ambits/preus-ingressos-i-zones/taules-dingressos-de-referencia-en-materia-dhabitatge-/taules-dingressos-per-accedir-a-un-habitatge-protegit/" rel="noopener">Taules d'ingressos actualitzades</a> <span class="small" id="g-ingressos-state"></span></p>
+    <p class="src">Font: <a href="https://habitatge.gencat.cat/ca/ambits/Habitatge-proteccio-oficial/hpo/" rel="noopener">habitatge.gencat.cat, Habitatge amb protecció oficial</a>.</p>
+
+    <h3 id="g-modalitats">5. Modalitats: compra, lloguer i altres</h3>
+    <dl class="defs">
+      <dt>Compra</dt><dd>Compres l'habitatge a un preu màxim fixat per la Generalitat. L'has de destinar a residència habitual i permanent i no el pots llogar ni cedir sense autorització de l'Agència. No pots ser titular d'un altre habitatge protegit; en general tampoc d'un habitatge lliure, amb excepcions.</dd>
+      <dt>Lloguer</dt><dd>La renda està limitada. L'habitatge també ha de ser el teu domicili habitual.</dd>
+      <dt>Lloguer amb opció de compra</dt><dd>Llogues l'habitatge i, al cap d'un temps, el pots comprar en les condicions que fixen les bases.</dd>
+      <dt>Dret de superfície</dt><dd>Compres l'edifici (l'habitatge) per un període determinat, però no el sòl. En acabar el període, la propietat torna a l'Administració.</dd>
+    </dl>
+    <p class="small">Durada de la protecció: indefinida en sòl de reserva per a HPO o de patrimoni públic; en altres casos, 10 o 5 anys, segons si el municipi és en una àrea de demanda forta, o el que fixi la qualificació.</p>
+    <p class="src">Fonts: <a href="https://habitatge.gencat.cat/ca/ambits/Habitatge-proteccio-oficial/hpo/" rel="noopener">habitatge.gencat.cat</a> i <a href="https://www.registresolicitants.cat/registre/paginas/pagina.jsp?idPagina=11" rel="noopener">glossari del Registre</a>.</p>
+
+    <h3 id="g-qui">6. Qui construeix els habitatges protegits</h3>
+    <p>Un habitatge és protegit perquè l'Agència de l'Habitatge el declara (el «qualifica») així a petició del promotor, que pot ser <strong>públic</strong> (per exemple, ajuntaments i les seves empreses, ens metropolitans com l'IMPSOL o la Generalitat a través de l'Incasòl) o <strong>privat</strong> (empreses, i també fundacions i cooperatives). Als anuncis del Registre hi surten promocions de tots dos tipus. El <a href="https://habitatge.gencat.cat/ca/ambits/pla-50000-habitatges/" rel="noopener">Pla 50.000 habitatges</a> de la Generalitat preveu més habitatge assequible fins al 2030, sobretot de lloguer.</p>
+    <div id="g-qui-dades"></div>
+    <p class="src">Fonts: <a href="https://habitatge.gencat.cat/ca/ambits/Habitatge-proteccio-oficial/hpo/" rel="noopener">habitatge.gencat.cat</a>, <a href="https://habitatge.gencat.cat/ca/ambits/Habitatge-proteccio-oficial/faqs-acces-habitatge/" rel="noopener">preguntes freqüents</a> i els anuncis del Registre.</p>
+
+    <h3 id="g-adjudicacio">7. Com s'adjudica un habitatge, pas a pas</h3>
     <ol class="steps">
-      <li><h3>Inscriu-te al Registre</h3>
-        <p>Sense inscripció no pots participar en cap adjudicació d'habitatge amb protecció oficial gestionada pel Registre. Consulta els requisits i la documentació abans de començar.</p>
-        <p><a href="https://www.registresolicitants.cat/registre/solicitud/index.jsp" rel="noopener">Sol·licitud d'inscripció (web oficial)</a></p></li>
-      <li><h3>Mantén la inscripció vigent</h3>
-        <p>La inscripció té una vigència limitada i s'ha de renovar. Apunta't la data de caducitat i comunica qualsevol canvi en la teva unitat de convivència o en els ingressos.</p>
-        <p><a href="https://www.registresolicitants.cat/registre/solicitud/renovacion.jsp" rel="noopener">Renovació de la inscripció (web oficial)</a></p></li>
-      <li><h3>Comprova si compleixes els límits d'ingressos</h3>
-        <p>Depenen del règim de l'habitatge (general, especial, preu concertat…), dels membres de la unitat de convivència i de la zona.</p>
-        <p id="g-ingressos"></p></li>
-      <li><h3>Vigila les alertes</h3>
-        <p>Una <strong>alerta</strong> avisa que, en un termini que normalment és de 30 o 60 dies, es publicarà un procediment d'adjudicació. És el moment de revisar que la teva inscripció inclogui aquell municipi i règim.</p></li>
-      <li><h3>Llegeix les bases i respecta els terminis</h3>
-        <p>Cada procediment té llistes provisionals, un termini d'al·legacions i llistes definitives. Si no surts a les provisionals i creus que hi hauries de ser, presenta al·legacions dins del termini.</p></li>
-      <li><h3>Consulta la teva participació</h3>
-        <p>Amb idCAT Mòbil o certificat digital, a l'àrea privada oficial. Aquesta eina no et demanarà mai les teves credencials.</p>
-        <p><a href="https://www.registresolicitants.cat/registre/paginas/consultaTuParticipacion.jsp" rel="noopener">Consulta la teva participació (web oficial)</a></p></li>
+      <li><b>Alerta.</b> Sovint el Registre publica abans una alerta: en 30 o 60 dies es publicarà un procediment en aquell municipi.</li>
+      <li><b>Inici del procediment.</b> Comença l'endemà de publicar la resolució d'inici, amb les bases: habitatges, règims, preus i requisits.</li>
+      <li><b>Llista provisional</b> de les persones inscrites que compleixen els requisits. Si hi ha contingents especials, tenen llistes separades.</li>
+      <li><b>Al·legacions:</b> 10 dies hàbils des de l'endemà de la publicació. L'Administració les resol en un màxim de 20 dies hàbils.</li>
+      <li><b>Llista definitiva.</b> En els 3 dies hàbils següents es fixen el dia, l'hora i el lloc del sorteig.</li>
+      <li><b>Sorteig</b> i llista provisional de persones seleccionades, per ordre. També en surt una llista d'espera.</li>
+      <li><b>Acreditació:</b> com a màxim 15 dies després et requereixen la documentació, i tens <strong>10 dies hàbils</strong> per presentar-la. Si no ho fas, s'entén que hi renuncies. Sortir a la llista provisional encara no et fa adjudicatari/ària.</li>
+      <li><b>Adjudicació</b> per ordre de llista, i <b>formalització</b>: contracte amb el promotor i visat de l'Administració. Tens <strong>3 mesos</strong> per ocupar l'habitatge des del lliurament de claus.</li>
     </ol>
+    <p class="src">Fonts: <a href="https://www.registresolicitants.cat/registre/paginas/04_Adjudicacion.jsp" rel="noopener">Procediment d'adjudicació</a> i <a href="https://www.registresolicitants.cat/registre/paginas/06_FormalizacionAdjudicacion.jsp" rel="noopener">Formalització</a> (Decret 106/2009 i Instrucció 2/2021).</p>
 
-    <h2>Pàgines de referència de la Generalitat</h2>
-    <p class="hint">Les revisem automàticament i t'avisem quan canvien.</p>
+    <h3 id="g-propi">8. Municipis amb registre propi</h3>
+    <p>Si estàs empadronat/da a <strong>Barcelona</strong>, t'has d'inscriure al registre d'habitatge protegit de la ciutat (Consorci de l'Habitatge de Barcelona). També tenen registre propi: <span id="g-propi-llista"></span>. En aquests municipis, adreça't a l'oficina local per inscriure't.</p>
+    <p class="src">Font: <a href="https://habitatge.gencat.cat/ca/ambits/Habitatge-proteccio-oficial/faqs-acces-habitatge/" rel="noopener">habitatge.gencat.cat, preguntes freqüents</a>.</p>
+
+    <h3 id="g-normativa">9. Normativa vigent en què es basa aquesta guia</h3>
+    <ul class="small">
+      <li>Llei 18/2007, de 28 de desembre, del dret a l'habitatge.</li>
+      <li>Decret 106/2009, de 19 de maig, que regula el Registre de Sol·licitants d'HPO de Catalunya i els procediments d'adjudicació.</li>
+      <li>Decret 75/2014, de 27 de maig, del Pla per al dret a l'habitatge, modificat pel Decret llei 17/2019, de 23 de desembre.</li>
+      <li>Instrucció 2/2021 relativa als procediments d'adjudicació d'HPO.</li>
+      <li>Decret llei 2/2025, de 25 de febrer (límits d'ingressos dels habitatges qualificats a partir del 27/02/2025).</li>
+    </ul>
+    <p class="src">Llista completa i textos a la pàgina <a href="https://www.registresolicitants.cat/registre/apuntate/01_normativa.jsp" rel="noopener">Normativa en vigor del Registre</a>. Guia revisada el <time datetime="2026-12-08">8 de desembre de 2026</time>. Detectem automàticament els canvis a les pàgines oficials de referència (<a href="#ja-inscrit" data-go="ja-inscrit">vegeu-les</a>).</p>
+  </section>
+
+  <!-- ============================================================ JA INSCRIT -->
+  <section id="ja-inscrit" class="tab doc" hidden>
+    <h2>Ja estic inscrit/a. I ara què?</h2>
+    <p class="lead" id="ji-intro">Estar inscrit/a no vol dir que t'assignin un pis automàticament: participes als sorteigs dels procediments dels municipis que tens a la inscripció. Això és el que pots fer.</p>
+    <ol class="checklist" id="ji-list">
+      <li data-k="caducitat"><b>Vigila la data de caducitat.</b> La inscripció dura <strong>dos anys</strong>. Renova-la abans que caduqui, perquè si no, deixaràs de participar en els procediments nous. <a href="https://www.registresolicitants.cat/registre/solicitud/renovacion.jsp" rel="noopener">Renovació (web oficial)</a>. <span class="personal" id="ji-caducitat"></span></li>
+      <li data-k="municipis"><b>Revisa els municipis i les modalitats</b> que tens a la inscripció: només entres als procediments d'aquells municipis. Si els vols canviar, presenta una sol·licitud de modificació (instància) a la teva oficina d'habitatge. <span class="personal" id="ji-oficina"></span></li>
+      <li data-k="dades"><b>Mantén les dades al dia.</b> Comunica els canvis d'ingressos, de domicili o de membres de la unitat de convivència. Els requisits s'han de mantenir durant tota la vigència.</li>
+      <li data-k="avisos"><b>Activa els avisos dels teus municipis.</b> Les alertes s'avancen 30 o 60 dies a l'obertura d'un procediment. <a href="#perfil" data-go="perfil">Configura el perfil i els avisos</a>.</li>
+      <li data-k="procediment"><b>Quan s'obre un procediment al teu municipi</b>, llegeix-ne les bases (habitatges, règims, preus, contingents). Normalment no has de presentar cap sol·licitud: la llista provisional es fa amb les persones inscrites que compleixen els requisits. Si et sembla que t'interessa, <a href="#procediments" data-go="procediments">segueix-lo</a>.</li>
+      <li data-k="provisional"><b>Llista provisional:</b> comprova si hi surts. Si no hi ets i creus que hi hauries de ser, tens <strong>10 dies hàbils</strong> per presentar al·legacions.</li>
+      <li data-k="sorteig"><b>Sorteig:</b> si surts a la llista de persones seleccionades, et requeriran la documentació i tindràs <strong>10 dies hàbils</strong> per presentar-la. Si no ho fas, s'entén que hi renuncies. També hi ha una llista d'espera per si algú renuncia.</li>
+      <li data-k="renuncia"><b>No renunciïs sense causa justificada.</b> Renunciar a participar o a un habitatge adjudicat sense una causa justificada impedeix tornar-te a inscriure durant <strong>cinc anys</strong>.</li>
+      <li data-k="consulta"><b>Consulta la teva participació</b> a l'àrea privada oficial, amb idCAT Mòbil o certificat digital. Aquesta web no et demanarà mai credencials. <a href="https://www.registresolicitants.cat/registre/paginas/consultaTuParticipacion.jsp" rel="noopener">Consulta la teva participació</a></li>
+      <li data-k="reclamacio"><b>Si no hi estàs d'acord</b> amb un acte del Registre, pots presentar un escrit d'impugnació a la <a href="https://www.registresolicitants.cat/registre/paginas/05_ComisionReclamacion.jsp" rel="noopener">Comissió de Reclamacions d'Habitatge Protegit</a> en el termini d'<strong>un mes</strong> des de la notificació o publicació. Si en un mes no et responen, s'entén desestimada.</li>
+    </ol>
+    <p class="src">Fonts: <a href="https://www.registresolicitants.cat/registre/paginas/02_Sghp.jsp" rel="noopener">Què és el Registre</a>, <a href="https://www.registresolicitants.cat/registre/paginas/pagina.jsp?idPagina=11" rel="noopener">Requisits</a>, <a href="https://www.registresolicitants.cat/registre/paginas/04_Adjudicacion.jsp" rel="noopener">Procediment d'adjudicació</a>.</p>
+
+    <h3>Pàgines oficials de referència que vigilem</h3>
     <ul class="cards" id="g-pages"></ul>
-
-    <h2>Notícies d'habitatge</h2>
+    <h3>Notícies d'habitatge de la Generalitat</h3>
     <ul class="cards" id="g-news"></ul>
-
-    <h2>Sobre aquesta eina</h2>
-    <p>Projecte ciutadà de codi obert que llegeix periòdicament la informació pública de <a href="https://www.registresolicitants.cat/registre/" rel="noopener">registresolicitants.cat</a> i <a href="https://habitatge.gencat.cat/ca/inici/" rel="noopener">habitatge.gencat.cat</a> per facilitar-ne el seguiment. No recull dades personals: els teus municipis preferits es desen només al teu dispositiu. Tampoc no reprodueix els llistats de persones admeses ni els resultats dels sorteigs; només hi enllaça.</p>
   </section>
 </main>
 
 <footer class="foot">
-  <p>Dades: <span id="updated">—</span>. Fonts: Registre de Sol·licitants d'HPO i habitatge.gencat.cat.</p>
+  <p>Dades: <span id="updated">—</span>. Fonts: Registre de Sol·licitants d'HPO i habitatge.gencat.cat. Projecte ciutadà de codi obert: no reprodueix els llistats de persones ni els resultats dels sorteigs; només hi enllaça.</p>
 </footer>
 
 <script src="config.js"></script>

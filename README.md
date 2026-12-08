@@ -16,6 +16,22 @@ Eina ciutadana **no oficial** per seguir la informació pública del
 | habitatge.gencat.cat · Actualitat | Notes de premsa sobre habitatge protegit o assequible | …n'hi ha una de nova i és rellevant |
 | habitatge.gencat.cat · pàgines de referència | Límits d'ingressos, preus màxims, zones, ajuts al lloguer, preguntes freqüents sobre l'HPO | …canvia el contingut de la pàgina |
 
+A més, la web inclou:
+
+- **Guia «Vull un pis social o protegit»**: tipus d'ajuda, què és el Registre, requisits, règims i
+  límits d'ingressos, modalitats (compra, lloguer, lloguer amb opció de compra, dret de superfície),
+  qui construeix, com s'adjudica i municipis amb registre propi. Cada apartat cita la font oficial.
+- **Guia «Ja estic inscrit/a, i ara què?»**: caducitat i renovació, canvis de municipis o de
+  modalitats (instància a l'oficina), llistes, al·legacions, sorteig, renúncies i reclamacions.
+- **Perfil** (només al dispositiu): municipi d'empadronament, inscripció i data (en calcula la
+  caducitat), municipis sol·licitats, modalitats i procediments que se segueixen.
+- **Quina oficina et correspon**: directori extret de la cita prèvia del Registre per a cada
+  municipi (`web/data/oficines_oficial.json`), més les correccions de
+  `scraper/oficines_locals.json` per a casos que la web oficial no recull (indicant-ne la font i si
+  estan confirmades).
+- **Seguiment de procediments**: fase actual (llistes, termini d'al·legacions, sorteig…), què cal
+  fer en cada moment i avisos quan hi apareixen documents nous.
+
 **Privacitat.** No es descarreguen ni es reprodueixen els llistats de persones admeses ni els
 resultats dels sorteigs (`listadoCupos.jsp`), perquè contenen dades personals: només s'hi enllaça.
 L'app no demana mai credencials. Els municipis preferits es desen al dispositiu (`localStorage`).
@@ -50,6 +66,9 @@ cd ../web && python -m http.server 8000   # http://localhost:8000
 La primera execució llegeix 40 pàgines d'anuncis (uns 200 anuncis) i triga uns 10 minuts per la
 pausa d'1,5 s entre peticions. Les següents només llegeixen el que és nou (≈ 30 peticions).
 La primera execució no genera avisos, perquè tot seria «nou».
+
+El directori d'oficines es descarrega a part (≈950 peticions; el workflow ho fa el dia 2 de cada mes):
+`python -m rshpo.main --data ../web/data --oficines`.
 
 Variables d'entorn: `RSHPO_MAX_PAGES` (pàgines d'anuncis, 40 per defecte), `RSHPO_DELAY` (segons
 entre peticions), `RSHPO_SITE_URL` (URL pública de la web, per als canals), `TELEGRAM_BOT_TOKEN`

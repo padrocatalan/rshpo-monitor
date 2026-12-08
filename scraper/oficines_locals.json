@@ -1,0 +1,35 @@
+{
+  "_doc": "Correccions i afegits al directori d'oficines que publica el Registre (cita prèvia). Cada entrada ha d'indicar la font. 'confirmat': false vol dir que cal verificar-ho abans de fer-hi confiança.",
+  "registre_propi": {
+    "font": "https://habitatge.gencat.cat/ca/ambits/Habitatge-proteccio-oficial/faqs-acces-habitatge/",
+    "revisat": "2026-12-08",
+    "nota": "Si estàs empadronat/da en un d'aquests municipis, t'has d'inscriure al registre del teu municipi, a través de l'oficina local corresponent.",
+    "municipis": [
+      "Argentona", "Badalona", "Corbera de Llobregat", "Cornellà de Llobregat", "El Prat de Llobregat",
+      "L'Hospitalet de Llobregat", "Lleida", "Martorell", "Mataró", "Mollet del Vallès", "Premià de Dalt",
+      "Sabadell", "Sant Adrià de Besòs", "Sant Cugat del Vallès", "Sant Joan Despí",
+      "Santa Margarida i Els Monjos", "Sitges", "Terrassa", "Vic", "Barcelona"
+    ]
+  },
+  "oficines": [
+    {
+      "nom": "Consorci de l'Habitatge de Barcelona",
+      "web": "https://www.consorcihabitatge.barcelona/ca",
+      "ciutat": "Barcelona",
+      "tipus": "local",
+      "font": "https://habitatge.gencat.cat/ca/ambits/Habitatge-proteccio-oficial/hpo/",
+      "confirmat": true,
+      "nota": "A Barcelona ciutat cal adreçar-se a les oficines del Consorci de l'Habitatge de Barcelona.",
+      "municipis": ["Barcelona"]
+    },
+    {
+      "nom": "Oficina d'Habitatge de Sant Celoni (Baix Montseny)",
+      "ciutat": "Sant Celoni",
+      "tipus": "local",
+      "font": "Informació aportada per l'equip del projecte (pendent de confirmar adreça, telèfon i municipis atesos)",
+      "confirmat": false,
+      "nota": "Dona servei a Llinars del Vallès i als municipis del Baix Montseny. Confirma l'horari i l'adreça a l'Ajuntament de Sant Celoni abans d'anar-hi.",
+      "municipis": ["Sant Celoni", "Llinars del Vallès"]
+    }
+  ]
+}

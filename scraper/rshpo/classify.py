@@ -113,4 +113,79 @@ def enrich(item: dict, finder: MunicipiFinder) -> dict:
     item["regim"] = regim(titol)
     item["habitatges"] = nombre_habitatges(titol)
     item["municipi"] = finder.find(titol)
+    item["modalitat"] = modalitat(titol)
+    item["qualificacio"] = qualificacio(titol)
+    item["promotor"] = promotor(titol)
+    item["tipus_promotor"] = tipus_promotor(item["promotor"])
     return item
+
+
+# --------------------------------------------------------------------------
+# Modalitat d'accés, règim de qualificació i promotor
+# --------------------------------------------------------------------------
+
+MODALITATS = {
+    "compra": "Compra",
+    "lloguer": "Lloguer",
+    "opcio_compra": "Lloguer amb opció de compra",
+    "dret_superficie": "Dret de superfície",
+}
+
+
+def modalitat(text_: str | None) -> str | None:
+    """Modalitat d'accés normalitzada a partir d'un títol o d'una tipologia."""
+    t = _norm(text_ or "")
+    if not t:
+        return None
+    if "opcio de compra" in t or "opcio a compra" in t:
+        return "opcio_compra"
+    if "dret de superficie" in t:
+        return "dret_superficie"
+    if "lloguer" in t or "arrendament" in t:
+        return "lloguer"
+    if re.search(r"\bvenda\b|propietat|compravenda|\bcompra\b", t):
+        return "compra"
+    return None
+
+
+def qualificacio(text_: str | None) -> str | None:
+    """Règim de qualificació: especial, general o preu concertat."""
+    t = _norm(text_ or "")
+    if "preu concertat" in t:
+        return "preu concertat"
+    if "regim especial" in t:
+        return "especial"
+    if "regim general" in t:
+        return "general"
+    return None
+
+
+_PROMOTOR = re.compile(
+    r"promogut?s? per (.+?)(?:,?\s+(?:a|al|als|en el|situats?|ubicats?|de la promoci[óo])\b|\.\s*$|\.\s+En el|$)",
+    re.I,
+)
+_PUBLIC = re.compile(
+    r"ajuntament|impsol|incas[òo]l|habitatge metr[òo]polis|patronat|institut municipal|empresa municipal|"
+    r"promocions? municipal|ag[èe]ncia de l.habitatge|consell comarcal|diputaci[óo]|generalitat|"
+    r"consorci|sociedad municipal|societat municipal|\bsmh\b|\bpromusa\b|\bproeixample\b",
+    re.I,
+)
+_SOCIAL = re.compile(r"fundaci[óo]|cooperativa|associaci[óo]|entitat|sense [àa]nim de lucre|\bsccl\b", re.I)
+
+
+def promotor(titol: str) -> str | None:
+    m = _PROMOTOR.search(titol)
+    if not m:
+        return None
+    return m.group(1).strip(" ,.") or None
+
+
+def tipus_promotor(nom: str | None) -> str | None:
+    """públic / social (fundacions, cooperatives…) / privat, segons el nom."""
+    if not nom:
+        return None
+    if _PUBLIC.search(nom):
+        return "public"
+    if _SOCIAL.search(nom):
+        return "social"
+    return "privat"
