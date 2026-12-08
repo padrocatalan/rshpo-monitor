@@ -7,7 +7,7 @@ const LS_OLD_MINE = "rshpo.municipis";
 const LS_SEEN = "rshpo.vist";
 const LS_APTE = "rshpo.apte";
 const PAGE = 30;
-const TABS = ["inici", "apte", "perfil", "procediments", "anuncis", "vull-un-pis", "ja-inscrit"];
+const TABS = ["inici", "apte", "perfil", "procediments", "anuncis", "vull-un-pis", "ja-inscrit", "installa"];
 
 const TIPUS = {
   alerta: "Alerta", inici: "Inici de procediment", sorteig: "Sorteig", llistes: "Llistes",
@@ -601,6 +601,31 @@ async function init() {
   renderAll();
   notifyNew();
 }
+
+// ------------------------------------------------------------ instal·lació
+let installEvt = null;
+const standalone = () => window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+function renderInstall() {
+  const inst = standalone();
+  $("#install-ok").hidden = !inst;
+  $("#install-direct").hidden = inst || !installEvt;
+  $("#install-banner").hidden = inst;
+  const ua = navigator.userAgent;
+  const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  const android = /Android/.test(ua);
+  $("#os-ios").classList.toggle("mine", ios);
+  $("#os-android").classList.toggle("mine", android);
+  if (ios) $("#os-ios").parentElement.prepend($("#os-ios"));
+}
+window.addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); installEvt = e; renderInstall(); });
+window.addEventListener("appinstalled", () => { installEvt = null; renderInstall(); });
+$("#install-btn").addEventListener("click", async () => {
+  if (!installEvt) return;
+  installEvt.prompt();
+  try { await installEvt.userChoice; } catch { /* res */ }
+  installEvt = null; renderInstall();
+});
+renderInstall();
 
 showTab(location.hash.slice(1) || "inici");
 // El navegador salta a l'element del #fragment en acabar de carregar; volem començar a dalt de tot.

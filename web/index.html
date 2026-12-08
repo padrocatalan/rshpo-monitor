@@ -9,6 +9,12 @@
 <meta name="theme-color" content="#14532d">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pisos HPO">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="alternate" type="application/atom+xml" title="Tots els avisos" href="feeds/tot.xml">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -46,6 +52,11 @@
 <symbol id="i-map" viewBox="0 0 24 24"><path d="M1 6v16l7-4 8 4 7-4V2l-7 4-8-4z"/><path d="M8 2v16M16 6v16"/></symbol>
 <symbol id="i-external" viewBox="0 0 24 24"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><path d="M15 3h6v6M10 14L21 3"/></symbol>
 <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 00-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 00-7.8 7.8L12 21.2l8.8-8.8a5.5 5.5 0 000-7.8z"/></symbol>
+<symbol id="i-share" viewBox="0 0 24 24"><path d="M12 3v12M8 7l4-4 4 4"/><path d="M5 11v9a1 1 0 001 1h12a1 1 0 001-1v-9"/></symbol>
+<symbol id="i-plus-square" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M12 8v8M8 12h8"/></symbol>
+<symbol id="i-dots" viewBox="0 0 24 24"><path d="M12 5h.01M12 12h.01M12 19h.01"/></symbol>
+<symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></symbol>
+<symbol id="i-phone-app" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
 </svg>
 <a class="skip" href="#main">Salta al contingut</a>
 <header class="top">
@@ -94,6 +105,9 @@
         <span>Dels pisos que surten al meu municipi</span>
       </a>
     </div>
+    <a class="install-banner" href="#installa" data-go="installa" id="install-banner">
+      <span class="fic"><svg class="ic" aria-hidden="true"><use href="#i-phone-app"/></svg></span><span><b>Tingues-la al mòbil com una app</b><small>Gratis, sense botigues, en 3 tocs</small></span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>
+    </a>
     <p class="unofficial" role="note"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg> <span><strong>Eina no oficial.</strong> No té cap relació amb la Generalitat ni amb l'Agència de l'Habitatge. La informació vàlida és sempre la de <a href="https://www.registresolicitants.cat/registre/" rel="noopener">registresolicitants.cat</a> i <a href="https://habitatge.gencat.cat/ca/inici/" rel="noopener">habitatge.gencat.cat</a>.</span></p>
     <div class="status" id="status">Carregant dades…</div>
     <div id="mine-box"></div>
@@ -247,7 +261,7 @@
     <div class="panel" id="avisos">
       <h3><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg> Rep avisos dels teus municipis</h3>
       <ul class="channels">
-        <li><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg><div><b>En aquest mòbil o ordinador.</b> Instal·la l'app (menú del navegador → «Afegeix a la pantalla d'inici») i dona-hi permís. T'avisarà de les novetats quan l'obris.
+        <li><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg><div><b>En aquest mòbil o ordinador.</b> <a href="#installa" data-go="installa">Instal·la l'app</a> i dona-hi permís. T'avisarà de les novetats quan l'obris.
           <div><button id="notif-btn">Activa les notificacions</button> <span class="small" id="notif-state"></span></div></div></li>
         <li><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg><div><b>Telegram.</b> <span id="tg-box"></span> Cada missatge porta l'etiqueta del municipi (p. ex. <code>#llinars_del_valles</code>).</div></li>
         <li><svg class="ic" aria-hidden="true"><use href="#i-rss"/></svg><div><b>RSS</b>, per a lectors de notícies: <span id="feed-list"></span></div></li>
@@ -440,11 +454,42 @@
       <div class="fold-body"><ul class="cards" id="g-news"></ul></div>
     </details>
   </section>
+
+  <!-- ============================================================ INSTAL·LA -->
+  <section id="installa" class="tab doc" hidden>
+    <h2 class="title"><svg class="ic" aria-hidden="true"><use href="#i-phone-app"/></svg> Instal·la l'app al mòbil</h2>
+    <p class="lead">És gratis i no cal cap botiga d'aplicacions. Tindràs la icona a la pantalla d'inici, s'obrirà a pantalla completa i podràs mirar la informació encara que no tinguis connexió.</p>
+
+    <div id="install-ok" class="verdict ok" hidden><svg class="ic xl" aria-hidden="true"><use href="#i-check-circle"/></svg><p>Ja la tens instal·lada. Ara activa els avisos al teu <a href="#perfil" data-go="perfil">perfil</a>.</p></div>
+    <p id="install-direct" hidden><button class="btn" id="install-btn" type="button"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg> Instal·la-la ara</button></p>
+
+    <div class="os-grid">
+      <div class="os" id="os-android">
+        <h3>Android</h3>
+        <p class="small">Amb Chrome, Samsung Internet o Edge.</p>
+        <ol class="howto">
+          <li><span class="hi"><svg class="ic" aria-hidden="true"><use href="#i-dots"/></svg></span><span>Toca el menú <b>⋮</b> (a dalt a la dreta).</span></li>
+          <li><span class="hi"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg></span><span>Tria <b>«Instal·la l'aplicació»</b> o <b>«Afegeix a la pantalla d'inici»</b>.</span></li>
+          <li><span class="hi"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span>Confirma amb <b>«Instal·la»</b>. Ja la tens!</span></li>
+        </ol>
+      </div>
+      <div class="os" id="os-ios">
+        <h3>iPhone i iPad</h3>
+        <p class="small">Cal fer-ho amb <b>Safari</b> (des d'iOS 16.4 també amb Chrome).</p>
+        <ol class="howto">
+          <li><span class="hi"><svg class="ic" aria-hidden="true"><use href="#i-share"/></svg></span><span>Toca el botó <b>Compartir</b> (el quadrat amb una fletxa cap amunt, a baix de tot).</span></li>
+          <li><span class="hi"><svg class="ic" aria-hidden="true"><use href="#i-plus-square"/></svg></span><span>Baixa i tria <b>«Afegeix a la pantalla d'inici»</b>.</span></li>
+          <li><span class="hi"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg></span><span>Toca <b>«Afegeix»</b>, a dalt a la dreta. Ja la tens!</span></li>
+        </ol>
+      </div>
+    </div>
+    <p class="callout"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span>Les dades del teu perfil es queden al mòbil. Si esborres l'app o les dades del navegador, s'esborren també.</span></p>
+  </section>
 </main>
 
 <footer class="foot">
   <p>Dades actualitzades: <span id="updated">—</span>. Fonts: Registre de Sol·licitants d'HPO i habitatge.gencat.cat. Projecte ciutadà de codi obert: no reprodueix els llistats de persones ni els resultats dels sorteigs; només hi enllaça.</p>
-  <p><a href="https://github.com/padrocatalan/rshpo-monitor" rel="noopener">Codi font</a> (AGPL v3) · Textos amb llicència <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ca" rel="noopener">CC BY-SA 4.0</a> · <a href="https://github.com/padrocatalan/rshpo-monitor/issues" rel="noopener">Avisa'ns d'un error</a></p>
+  <p><a href="https://github.com/padrocatalan/rshpo-monitor" rel="noopener">Codi font</a> (AGPL v3) · Textos amb llicència <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ca" rel="noopener">CC BY-SA 4.0</a> · <a href="https://github.com/padrocatalan/rshpo-monitor/issues" rel="noopener">Avisa'ns d'un error</a> · <a href="cartell.html">Cartell per imprimir</a></p>
 </footer>
 
 <script src="config.js"></script>

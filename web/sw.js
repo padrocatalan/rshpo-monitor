@@ -1,7 +1,7 @@
 /* Service worker: la closca de l'app es serveix des de la memòria cau;
    les dades i els canals, primer de la xarxa (si no hi ha connexió, la darrera còpia). */
-const VERSION = "rshpo-v3";
-const SHELL = ["./", "index.html", "style.css", "app.js", "config.js", "icon.svg", "manifest.webmanifest"];
+const VERSION = "rshpo-v4";
+const SHELL = ["./", "index.html", "style.css", "app.js", "config.js", "icon.svg", "icons/icon-192.png", "icons/apple-touch-icon.png", "manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

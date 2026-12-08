@@ -40,6 +40,13 @@ A més, la web inclou:
 resultats dels sorteigs (`listadoCupos.jsp`), perquè contenen dades personals: només s'hi enllaça.
 L'app no demana mai credencials. Els municipis preferits es desen al dispositiu (`localStorage`).
 
+## Difusió i instal·lació
+
+- La web és una PWA: es pot instal·lar al mòbil (Android i iPhone) des del navegador, sense botigues.
+  La pestanya «Instal·la l'app» (`#installa`) explica com fer-ho a cada sistema.
+- `web/cartell.html` és un cartell A4 per imprimir amb codi QR. Si canvia l'adreça pública, regenera
+  el QR amb `pip install qrcode && python tools/qr.py https://la-nova-adreça/`.
+
 ## Estructura
 
 ```

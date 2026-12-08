@@ -313,3 +313,20 @@ th { background: var(--grey-bg); }
   .big-seg label { min-width: 60px; min-height: 68px; flex: 1; }
 }
 @media (prefers-reduced-motion: reduce) { .big, .fold > summary > .ic:last-child { transition: none; } }
+
+/* instal·lació */
+.install-banner { display: flex; gap: 16px; align-items: center; margin-top: 16px; padding: 16px 20px; border-radius: 16px; background: var(--brand); color: var(--surface); text-decoration: none; box-shadow: var(--shadow); }
+.install-banner[hidden] { display: none; }
+.install-banner > span:nth-child(2) { flex: 1; display: grid; gap: 2px; }
+.install-banner small { opacity: .85; font-size: .88rem; }
+.install-banner .fic { background: rgb(255 255 255 / .15); color: inherit; }
+@media (prefers-color-scheme: dark) { .install-banner { color: #052e16; } .install-banner .fic { background: rgb(0 0 0 / .12); } }
+.os-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); margin: 8px 0 20px; }
+.os { background: var(--surface); border-radius: 18px; padding: 22px; box-shadow: var(--shadow); border: 2px solid transparent; }
+.os.mine { border-color: var(--brand-2); }
+.os h3 { font-size: 1.15rem; margin: 0 0 2px; }
+.howto { list-style: none; padding: 0 !important; display: grid; gap: 14px; margin: 16px 0 0; }
+.howto li { display: flex; gap: 14px; align-items: center; margin: 0 !important; }
+.hi { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--ok-bg); color: var(--ok-ink); }
+.hi .ic { width: 24px; height: 24px; }
+#install-ok[hidden], #install-direct[hidden] { display: none; }
