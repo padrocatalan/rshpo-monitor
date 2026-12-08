@@ -201,11 +201,11 @@ def write_feeds(feeds_dir: Path, events: list[dict], site_url: str) -> None:
     feeds_dir.mkdir(parents=True, exist_ok=True)
     base = site_url.rstrip("/") + "/feeds/"
     (feeds_dir / "tot.xml").write_text(
-        feeds.atom("RSHPO Monitor · Tots els avisos", "urn:rshpo:tot", site_url, base + "tot.xml", events), "utf-8"
+        feeds.atom("Pisos de Protecció Oficial · Tots els avisos", "urn:rshpo:tot", site_url, base + "tot.xml", events), "utf-8"
     )
     gen = [e for e in events if e["tipus"].startswith("gencat")]
     (feeds_dir / "generalitat.xml").write_text(
-        feeds.atom("RSHPO Monitor · Generalitat (habitatge)", "urn:rshpo:gencat", site_url,
+        feeds.atom("Pisos de Protecció Oficial · Notícies de la Generalitat", "urn:rshpo:gencat", site_url,
                    base + "generalitat.xml", gen), "utf-8"
     )
     by_mun: dict[str, list[dict]] = {}
@@ -217,7 +217,7 @@ def write_feeds(feeds_dir: Path, events: list[dict], site_url: str) -> None:
     for mun, evs in by_mun.items():
         s = feeds.slug(mun)
         (mdir / f"{s}.xml").write_text(
-            feeds.atom(f"RSHPO Monitor · {mun}", f"urn:rshpo:municipi:{s}", site_url,
+            feeds.atom(f"Pisos de Protecció Oficial · {mun}", f"urn:rshpo:municipi:{s}", site_url,
                        f"{base}municipi/{s}.xml", evs), "utf-8"
         )
 

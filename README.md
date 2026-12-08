@@ -1,4 +1,4 @@
-# RSHPO Monitor
+# Pisos de Protecció Oficial
 
 Eina ciutadana **no oficial** per seguir la informació pública del
 [Registre de Sol·licitants d'Habitatge amb Protecció Oficial de Catalunya](https://www.registresolicitants.cat/registre/)
@@ -114,7 +114,7 @@ i `TELEGRAM_CHAT_ID`.
 - **Codi** (rastrejador, web i workflow): [GNU AGPL v3](LICENSE). Pots reutilitzar-lo i modificar-lo;
   si en publiques una versió modificada, també en un servidor, n'has de compartir el codi amb la
   mateixa llicència.
-- **Textos de les guies** i disseny: [CC BY-SA 4.0](LICENSE-CONTINGUTS). Cita «RSHPO Monitor» i
+- **Textos de les guies** i disseny: [CC BY-SA 4.0](LICENSE-CONTINGUTS). Cita «Pisos de Protecció Oficial» i
   comparteix les obres derivades amb la mateixa llicència.
 - **Dades** de `web/data/`: provenen de webs públiques de la Generalitat (registresolicitants.cat i
   habitatge.gencat.cat). En reutilitzar-les, cal citar-ne la font original.

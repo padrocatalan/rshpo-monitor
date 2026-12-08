@@ -1,4 +1,4 @@
-/* RSHPO Monitor — app web (sense dependències). */
+/* Pisos de Protecció Oficial — app web (sense dependències). */
 "use strict";
 {
 const CFG = window.RSHPO_CONFIG || {};
@@ -114,7 +114,8 @@ function showTab(name, focus) {
   document.querySelectorAll(".tab").forEach((s) => (s.hidden = s.id !== name));
   document.querySelectorAll(".tabs button").forEach((b) =>
     b.dataset.tab === name ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
-  if (location.hash.slice(1) !== name) history.replaceState(null, "", "#" + name);
+  const hash = name === "inici" ? "" : "#" + name;
+  if (location.hash !== hash) history.replaceState(null, "", location.pathname + location.search + hash);
   if (focus) { $("#main").focus({ preventScroll: true }); window.scrollTo(0, 0); }
 }
 document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => showTab(b.dataset.tab, true)));
@@ -602,6 +603,9 @@ async function init() {
 }
 
 showTab(location.hash.slice(1) || "inici");
+// El navegador salta a l'element del #fragment en acabar de carregar; volem començar a dalt de tot.
+if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+window.addEventListener("load", () => setTimeout(() => { if (window.scrollY < 400) window.scrollTo(0, 0); }, 0));
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
 init();
 }

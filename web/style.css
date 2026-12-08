@@ -39,7 +39,7 @@ a { color: var(--brand-2); }
 
 .top { max-width: 960px; margin: 0 auto; padding: 16px 16px 0; }
 .brand { display: flex; gap: 12px; align-items: center; }
-.brand h1 { font-size: 1.25rem; margin: 0; letter-spacing: -.01em; }
+.brand h1 { font-size: 1.15rem; margin: 0; letter-spacing: .04em; text-transform: uppercase; line-height: 1.25; }
 .sub { margin: 0; color: var(--muted); font-size: .9rem; }
 .unofficial {
   display: flex; gap: 10px; align-items: flex-start;

@@ -31,7 +31,7 @@ def atom(title: str, feed_id: str, site_url: str, self_url: str, events: list[di
         f'<link rel="alternate" href="{escape(site_url)}"/>',
         f'<link rel="self" href="{escape(self_url)}"/>',
         f"<updated>{updated}</updated>",
-        "<author><name>RSHPO Monitor (no oficial)</name></author>",
+        "<author><name>Pisos de Protecció Oficial (eina ciutadana no oficial)</name></author>",
     ]
     for e in events[:100]:
         cats = "".join(

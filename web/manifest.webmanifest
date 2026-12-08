@@ -1,7 +1,7 @@
 {
-  "name": "RSHPO Monitor · Habitatge protegit",
-  "short_name": "RSHPO",
-  "description": "Segueix els procediments d'adjudicació d'habitatge amb protecció oficial a Catalunya (eina no oficial).",
+  "name": "Pisos de Protecció Oficial",
+  "short_name": "Pisos HPO",
+  "description": "Eina ciutadana i no oficial per saber si pots optar a un pis de protecció oficial a Catalunya i rebre avisos dels sorteigs.",
   "lang": "ca",
   "start_url": "./",
   "scope": "./",
@@ -9,6 +9,11 @@
   "background_color": "#f6f5f1",
   "theme_color": "#14532d",
   "icons": [
-    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
   ]
 }
