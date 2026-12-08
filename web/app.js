@@ -569,6 +569,51 @@ function renderAvisosWeb() {
 function renderAll() { renderInici(); renderPerfil(); renderAnuncis(); renderProcs(); renderGuies(); renderApte(); renderAvisosWeb(); }
 
 
+
+// ------------------------------------------------------------ idioma (Google Translate)
+// La web és en català. Les altres llengües les tradueix Google Translate al navegador, només si
+// la persona les tria (llavors el text de la pàgina s'envia a Google).
+const LS_LANG = "rshpo.lang";
+const LLENGUES = { ca: "Català", es: "Castellano", en: "English", ar: "العربية" };
+const llengua = () => { try { return localStorage.getItem(LS_LANG) || "ca"; } catch { return "ca"; } };
+function googCookie(l) {
+  for (const d of ["", `; domain=${location.hostname}`, `; domain=.${location.hostname}`]) {
+    document.cookie = l === "ca" ? `googtrans=; path=/${d}; expires=Thu, 01 Jan 1970 00:00:00 GMT` : `googtrans=/ca/${l}; path=/${d}`;
+  }
+}
+function carregaTraductor() {
+  if (window.gtInit) return;
+  window.gtInit = () => new google.translate.TranslateElement({ pageLanguage: "ca", includedLanguages: "es,en,ar", autoDisplay: false }, "gt-el");
+  const sc = document.createElement("script");
+  sc.src = "https://translate.googleapis.com/translate_a/element.js?cb=gtInit";
+  sc.onerror = () => { aplicaLlengua("ca"); alert("No s'ha pogut carregar el traductor de Google. / Could not load Google Translate."); };
+  document.head.append(sc);
+}
+function aplicaLlengua(l) {
+  document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
+  $("#gt-avis").hidden = l === "ca";
+  $("#lang-cur").textContent = LLENGUES[l] || "Català";
+  for (const b of document.querySelectorAll(".lang-menu button")) b.setAttribute("aria-current", String(b.dataset.lang === l));
+}
+function triaLlengua(l) {
+  const abans = llengua();
+  try { localStorage.setItem(LS_LANG, l); } catch { /* res */ }
+  googCookie(l);
+  $(".lang").open = false;
+  if (l === "ca") { if (abans !== "ca") location.reload(); return; }
+  aplicaLlengua(l);
+  const combo = document.querySelector(".goog-te-combo");
+  if (combo) { combo.value = l; combo.dispatchEvent(new Event("change")); } else carregaTraductor();
+}
+function initLlengua() {
+  for (const b of document.querySelectorAll(".lang-menu button")) b.addEventListener("click", () => triaLlengua(b.dataset.lang));
+  document.addEventListener("click", (e) => { const d = $(".lang"); if (d.open && !d.contains(e.target)) d.open = false; });
+  const l = llengua();
+  aplicaLlengua(l);
+  if (l !== "ca") { googCookie(l); carregaTraductor(); }
+}
+initLlengua();
+
 // ------------------------------------------------------------ avisos push
 const LS_PUSH = "rshpo.push";
 const pushOn = () => { try { return localStorage.getItem(LS_PUSH) === "1"; } catch { return false; } };

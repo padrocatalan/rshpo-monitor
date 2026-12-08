@@ -44,6 +44,10 @@ L'app no demana mai credencials. Els municipis preferits es desen al dispositiu 
 
 - La web és una PWA: es pot instal·lar al mòbil (Android i iPhone) des del navegador, sense botigues.
   La pestanya «Instal·la l'app» (`#installa`) explica com fer-ho a cada sistema.
+- **Selector d'idioma** (català, castellà, anglès, àrab) a la capçalera. La web és en català; les altres
+  llengües les tradueix al moment el giny de Google Translate, que només es carrega si algú en tria una
+  (llavors el text de la pàgina s'envia a Google). Té errors: cal marcar amb `translate="no"` els noms
+  propis que tradueix malament, com «Generalitat».
 - **Guia en PDF** en català, castellà, anglès i àrab (`web/guia/guia-*.pdf`), amb botó de descàrrega a
   «Com funciona» i «Ja estic inscrit/a». Els textos són a `tools/guia/textos.mjs`; les traduccions són
   automàtiques (fetes amb IA) i convé que les revisi una persona nativa. Per regenerar-los (cal Playwright):

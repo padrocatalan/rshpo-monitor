@@ -57,6 +57,7 @@
 <symbol id="i-dots" viewBox="0 0 24 24"><path d="M12 5h.01M12 12h.01M12 19h.01"/></symbol>
 <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></symbol>
 <symbol id="i-phone-app" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
   <symbol id="i-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
 </svg>
 <a class="skip" href="#main">Salta al contingut</a>
@@ -65,6 +66,17 @@
     <path d="M0 120V78h46V52l22-16 22 16v26h30V40h54v80h18V64l30-24 30 24v56h24V30h60v90h20V70h40V48l26-20 26 20v72h22V58h48v62h16V36l34-26 34 26v84h24V66h44v54h22V44h56v76h20V60l28-22 28 22v60h26V72h40V50h38v70h18V34l30-22 30 22v86h24V62h52v58h20V76h28V56l24-18 24 18v64z"/>
   </svg>
   <div class="top-in">
+    <details class="lang" translate="no">
+      <summary aria-label="Idioma / Language / اللغة"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg> <span id="lang-cur">Català</span></summary>
+      <div class="lang-menu">
+        <button type="button" data-lang="ca" lang="ca">Català</button>
+        <button type="button" data-lang="es" lang="es">Castellano</button>
+        <button type="button" data-lang="en" lang="en">English</button>
+        <button type="button" data-lang="ar" lang="ar" dir="rtl">العربية</button>
+        <p>Traducció automàtica amb Google Translate: el text de la pàgina s'envia a Google.<br><span lang="en">Machine translation by Google Translate: the page text is sent to Google.</span></p>
+      </div>
+    </details>
+    <div id="gt-el" hidden></div>
     <div class="brand">
       <img src="icon.svg" alt="" width="60" height="60">
       <div>
@@ -87,6 +99,7 @@
 </nav>
 
 <main id="main" tabindex="-1">
+  <p class="gt-avis" id="gt-avis" hidden><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg><span>Aquesta pàgina l'ha traduït automàticament Google i pot tenir errors, sobretot en noms de tràmits i d'organismes. En cas de dubte, val la versió en català.</span></p>
   <div id="avisos-web" aria-live="polite"></div>
   <!-- ============================================================ INICI -->
   <section id="inici" class="tab">
@@ -116,7 +129,7 @@
     <a class="install-banner" href="#installa" data-go="installa" id="install-banner">
       <span class="fic"><svg class="ic" aria-hidden="true"><use href="#i-phone-app"/></svg></span><span><b>Tingues-la al mòbil com una app</b><small>Gratis, sense botigues, en 3 tocs</small></span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>
     </a>
-    <p class="unofficial" role="note"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg> <span><strong>Eina no oficial.</strong> No té cap relació amb la Generalitat ni amb l'Agència de l'Habitatge. La informació vàlida és sempre la de <a href="https://www.registresolicitants.cat/registre/" rel="noopener">registresolicitants.cat</a> i <a href="https://habitatge.gencat.cat/ca/inici/" rel="noopener">habitatge.gencat.cat</a>.</span></p>
+    <p class="unofficial" role="note"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg> <span><strong>Eina no oficial.</strong> No té cap relació amb la <span translate="no">Generalitat</span> ni amb l'Agència de l'Habitatge. La informació vàlida és sempre la de <a href="https://www.registresolicitants.cat/registre/" rel="noopener">registresolicitants.cat</a> i <a href="https://habitatge.gencat.cat/ca/inici/" rel="noopener">habitatge.gencat.cat</a>.</span></p>
 
     <details class="fold" id="expectatives">
       <summary><span class="fic"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg></span><span><b>Què pots esperar d'aquesta web (i què no)</b><small>Llegeix-ho abans de confiar-hi del tot</small></span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
@@ -486,7 +499,7 @@
       <div class="fold-body"><ul class="cards" id="g-pages"></ul></div>
     </details>
     <details class="fold">
-      <summary><span class="fic"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg></span><span><b>Notícies d'habitatge de la Generalitat</b><small>Les més recents</small></span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+      <summary><span class="fic"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg></span><span><b>Notícies d'habitatge de la <span translate="no">Generalitat</span></b><small>Les més recents</small></span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
       <div class="fold-body"><ul class="cards" id="g-news"></ul></div>
     </details>
   </section>
