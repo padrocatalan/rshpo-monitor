@@ -240,6 +240,29 @@ def update_oficines(f: Fetcher | None, data_dir: Path) -> int:
     return len(merged)
 
 
+def update_ingressos(f: Fetcher, data_dir: Path) -> bool:
+    """Límits d'ingressos i zones per a la calculadora. Si falla, es manté l'anterior."""
+    try:
+        seccions = gencat.parse_ingressos(f.get(gencat.GENCAT + gencat.INGRESSOS_PATH))
+        zones = gencat.parse_zones_xlsx(f.get_bytes(gencat.ZONES_XLSX))
+    except (RuntimeError, KeyError, ValueError) as err:  # xlsx o pàgina inesperats
+        print("ingressos:", err)
+        return False
+    if not seccions or len(zones) < 900:
+        print("ingressos: dades incompletes, es mantenen les anteriors")
+        return False
+    save(data_dir / "ingressos.json", {
+        "actualitzat": now(),
+        "font": gencat.GENCAT + gencat.INGRESSOS_PATH,
+        "font_zones": gencat.ZONES_XLSX,
+        "seccions": seccions,
+        "municipis": gencat.zones_per_municipis(zones, [m if isinstance(m, str) else m.get("nom", "")
+                                                        for m in load(data_dir / "municipis.json", [])]
+                                                + classify.EXTRA_MUNICIPIS),
+    })
+    return True
+
+
 def run(data_dir: Path, feeds_dir: Path, max_pages: int, site_url: str, notify: bool) -> dict:
     f = Fetcher(delay=float(os.environ.get("RSHPO_DELAY", "1.5")))
     update_oficines(None, data_dir)
@@ -258,6 +281,10 @@ def run(data_dir: Path, feeds_dir: Path, max_pages: int, site_url: str, notify: 
 
     news, ev_news = update_news(f, prev_news, finder, max_pages=max_pages)
     gen, ev_gen = update_gencat(f, prev_gencat)
+    if not (data_dir / "ingressos.json").exists() or any(
+        e["id"].split(":")[1] in ("ingressos-hpo", "zones-hpo") for e in ev_gen if e["tipus"] == "gencat_pagina"
+    ):
+        update_ingressos(f, data_dir)
 
     new_events = ev_news + ev_procs + ev_gen
     if bootstrap:
@@ -301,8 +328,10 @@ def main() -> None:
                     help="Torna a descarregar el directori d'oficines (≈950 peticions; un cop al mes n'hi ha prou)")
     args = ap.parse_args()
     if args.oficines:
-        n = update_oficines(Fetcher(delay=float(os.environ.get("RSHPO_DELAY", "1.0"))), args.data)
-        print(json.dumps({"oficines_municipis": n}))
+        fo = Fetcher(delay=float(os.environ.get("RSHPO_DELAY", "1.0")))
+        n = update_oficines(fo, args.data)
+        ok = update_ingressos(fo, args.data)
+        print(json.dumps({"oficines_municipis": n, "ingressos": ok}))
         return
     meta = run(args.data, args.feeds, args.max_pages, args.site_url, notify=not args.no_notify)
     print(json.dumps(meta, ensure_ascii=False))

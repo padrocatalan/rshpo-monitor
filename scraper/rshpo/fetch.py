@@ -43,6 +43,15 @@ class Fetcher:
         self.requests = 0
 
     def get(self, url: str) -> str:
+        raw, charset = self._get(url)
+        if charset in ("iso-8859-1", "latin-1", "latin1"):
+            charset = "cp1252"
+        return raw.decode(charset, errors="replace")
+
+    def get_bytes(self, url: str) -> bytes:
+        return self._get(url)[0]
+
+    def _get(self, url: str) -> tuple[bytes, str]:
         url = absolute(url)
         err: Exception | None = None
         for attempt in range(self.retries):
@@ -58,9 +67,7 @@ class Fetcher:
                     charset = (resp.headers.get_content_charset() or "cp1252").lower()
                 self._last = time.monotonic()
                 self.requests += 1
-                if charset in ("iso-8859-1", "latin-1", "latin1"):
-                    charset = "cp1252"
-                return raw.decode(charset, errors="replace")
+                return raw, charset
             except urllib.error.HTTPError as e:
                 if e.code < 500:
                     raise RuntimeError(f"{url}: HTTP {e.code}") from e

@@ -35,36 +35,58 @@ def parse_province_municipalities(page: str) -> list[dict]:
 
 
 def parse_offices(page: str) -> list[dict]:
-    """Oficines que apareixen sota el desplegable un cop triat el municipi."""
+    """Oficines que apareixen sota el desplegable un cop triat el municipi.
+
+    Cada oficina és un <ul>: <li>NOM</li> i després línies <br> amb l'adreça
+    ('carrer - ciutat'), la comarca, i opcionalment 'Tel. :', 'Fax:' i 'Url:'.
+    """
     i = page.find("Seleccioni un Municipi")
     j = page.find("contenedoraPie", i)
     block = page[i:j] if i >= 0 else ""
-    block = re.sub(r"(?is)<select.*?</select>", " ", block, count=1)
-    block = re.sub(r"(?is)<(script|style).*?</\1>", " ", block)
-    # Cada oficina és un bloc: NOM / adreça - ciutat / comarca / Tel. : xxx
-    flat = html.unescape(re.sub(r"<[^>]+>", "\n", block))
-    lines = [re.sub(r"\s+", " ", l).strip() for l in flat.split("\n")]
-    lines = [l for l in lines if l and l != "-" and not l.startswith("Seleccioni")]
-    offices, cur = [], []
-    for line in lines:
-        cur.append(line)
-        if line.lower().startswith("tel"):
-            offices.append(cur)
-            cur = []
     out = []
-    for o in offices:
-        tel = re.sub(r"(?i)^tel\.?\s*:?\s*", "", o[-1]).strip()
-        rest = o[:-1]
-        nom = rest[0] if rest else ""
-        adreca = rest[1] if len(rest) > 1 else ""
-        comarca = rest[2] if len(rest) > 2 else ""
+    for ul in re.findall(r"(?is)<ul\b[^>]*>(.*?)</ul>", block):
+        li = re.search(r"(?is)<li\b[^>]*>(.*?)</li>", ul)
+        if not li:
+            continue
+        nom = text(li.group(1))
+        url = re.search(r"irWebDelegacion\('([^']+)'\)", ul)
+        rest = ul[li.end():]
+        lines = [text(x) for x in re.split(r"(?i)<br\s*/?>", rest)]
+        lines = [x for x in lines if x]
+        tel = fax = ""
+        info = []
+        for line in lines:
+            low = line.lower()
+            if low.startswith("tel"):
+                tel = re.sub(r"(?i)^tel\.?\s*:?\s*", "", line).strip()
+            elif low.startswith("fax"):
+                fax = re.sub(r"(?i)^fax\.?\s*:?\s*", "", line).strip()
+            elif low.startswith("url"):
+                continue
+            else:
+                info.append(line)
+        adreca = info[0] if info else ""
+        comarca = info[1] if len(info) > 1 else ""
         ciutat = ""
         if " - " in adreca:
             adreca, ciutat = [p.strip() for p in adreca.rsplit(" - ", 1)]
-        tipus = "agencia" if "AGÈNCIA DE L'HABITATGE" in nom.upper() else (
-            "comarcal" if re.search(r"(?i)consell comarcal", nom) else "local")
-        out.append({"nom": nom, "adreca": adreca, "ciutat": ciutat, "comarca": comarca,
-                    "telefon": tel, "tipus": tipus, "font": "registresolicitants.cat"})
+        elif comarca and len(info) == 2:
+            ciutat = comarca
+        web = None
+        if url:
+            web = url.group(1)
+            if not web.startswith("http"):
+                web = "https://" + web
+        up = nom.upper()
+        tipus = "agencia" if "AGÈNCIA DE L'HABITATGE" in up else (
+            "comarcal" if re.search(r"(?i)consell comarcal|comarcal", nom) else "local")
+        office = {"nom": nom, "adreca": adreca, "ciutat": ciutat.title() if ciutat.isupper() else ciutat,
+                  "comarca": comarca, "telefon": tel, "tipus": tipus, "font": "registresolicitants.cat"}
+        if fax:
+            office["fax"] = fax
+        if web:
+            office["web"] = web
+        out.append(office)
     return out
 
 

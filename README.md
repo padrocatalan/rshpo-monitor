@@ -23,6 +23,10 @@ A més, la web inclou:
   qui construeix, com s'adjudica i municipis amb registre propi. Cada apartat cita la font oficial.
 - **Guia «Ja estic inscrit/a, i ara què?»**: caducitat i renovació, canvis de municipis o de
   modalitats (instància a l'oficina), llistes, al·legacions, sorteig, renúncies i reclamacions.
+- **Puc optar-hi?**: calculadora amb tres preguntes (persones, ingressos anuals i municipi) que
+  compara amb els límits oficials de cada règim, segons la normativa amb què es va qualificar el pis
+  (`web/data/ingressos.json`, extret de la pàgina de taules d'ingressos i de la taula oficial de
+  municipis, zones i àrees). Inclou la llista de requisits i la de documents per marcar.
 - **Perfil** (només al dispositiu): municipi d'empadronament, inscripció i data (en calcula la
   caducitat), municipis sol·licitats, modalitats i procediments que se segueixen.
 - **Quina oficina et correspon**: directori extret de la cita prèvia del Registre per a cada
@@ -68,7 +72,8 @@ pausa d'1,5 s entre peticions. Les següents només llegeixen el que és nou (�
 La primera execució no genera avisos, perquè tot seria «nou».
 
 El directori d'oficines es descarrega a part (≈950 peticions; el workflow ho fa el dia 2 de cada mes):
-`python -m rshpo.main --data ../web/data --oficines`.
+`python -m rshpo.main --data ../web/data --oficines`. La mateixa ordre actualitza els límits
+d'ingressos i les zones; l'execució normal també ho fa quan detecta que han canviat les pàgines oficials.
 
 Variables d'entorn: `RSHPO_MAX_PAGES` (pàgines d'anuncis, 40 per defecte), `RSHPO_DELAY` (segons
 entre peticions), `RSHPO_SITE_URL` (URL pública de la web, per als canals), `TELEGRAM_BOT_TOKEN`

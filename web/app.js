@@ -5,8 +5,9 @@ const CFG = window.RSHPO_CONFIG || {};
 const LS_PERFIL = "rshpo.perfil";
 const LS_OLD_MINE = "rshpo.municipis";
 const LS_SEEN = "rshpo.vist";
+const LS_APTE = "rshpo.apte";
 const PAGE = 30;
-const TABS = ["inici", "perfil", "procediments", "anuncis", "vull-un-pis", "ja-inscrit"];
+const TABS = ["inici", "apte", "perfil", "procediments", "anuncis", "vull-un-pis", "ja-inscrit"];
 
 const TIPUS = {
   alerta: "Alerta", inici: "Inici de procediment", sorteig: "Sorteig", llistes: "Llistes",
@@ -17,6 +18,11 @@ const EVENT = {
   anunci_nou: "Nou anunci", procediment_nou: "Procediment obert", document_nou: "Nou document",
   procediment_tancat: "Procediment tancat", gencat_noticia: "Notícia Generalitat", gencat_pagina: "Pàgina actualitzada",
 };
+const TIPUS_IC = { alerta: "bell", inici: "home", sorteig: "dice", llistes: "list", "anul·lacio": "alert", altres: "info" };
+const EVENT_IC = {
+  anunci_nou: "list", procediment_nou: "home", document_nou: "file", procediment_tancat: "check",
+  gencat_noticia: "info", gencat_pagina: "refresh",
+};
 const DOCS = {
   bases: "Bases", llistats_provisionals_admesos: "Llistats provisionals", resolucio_llistats_definitius: "Resolució llistats definitius",
   llistats_definitius_admesos: "Llistats definitius", convocatoria_sorteig: "Convocatòria del sorteig", resultat_sorteig: "Resultat del sorteig",
@@ -26,7 +32,7 @@ const FITES = [
   ["fi_allegacions", "Fi d'al·legacions"], ["llistats_definitius", "Llistes definitives"], ["data_sorteig", "Sorteig"],
 ];
 
-const state = { anuncis: [], procs: [], events: [], gencat: {}, meta: {}, municipis: [], oficines: {}, shown: PAGE };
+const state = { anuncis: [], procs: [], events: [], gencat: {}, meta: {}, municipis: [], oficines: {}, ingressos: null, shown: PAGE };
 
 // ------------------------------------------------------------ utilitats
 function h(tag, attrs, ...kids) {
@@ -44,6 +50,17 @@ function h(tag, attrs, ...kids) {
   return el;
 }
 const $ = (s) => document.querySelector(s);
+const SVG = "http://www.w3.org/2000/svg";
+function icon(name, cls = "ic") {
+  const svg = document.createElementNS(SVG, "svg");
+  svg.setAttribute("class", cls);
+  svg.setAttribute("aria-hidden", "true");
+  const use = document.createElementNS(SVG, "use");
+  use.setAttribute("href", "#i-" + name);
+  svg.append(use);
+  return svg;
+}
+const eur = (n) => n.toLocaleString("ca", { maximumFractionDigits: 0 }) + " €";
 const norm = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
 const byCa = (a, b) => a.localeCompare(b, "ca");
 function today() {
@@ -143,7 +160,7 @@ function anunciCard(a) {
   const docs = (a.documents || []).map((d, i) => link(d.url, a.documents.length > 1 ? `Document ${i + 1} (PDF)` : "Bases / document (PDF)"));
   return h("li", { class: "card" + (isMine(a.municipi) ? " mine" : "") },
     h("div", { class: "meta" },
-      h("span", { class: "badge " + a.tipus }, TIPUS[a.tipus] || a.tipus),
+      h("span", { class: "badge " + a.tipus }, icon(TIPUS_IC[a.tipus] || "info"), TIPUS[a.tipus] || a.tipus),
       a.municipi && h("span", {}, a.municipi),
       a.modalitat && h("span", {}, "· " + MODALITATS[a.modalitat]),
       a.habitatges && h("span", {}, `· ${a.habitatges} habitatges`),
@@ -156,7 +173,7 @@ function anunciCard(a) {
 function eventCard(e) {
   return h("li", { class: "card" + (isMine(e.municipi) ? " mine" : "") },
     h("div", { class: "meta" },
-      h("span", { class: "badge " + e.tipus }, EVENT[e.tipus] || e.tipus),
+      h("span", { class: "badge " + e.tipus }, icon(EVENT_IC[e.tipus] || "info"), EVENT[e.tipus] || e.tipus),
       e.municipi && h("span", {}, e.municipi),
       e.modalitat && h("span", {}, "· " + MODALITATS[e.modalitat]),
       h("time", { datetime: e.data || e.detectat }, "· " + fmtDate(e.data || e.detectat))),
@@ -186,21 +203,21 @@ function procCard(p, compact) {
       p.modalitat && h("span", {}, "· " + MODALITATS[p.modalitat]),
       p.qualificacio && h("span", {}, "· " + p.qualificacio)),
     h("h3", {}, p.titol),
-    h("p", { class: "phase" + (f.urgent ? " urgent" : "") }, h("b", {}, f.label + ". "), f.fer),
+    h("p", { class: "phase" + (f.urgent ? " urgent" : "") }, icon(f.urgent ? "alert" : "info"), h("span", {}, h("b", {}, f.label + ". "), f.fer)),
     !compact && fites.length > 0 && h("ul", { class: "timeline", "aria-label": "Calendari" }, fites),
     h("div", { class: "links" },
-      h("button", { class: "follow", "aria-pressed": String(followed), onclick: () => toggleFollow(p.id) }, followed ? "✓ El segueixo" : "Segueix-lo"),
+      h("button", { class: "follow", "aria-pressed": String(followed), onclick: () => toggleFollow(p.id) }, icon(followed ? "check" : "bell"), followed ? "El segueixo" : "Segueix-lo"),
       compact ? null : docs, link(p.url, "Pàgina oficial")));
 }
 
 function officeCard(o) {
-  const tel = o.telefon ? h("span", {}, "Tel. ", h("a", { href: "tel:" + o.telefon.replace(/\s/g, "") }, o.telefon)) : null;
+  const tel = o.telefon ? h("div", { class: "row" }, icon("phone"), h("a", { href: "tel:" + o.telefon.replace(/\s/g, "") }, o.telefon)) : null;
   const kind = { local: "Oficina local", comarcal: "Consell comarcal", agencia: "Agència de l'Habitatge" }[o.tipus] || "";
   return h("li", { class: "office" },
     h("div", { class: "meta" }, kind && h("span", { class: "badge" }, kind), o.confirmat === false && h("span", { class: "badge warn" }, "Pendent de confirmar")),
     h("b", {}, o.nom),
-    (o.adreca || o.ciutat) && h("div", {}, [o.adreca, o.ciutat].filter(Boolean).join(", ")),
-    tel, o.web && h("div", {}, link(o.web, "Web")),
+    (o.adreca || o.ciutat) && h("div", { class: "row" }, icon("pin"), [o.adreca, o.ciutat].filter(Boolean).join(", ")),
+    tel, o.web && h("div", { class: "row" }, icon("external"), link(o.web, "Web")),
     o.nota && h("p", { class: "small" }, o.nota));
 }
 
@@ -227,10 +244,10 @@ function officeBox(mun) {
 function renderInici() {
   const m = state.meta;
   const ages = m.actualitzat ? Math.round((Date.now() - new Date(m.actualitzat)) / 36e5) : null;
-  $("#status").replaceChildren(
+  $("#status").replaceChildren(icon("refresh"), h("span", {},
     h("strong", {}, `${m.procediments_actius ?? "—"} procediments actius`),
     ` · ${state.anuncis.length} anuncis recents · darrera comprovació `,
-    ages == null ? "—" : ages < 1 ? "fa menys d'una hora" : `fa ${ages} h`, ".");
+    ages == null ? "—" : ages < 1 ? "fa menys d'una hora" : `fa ${ages} h`, "."));
   $("#updated").textContent = m.actualitzat ? new Date(m.actualitzat).toLocaleString("ca") : "—";
 
   const p = perfil();
@@ -362,7 +379,147 @@ function renderGuies() {
     h("h3", {}, link(n.url, n.titol)), n.resum && h("p", { class: "desc" }, n.resum))));
 }
 
-function renderAll() { renderInici(); renderPerfil(); renderAnuncis(); renderProcs(); renderGuies(); }
+// ------------------------------------------------------------ puc optar-hi?
+const PTSH = {
+  "ADFA 1": "àrea de demanda forta i acreditada", "ADFA 2": "àrea de demanda forta i acreditada",
+  Preferent: "àrea preferent", "No preferent": "àrea no preferent", Rural: "àrea rural",
+};
+const DOC_EXTRA = {
+  norenda: [
+    ["aeat", "Certificat de l'Agència Tributària que diu que no vas presentar la declaració de la renda."],
+    ["responsable", "Declaració responsable i justificants dels ingressos i retencions (nòmines, certificat de la pensió o de l'atur…)."],
+  ],
+  separat: [["conveni", "Conveni regulador i sentència de separació o divorci."]],
+  llei24: [["llei24", h("span", {}, "Document per a persones afectades per la Llei 24/2015. ",
+    link("https://www.registresolicitants.cat/files/Comunicacio%20RSHPO.pdf", "Descarrega'l (PDF)"))]],
+};
+function apteState() {
+  try { return { req: [], docs: [], cas: [], ...JSON.parse(localStorage.getItem(LS_APTE)) }; } catch { return { req: [], docs: [], cas: [] }; }
+}
+function saveApte(patch) {
+  try { localStorage.setItem(LS_APTE, JSON.stringify({ ...apteState(), ...patch })); } catch { /* res */ }
+}
+function zonaDe(mun) {
+  const d = state.ingressos?.municipis || {};
+  return mun ? d[mun] || d[Object.keys(d).find((k) => norm(k) === norm(mun))] : null;
+}
+function limit(bloc, membres, zona) {
+  const vals = bloc.files[zona ? "Zona " + zona : "Totes"];
+  if (!vals) return null;
+  return vals[Math.min(membres, vals.length) - 1];
+}
+function calcul() {
+  const f = $("#calc").elements;
+  const membres = Number(f.membres.value || 0);
+  const ing = f.ingressos.value === "" ? null : Number(f.ingressos.value);
+  const mun = canonicalMun(f.municipi.value || "");
+  return { membres, ing, mun, z: zonaDe(mun) };
+}
+
+function resultRow(ok, title, lim, note) {
+  return h("li", { class: ok ? "ok" : "ko" }, icon(ok ? "check-circle" : "x-circle"),
+    h("div", {}, h("b", {}, title), h("span", {}, `Límit: ${eur(lim)} l'any`), note && h("small", {}, note)));
+}
+
+function renderApte() {
+  const data = state.ingressos;
+  const out = $("#calc-result");
+  const { membres, ing, mun, z } = calcul();
+  $("#calc-zona").replaceChildren(mun && z
+    ? h("span", { class: "zona" }, icon("pin"), `${mun}: zona ${z.zona}`, z.ptsh ? ` · ${PTSH[z.ptsh] || z.ptsh}` : "",
+      state.oficines[mun]?.registre_propi ? h("b", {}, ` · Té registre propi: t'has d'inscriure a l'ajuntament.`) : "")
+    : $("#calc").elements.municipi.value && !mun ? "Tria un municipi de la llista." : "");
+  const reqIng = $("#req-ingressos");
+  if (!data) { out.replaceChildren(h("p", { class: "small" }, "No s'han pogut carregar les taules d'ingressos.")); return; }
+  if (!membres || ing == null || Number.isNaN(ing)) {
+    out.replaceChildren(h("p", { class: "wait" }, icon("arrow"), "Respon les preguntes 1 i 2 per veure el resultat."));
+    reqIng.className = "auto";
+    reqIng.querySelector("span:last-child").replaceChildren(h("b", {}, "Ingressos: "), "respon les preguntes de dalt.");
+    renderReq(null);
+    return;
+  }
+  const [nou, d75, d13, ...antics] = data.seccions;
+  const byV = (sec, v) => sec.blocs.find((b) => b.vegades === v);
+  const adfa = z ? z.ptsh.startsWith("ADFA") : null;
+  const vGeneral = adfa ? 5 : 5.5;
+  const regs = [
+    ["Règim especial", 2.5, "Els pisos més assequibles."],
+    ["Règim general", vGeneral, adfa == null ? "Si el municipi és d'àrea de demanda forta, el límit és una mica més baix (5 vegades l'IRSC)." : null],
+    ["Preu concertat", 6.5, "El preu és més alt que als altres règims."],
+  ].map(([nom, v, note]) => ({ nom, v, note, lim: limit(byV(nou, v), membres) }));
+  const oks = regs.filter((r) => ing <= r.lim);
+
+  let head;
+  if (oks.length === 3) head = ["ok", "check-circle", "Sí, pel que fa als ingressos pots optar a tots els règims."];
+  else if (oks.length) head = ["mid", "check-circle", `Sí, pots optar a: ${oks.map((r) => r.nom.toLowerCase()).join(" i ")}.`];
+  else head = ["ko", "x-circle", "Amb aquests ingressos superes els límits dels pisos protegits nous."];
+
+  const older = (sec, label, cols) => {
+    if (!sec || !z) return null;
+    const rows = sec.blocs.map((b) => {
+      const lim = limit(b, membres, z.zona);
+      return lim == null ? null : resultRow(ing <= lim, b.titol.replace(/^[\d,]+ vegades (IRSC|IPREM) - /, "").replace(/^./, (c) => c.toUpperCase()), lim);
+    });
+    return h("details", { class: "fold" },
+      h("summary", {}, h("span", { class: "fic" }, icon("building")), h("span", {}, h("b", {}, label), h("small", {}, `Zona ${z.zona}${cols}`)), icon("chevron")),
+      h("div", { class: "fold-body" }, h("ul", { class: "res" }, rows)));
+  };
+
+  out.replaceChildren(...[
+    h("div", { class: "verdict " + head[0] }, icon(head[1], "ic xl"), h("p", {}, head[2])),
+    h("h3", { class: "sub-h" }, "Pisos nous (qualificats des del 27 de febrer de 2025)"),
+    h("ul", { class: "res" }, regs.map((r) => resultRow(ing <= r.lim, r.nom, r.lim, r.note))),
+    h("p", { class: "small" }, icon("info"), " Moltes promocions que surten ara encara són de pisos qualificats abans. Les bases de cada sorteig diuen quin límit s'aplica."),
+    z ? null : h("p", { class: "small" }, icon("pin"), " Tria el municipi per veure també els límits dels pisos més antics, que depenen de la zona."),
+    older(d75, "Pisos qualificats entre 2014 i febrer de 2025", " · Decret 75/2014"),
+    older(d13, "Pisos qualificats entre 2010 i 2014", " · Decret 13/2010"),
+    h("p", { class: "callout" }, icon("alert"), h("span", {}, "Això és una orientació. Alguns pisos de lloguer també demanen ", h("b", {}, "uns ingressos mínims"), ", i cada promoció pot tenir condicions pròpies.")),
+    h("p", { class: "src" }, "Fonts: ", link(data.font, "taules d'ingressos de la Generalitat"), " i ", link(data.font_zones, "taula de municipis, zones i àrees"), `. Llegides el ${fmtDate(data.actualitzat)}.`)].filter(Boolean));
+  const okAny = oks.length > 0;
+  reqIng.className = "auto " + (okAny ? "done" : "no");
+  reqIng.querySelector("span:last-child").replaceChildren(h("b", {}, "Ingressos: "),
+    okAny ? `dins del límit (${oks[oks.length - 1].nom.toLowerCase()} o més).` : "superes els límits dels pisos protegits nous.");
+  renderReq(okAny);
+}
+
+function renderReq(ingOk) {
+  const a = apteState();
+  document.querySelectorAll("#req-list input").forEach((c) => (c.checked = a.req.includes(c.value)));
+  document.querySelectorAll("#doc-list input").forEach((c) => (c.checked = a.docs.includes(c.value)));
+  document.querySelectorAll("#doc-cas input").forEach((c) => (c.checked = a.cas.includes(c.value)));
+  const total = document.querySelectorAll("#req-list input").length;
+  const fets = a.req.filter((k) => document.querySelector(`#req-list input[value="${k}"]`)).length;
+  let msg;
+  if (fets === total && ingOk) msg = h("div", { class: "verdict ok" }, icon("check-circle", "ic xl"), h("p", {}, "Sembla que compleixes els requisits. Ja et pots inscriure al Registre."));
+  else if (ingOk === false) msg = h("div", { class: "verdict ko" }, icon("x-circle", "ic xl"), h("p", {}, "Pels ingressos, ara mateix no compliries els requisits per als pisos nous. Mira altres opcions a «Com funciona»."));
+  else msg = h("p", { class: "progress" }, h("i", { style: `--w:${Math.round((100 * fets) / total)}%` }), `${fets} de ${total} requisits marcats${ingOk == null ? " · falta calcular els ingressos" : ""}`);
+  $("#req-result").replaceChildren(msg);
+  const extra = a.cas.flatMap((c) => DOC_EXTRA[c] || []);
+  $("#doc-extra").replaceChildren(...extra.map(([k, txt]) => h("li", {}, h("label", {},
+    h("input", { type: "checkbox", value: k, checked: a.docs.includes(k), onchange: (e) => toggleDoc(k, e.target.checked) }),
+    h("span", { class: "tick" }, icon("check")), h("span", {}, txt)))));
+}
+function toggleDoc(k, on) {
+  const d = apteState().docs.filter((x) => x !== k);
+  saveApte({ docs: on ? [...d, k] : d });
+}
+
+function initApte() {
+  const f = $("#calc");
+  const p = perfil();
+  if (!f.elements.municipi.value) f.elements.municipi.value = p.residencia || p.municipis[0] || "";
+  f.addEventListener("input", renderApte);
+  f.addEventListener("change", renderApte);
+  $("#req-list").addEventListener("change", () => {
+    saveApte({ req: [...document.querySelectorAll("#req-list input:checked")].map((c) => c.value) }); renderApte();
+  });
+  $("#doc-list").addEventListener("change", (e) => toggleDoc(e.target.value, e.target.checked));
+  $("#doc-cas").addEventListener("change", () => {
+    saveApte({ cas: [...document.querySelectorAll("#doc-cas input:checked")].map((c) => c.value) }); renderReq(null); renderApte();
+  });
+}
+
+function renderAll() { renderInici(); renderPerfil(); renderAnuncis(); renderProcs(); renderGuies(); renderApte(); }
 
 // ------------------------------------------------------------ notificacions locals
 async function notifyNew() {
@@ -394,10 +551,10 @@ async function getJSON(name, fallback) {
 
 async function init() {
   try {
-    const [anuncis, procs, events, gencat, meta, municipis, oficines] = await Promise.all([
+    const [anuncis, procs, events, gencat, meta, municipis, oficines, ingressos] = await Promise.all([
       getJSON("anuncis"), getJSON("procediments"), getJSON("esdeveniments"), getJSON("generalitat", {}),
-      getJSON("meta", {}), getJSON("municipis"), getJSON("oficines", {})]);
-    Object.assign(state, { anuncis, procs, events, gencat, meta, oficines });
+      getJSON("meta", {}), getJSON("municipis"), getJSON("oficines", {}), getJSON("ingressos", null)]);
+    Object.assign(state, { anuncis, procs, events, gencat, meta, oficines, ingressos });
     state.municipis = [...new Set([...municipis.map((m) => m.nom), ...Object.keys(oficines), "Barcelona"])].sort(byCa);
   } catch (err) {
     $("#status").textContent = "No s'han pogut carregar les dades. Torna-ho a provar més tard.";
@@ -439,6 +596,7 @@ async function init() {
   $("#mun-search").addEventListener("input", (e) => e.target.setCustomValidity(""));
   $("#notif-btn").addEventListener("click", async () => { try { await Notification.requestPermission(); } catch { /* res */ } renderPerfil(); });
 
+  initApte();
   renderAll();
   notifyNew();
 }

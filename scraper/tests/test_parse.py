@@ -152,3 +152,34 @@ def test_oficines(tmp_path):
     assert data["Llinars del Vallès"]["oficines"][0]["nom"] == "Oficina X"
     assert len(data["Llinars del Vallès"]["oficines"]) == 3
     assert data["Badalona"]["registre_propi"]["nota"] == "propi"
+
+
+def test_oficines_girona_sense_telefon():
+    from rshpo import oficines
+
+    offs = oficines.parse_offices(read("citaprevia_agullana.html"))
+    assert [o["tipus"] for o in offs] == ["agencia", "comarcal"]
+    assert offs[1]["ciutat"] == "Figueres" and offs[1]["adreca"] == "Carrer Nou, 48"
+    assert all("Fax" not in o["nom"] for o in offs)
+
+
+def test_ingressos():
+    secs = gencat.parse_ingressos(read("gencat_ingressos.html"))
+    assert [len(s["blocs"]) for s in secs] == [7, 8, 4, 4, 3]
+    actual = secs[0]["blocs"][0]
+    assert secs[0]["titol"].startswith("1. Habitatges qualificats a partir del 27 de febrer de 2025")
+    assert actual["vegades"] == 2.5 and actual["files"]["Totes"][0] == 32073.93
+    d75 = secs[1]["blocs"][1]
+    assert "règim especial" in d75["titol"] and set(d75["files"]) == {"Zona A", "Zona B", "Zona C", "Zona D"}
+    assert secs[3]["blocs"][0]["indicador"] == "IPREM" and len(secs[3]["blocs"][0]["columnes"]) == 5
+
+
+def test_zones():
+    zones = gencat.parse_zones_xlsx((FIX / "taula_zones.xlsx").read_bytes())
+    assert len(zones) > 900
+    assert zones["Barcelona"]["zona"] == "A" and zones["Barcelona"]["ptsh"] == "ADFA 1"
+    noms = ["El Masnou", "Bigues I Riells", "Ager (Àger)", "Calonge", "Es Bòrdes", "Llinars del Vallès"]
+    m = gencat.zones_per_municipis(zones, noms)
+    assert set(m) == set(noms)
+    assert m["El Masnou"]["nom_oficial"] == "Masnou, el"
+    assert m["Calonge"]["nom_oficial"] == "Calonge i Sant Antoni"

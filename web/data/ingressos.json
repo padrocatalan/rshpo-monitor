@@ -1,0 +1,6587 @@
+{
+ "actualitzat": "2026-12-08T10:07:02Z",
+ "font": "https://habitatge.gencat.cat/ca/ambits/preus-ingressos-i-zones/taules-dingressos-de-referencia-en-materia-dhabitatge-/taules-dingressos-per-accedir-a-un-habitatge-protegit/",
+ "font_zones": "https://habitatge.gencat.cat/web/.content/home/ambits_dactuacio/Zones_preus/Arees_i_zones_de_referencia/Taula_Municipis_Zones_i_Arees.xlsx",
+ "seccions": [
+  {
+   "titol": "1. Habitatges qualificats a partir del 27 de febrer de 2025 d'acord amb el Decret llei 2/2025, de 25 de febrer",
+   "blocs": [
+    {
+     "titol": "2,5 vegades IRSC",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Totes": [
+       32073.93,
+       33065.91,
+       34488.1,
+       35637.7
+      ]
+     },
+     "vegades": 2.5,
+     "indicador": "IRSC"
+    },
+    {
+     "titol": "3,5 vegades IRSC",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Totes": [
+       44903.51,
+       46292.27,
+       48283.34,
+       49892.79
+      ]
+     },
+     "vegades": 3.5,
+     "indicador": "IRSC"
+    },
+    {
+     "titol": "4 vegades IRSC",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Totes": [
+       51318.29,
+       52905.46,
+       55180.96,
+       57020.33
+      ]
+     },
+     "vegades": 4.0,
+     "indicador": "IRSC"
+    },
+    {
+     "titol": "4,5 vegades IRSC",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Totes": [
+       57733.08,
+       59518.64,
+       62078.58,
+       64147.87
+      ]
+     },
+     "vegades": 4.5,
+     "indicador": "IRSC"
+    },
+    {
+     "titol": "5 vegades IRSC",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Totes": [
+       64147.87,
+       66131.82,
+       68976.2,
+       71275.41
+      ]
+     },
+     "vegades": 5.0,
+     "indicador": "IRSC"
+    },
+    {
+     "titol": "5,5 vegades IRSC",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Totes": [
+       70562.65,
+       72745.0,
+       75873.82,
+       78402.95
+      ]
+     },
+     "vegades": 5.5,
+     "indicador": "IRSC"
+    },
+    {
+     "titol": "6,5 vegades IRSC",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Totes": [
+       83392.23,
+       85971.37,
+       89669.06,
+       92658.03
+      ]
+     },
+     "vegades": 6.5,
+     "indicador": "IRSC"
+    }
+   ]
+  },
+  {
+   "titol": "2. Habitatges qualificats a l'empara del Decret 75/2014, de 27 de maig i habitatges del parc públic qualificats a l'empara de la normativa anterior a 2002.",
+   "blocs": [
+    {
+     "titol": "1,50 vegades IRSC - règim general - lloguer amb ajuts a la promoció - promoció privada",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       19244.36,
+       19839.55,
+       20692.86,
+       21382.62
+      ],
+      "Zona B": [
+       18041.59,
+       18599.57,
+       19399.56,
+       20046.21
+      ],
+      "Zona C": [
+       16980.32,
+       17505.48,
+       18258.41,
+       18867.02
+      ],
+      "Zona D": [
+       14433.27,
+       14879.66,
+       15519.65,
+       16036.97
+      ]
+     },
+     "vegades": 1.5,
+     "indicador": "IRSC"
+    },
+    {
+     "titol": "2,50 vegades IRSC - règim especial - venda i lloguer - promoció pública",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       32073.93,
+       33065.91,
+       34488.1,
+       35637.7
+      ],
+      "Zona B": [
+       30069.31,
+       30999.29,
+       32332.59,
+       33410.35
+      ],
+      "Zona C": [
+       28300.53,
+       29175.8,
+       30430.68,
+       31445.03
+      ],
+      "Zona D": [
+       24055.45,
+       24799.43,
+       25866.08,
+       26728.28
+      ]
+     },
+     "vegades": 2.5,
+     "indicador": "IRSC"
+    },
+    {
+     "titol": "3 vegades IRSC - règim general - lloguer amb ajuts a la promoció - promoció privada",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 o més membres"
+     ],
+     "files": {
+      "Zona A": [
+       38488.72,
+       39679.09,
+       41385.72,
+       42765.24
+      ],
+      "Zona B": [
+       36083.18,
+       37199.15,
+       38799.11,
+       40092.42
+      ],
+      "Zona C": [
+       33960.64,
+       35010.96,
+       36516.81,
+       37734.04
+      ],
+      "Zona D": [
+       28866.54,
+       29759.32,
+       31039.29,
+       32073.93
+      ]
+     },
+     "vegades": 3.0,
+     "indicador": "IRSC"
+    },
+    {
+     "titol": "3,50 vegades IRSC - règim general - lloguer amb ajuts a la promoció - promoció privada",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       44903.51,
+       46292.27,
+       48283.34,
+       49892.79
+      ],
+      "Zona B": [
+       42097.04,
+       43399.01,
+       45265.63,
+       46774.49
+      ],
+      "Zona C": [
+       39620.74,
+       40846.12,
+       42602.95,
+       44023.05
+      ],
+      "Zona D": [
+       33677.63,
+       34719.21,
+       36212.51,
+       37419.59
+      ]
+     },
+     "vegades": 3.5,
+     "indicador": "IRSC"
+    },
+    {
+     "titol": "4,00 vegades IRSC - règim general - venda i lloguer - àrees de demanda forta i acreditada",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       51318.29,
+       52905.46,
+       55180.96,
+       57020.33
+      ],
+      "Zona B": [
+       48110.9,
+       49598.87,
+       51732.15,
+       53456.56
+      ],
+      "Zona C": [
+       45280.85,
+       46681.29,
+       48689.08,
+       50312.05
+      ],
+      "Zona D": [
+       38488.72,
+       39679.09,
+       41385.72,
+       42765.24
+      ]
+     },
+     "vegades": 4.0,
+     "indicador": "IRSC"
+    },
+    {
+     "titol": "5,00 vegades IRSC - règim general - venda i lloguer - àrees de demanda forta i acreditada",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       64147.87,
+       66131.82,
+       68976.2,
+       71275.41
+      ],
+      "Zona B": [
+       60138.63,
+       61998.58,
+       64665.19,
+       66820.69
+      ],
+      "Zona C": [
+       56601.06,
+       58351.61,
+       60861.35,
+       62890.07
+      ],
+      "Zona D": [
+       48110.9,
+       49598.87,
+       51732.15,
+       53456.56
+      ]
+     },
+     "vegades": 5.0,
+     "indicador": "IRSC"
+    },
+    {
+     "titol": "5,50 vegades IRSC - règim general - venda i lloguer - no àrees de demanda forta i acreditada",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       70562.65,
+       72745.0,
+       75873.82,
+       78402.95
+      ],
+      "Zona B": [
+       66152.49,
+       68198.44,
+       71131.71,
+       73502.76
+      ],
+      "Zona C": [
+       62261.16,
+       64186.77,
+       66947.49,
+       69179.07
+      ],
+      "Zona D": [
+       52921.99,
+       54558.75,
+       56905.37,
+       58802.21
+      ]
+     },
+     "vegades": 5.5,
+     "indicador": "IRSC"
+    },
+    {
+     "titol": "6,50 vegades IRSC - preu concertat - venda i lloguer",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       83392.23,
+       85971.37,
+       89669.06,
+       92658.03
+      ],
+      "Zona B": [
+       78180.21,
+       80598.16,
+       84064.74,
+       86866.9
+      ],
+      "Zona C": [
+       73581.38,
+       75857.09,
+       79119.76,
+       81757.08
+      ],
+      "Zona D": [
+       62544.17,
+       64478.53,
+       67251.8,
+       69493.52
+      ]
+     },
+     "vegades": 6.5,
+     "indicador": "IRSC"
+    }
+   ]
+  },
+  {
+   "titol": "3. Habitatges qualificats a l'empara del Decret 13/2010, de 2 de febrer.",
+   "blocs": [
+    {
+     "titol": "2,33 vegades IRSC - règim especial - venda i lloguer a 10 o 25 anys",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       29892.91,
+       30817.43,
+       32142.91,
+       32257.37
+      ],
+      "Zona B": [
+       28024.6,
+       28891.34,
+       30133.98,
+       30241.29
+      ],
+      "Zona C": [
+       26376.09,
+       27191.85,
+       28361.39,
+       28462.39
+      ],
+      "Zona D": [
+       22419.68,
+       23113.07,
+       24107.18,
+       24193.03
+      ]
+     },
+     "vegades": 2.33,
+     "indicador": "IRSC"
+    },
+    {
+     "titol": "4,21 vegades IRSC - règim general - venda i lloguer a 10 o 25 anys",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       54012.5,
+       55682.99,
+       58077.96,
+       58284.78
+      ],
+      "Zona B": [
+       50636.72,
+       52202.81,
+       54448.09,
+       54641.98
+      ],
+      "Zona C": [
+       47658.09,
+       49132.05,
+       51245.26,
+       51427.75
+      ],
+      "Zona D": [
+       40509.38,
+       41762.25,
+       43558.47,
+       43713.58
+      ]
+     },
+     "vegades": 4.21,
+     "indicador": "IRSC"
+    },
+    {
+     "titol": "5,14 vegades IRSC - règim general - venda",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       65944.01,
+       67983.51,
+       70907.53,
+       71160.04
+      ],
+      "Zona B": [
+       61822.51,
+       63734.54,
+       66475.81,
+       66712.54
+      ],
+      "Zona C": [
+       58185.89,
+       59985.45,
+       62565.47,
+       62788.27
+      ],
+      "Zona D": [
+       49458.01,
+       50987.63,
+       53180.65,
+       53370.03
+      ]
+     },
+     "vegades": 5.14,
+     "indicador": "IRSC"
+    },
+    {
+     "titol": "6,08 vegades IRSC - preu concertat - venda",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       78003.81,
+       80416.29,
+       83875.06,
+       84173.74
+      ],
+      "Zona B": [
+       73128.57,
+       75390.28,
+       78632.87,
+       78912.88
+      ],
+      "Zona C": [
+       68826.89,
+       70955.55,
+       74007.41,
+       74270.95
+      ],
+      "Zona D": [
+       58502.85,
+       60312.22,
+       62906.3,
+       63130.31
+      ]
+     },
+     "vegades": 6.08,
+     "indicador": "IRSC"
+    }
+   ]
+  },
+  {
+   "titol": "4. Habitatges qualificats a l'empara del Decret 244/2005, de 8 de novembre",
+   "blocs": [
+    {
+     "titol": "2,5 vegades IPREM - règim especial - venda i lloguer a 30 anys",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres",
+      "5 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       28000.0,
+       28865.98,
+       30107.53,
+       31818.18,
+       33734.94
+      ],
+      "Zona B": [
+       26250.0,
+       27061.85,
+       28225.81,
+       29829.54,
+       31626.51
+      ],
+      "Zona C": [
+       24705.88,
+       25469.98,
+       26565.46,
+       28074.87,
+       29766.12
+      ],
+      "Zona D": [
+       21000.0,
+       21649.48,
+       22580.64,
+       23863.64,
+       25301.2
+      ]
+     },
+     "vegades": 2.5,
+     "indicador": "IPREM"
+    },
+    {
+     "titol": "4,5 vegades IPREM - règim general - lloguer a 10 i 25 anys",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres",
+      "5 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       50400.0,
+       51958.76,
+       54193.54,
+       57272.72,
+       60722.89
+      ],
+      "Zona B": [
+       47250.0,
+       48711.34,
+       50806.45,
+       53693.18,
+       56927.71
+      ],
+      "Zona C": [
+       44470.59,
+       45845.96,
+       47817.83,
+       50534.76,
+       53579.02
+      ],
+      "Zona D": [
+       37800.0,
+       38969.07,
+       40645.16,
+       42954.54,
+       45542.17
+      ]
+     },
+     "vegades": 4.5,
+     "indicador": "IPREM"
+    },
+    {
+     "titol": "5,5 vegades IPREM - règim general - venda a 10 i 25 anys",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres",
+      "5 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       61600.0,
+       63505.16,
+       66236.56,
+       70000.0,
+       74216.87
+      ],
+      "Zona B": [
+       57750.0,
+       59536.08,
+       62096.77,
+       65625.0,
+       69578.31
+      ],
+      "Zona C": [
+       54352.94,
+       56033.96,
+       58444.02,
+       61764.71,
+       65485.47
+      ],
+      "Zona D": [
+       46200.0,
+       47628.87,
+       49677.42,
+       52500.0,
+       55662.65
+      ]
+     },
+     "vegades": 5.5,
+     "indicador": "IPREM"
+    },
+    {
+     "titol": "6,5 vegades IPREM - preu concertat - venda",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres",
+      "5 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       72799.99,
+       75051.54,
+       78279.56,
+       82727.27,
+       87710.84
+      ],
+      "Zona B": [
+       68249.99,
+       70360.82,
+       73387.09,
+       77556.81,
+       82228.91
+      ],
+      "Zona C": [
+       64235.29,
+       66221.95,
+       69070.2,
+       72994.65,
+       77391.91
+      ],
+      "Zona D": [
+       54600.0,
+       56288.65,
+       58709.67,
+       62045.45,
+       65783.13
+      ]
+     },
+     "vegades": 6.5,
+     "indicador": "IPREM"
+    }
+   ]
+  },
+  {
+   "titol": "5. Habitatges qualificats a l'empara del Decret 157/2002, d'11 de juny, modificat pel Decret 454/2004, de 14 de desembre.",
+   "blocs": [
+    {
+     "titol": "2,5 vegades IPREM - règim especial - venda i lloguer a 30 anys",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres",
+      "5 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       28000.0,
+       28865.98,
+       30107.53,
+       31818.18,
+       33734.94
+      ],
+      "Zona B": [
+       26250.0,
+       27061.86,
+       28225.81,
+       29829.55,
+       31626.51
+      ],
+      "Zona C": [
+       24705.88,
+       25469.98,
+       26565.46,
+       28074.87,
+       29766.12
+      ],
+      "Zona D": [
+       21000.0,
+       21649.48,
+       22580.65,
+       23863.64,
+       25301.2
+      ]
+     },
+     "vegades": 2.5,
+     "indicador": "IPREM"
+    },
+    {
+     "titol": "5,5 vegades IPREM - règim general - venda i lloguer",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres",
+      "5 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       61600.0,
+       63505.15,
+       66236.56,
+       70000.0,
+       74216.87
+      ],
+      "Zona B": [
+       57750.0,
+       59536.08,
+       62096.77,
+       65625.0,
+       69578.31
+      ],
+      "Zona C": [
+       54352.94,
+       56033.96,
+       58444.02,
+       61764.71,
+       65485.47
+      ],
+      "Zona D": [
+       46200.0,
+       47628.87,
+       49677.42,
+       52500.0,
+       55662.65
+      ]
+     },
+     "vegades": 5.5,
+     "indicador": "IPREM"
+    },
+    {
+     "titol": "6,5 vegades IPREM - preu concertat - venda",
+     "columnes": [
+      "1 membre",
+      "2 membres",
+      "3 membres",
+      "4 membres",
+      "5 membres o més"
+     ],
+     "files": {
+      "Zona A": [
+       72800.0,
+       75051.55,
+       78279.57,
+       82727.27,
+       87710.84
+      ],
+      "Zona B": [
+       68250.0,
+       70360.82,
+       73387.1,
+       77556.82,
+       82228.92
+      ],
+      "Zona C": [
+       64235.29,
+       66221.95,
+       69070.21,
+       72994.65,
+       77391.92
+      ],
+      "Zona D": [
+       54600.0,
+       56288.66,
+       58709.68,
+       62045.45,
+       65783.13
+      ]
+     },
+     "vegades": 6.5,
+     "indicador": "IPREM"
+    }
+   ]
+  }
+ ],
+ "municipis": {
+  "Abella de la Conca": {
+   "ine": "25001",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Abella de la Conca"
+  },
+  "Abrera": {
+   "ine": "08001",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Abrera"
+  },
+  "Ager (Àger)": {
+   "ine": "25002",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Àger"
+  },
+  "Agramunt": {
+   "ine": "25003",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Agramunt"
+  },
+  "Aguilar de Segarra": {
+   "ine": "08002",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Aguilar de Segarra"
+  },
+  "Agullana": {
+   "ine": "17001",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Agullana"
+  },
+  "Aiguafreda": {
+   "ine": "08014",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Aiguafreda"
+  },
+  "Aiguamúrcia": {
+   "ine": "43001",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Aiguamúrcia"
+  },
+  "Aiguaviva": {
+   "ine": "17002",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Aiguaviva"
+  },
+  "Aitona": {
+   "ine": "25038",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Aitona"
+  },
+  "Alàs I Cerc": {
+   "ine": "25005",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Alàs i Cerc"
+  },
+  "Albanyà": {
+   "ine": "17003",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Albanyà"
+  },
+  "Albatàrrec": {
+   "ine": "25007",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Albatàrrec"
+  },
+  "Albesa": {
+   "ine": "25008",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Albesa"
+  },
+  "Albinyana": {
+   "ine": "43002",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Albinyana"
+  },
+  "Albons": {
+   "ine": "17004",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Albons"
+  },
+  "Alcanar": {
+   "ine": "43004",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Alcanar"
+  },
+  "Alcanó": {
+   "ine": "25010",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Alcanó"
+  },
+  "Alcarràs": {
+   "ine": "25011",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Alcarràs"
+  },
+  "Alcoletge": {
+   "ine": "25012",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Alcoletge"
+  },
+  "Alcover": {
+   "ine": "43005",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Alcover"
+  },
+  "Aldover": {
+   "ine": "43006",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Aldover"
+  },
+  "Alella": {
+   "ine": "08003",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Alella"
+  },
+  "Alfara de Carles": {
+   "ine": "43008",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Alfara de Carles"
+  },
+  "Alfarràs": {
+   "ine": "25013",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Alfarràs"
+  },
+  "Alfés": {
+   "ine": "25014",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Alfés"
+  },
+  "Alforja": {
+   "ine": "43009",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Alforja"
+  },
+  "Algerri": {
+   "ine": "25015",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Algerri"
+  },
+  "Alguaire": {
+   "ine": "25016",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Alguaire"
+  },
+  "Alins": {
+   "ine": "25017",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Alins"
+  },
+  "Alió": {
+   "ine": "43010",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Alió"
+  },
+  "Almacelles": {
+   "ine": "25019",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Almacelles"
+  },
+  "Almatret": {
+   "ine": "25020",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Almatret"
+  },
+  "Almenar": {
+   "ine": "25021",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Almenar"
+  },
+  "Almoster": {
+   "ine": "43011",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Almoster"
+  },
+  "Alòs de Balaguer": {
+   "ine": "25022",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Alòs de Balaguer"
+  },
+  "Alp": {
+   "ine": "17006",
+   "zona": "B",
+   "ptsh": "Rural",
+   "nom_oficial": "Alp"
+  },
+  "Alpens": {
+   "ine": "08004",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Alpens"
+  },
+  "Alpicat": {
+   "ine": "25023",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Alpicat"
+  },
+  "Alt Àneu": {
+   "ine": "25024",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Alt Àneu"
+  },
+  "Altafulla": {
+   "ine": "43012",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Altafulla"
+  },
+  "Amer": {
+   "ine": "17007",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Amer"
+  },
+  "Amposta": {
+   "ine": "43014",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Amposta"
+  },
+  "Anglès": {
+   "ine": "17008",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Anglès"
+  },
+  "Anglesola": {
+   "ine": "25027",
+   "zona": "C",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Anglesola"
+  },
+  "Arbeca": {
+   "ine": "25029",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Arbeca"
+  },
+  "Arbolí": {
+   "ine": "43015",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Arbolí"
+  },
+  "Arbúcies": {
+   "ine": "17009",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Arbúcies"
+  },
+  "Arenys de Mar": {
+   "ine": "08006",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Arenys de Mar"
+  },
+  "Arenys de Munt": {
+   "ine": "08007",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Arenys de Munt"
+  },
+  "Argelaguer": {
+   "ine": "17010",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Argelaguer"
+  },
+  "Argençola": {
+   "ine": "08008",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Argençola"
+  },
+  "Argentona": {
+   "ine": "08009",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Argentona"
+  },
+  "Arnes": {
+   "ine": "43018",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Arnes"
+  },
+  "Arres": {
+   "ine": "25031",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Arres"
+  },
+  "Arsèguel": {
+   "ine": "25032",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Arsèguel"
+  },
+  "Artés": {
+   "ine": "08010",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Artés"
+  },
+  "Artesa de Lleida": {
+   "ine": "25033",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Artesa de Lleida"
+  },
+  "Artesa de Segre": {
+   "ine": "25034",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Artesa de Segre"
+  },
+  "Ascó": {
+   "ine": "43019",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Ascó"
+  },
+  "Aspa": {
+   "ine": "25036",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Aspa"
+  },
+  "Avià": {
+   "ine": "08011",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Avià"
+  },
+  "Avinyó": {
+   "ine": "08012",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Avinyó"
+  },
+  "Avinyonet de Puigventós": {
+   "ine": "17012",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Avinyonet de Puigventós"
+  },
+  "Avinyonet del Penedès": {
+   "ine": "08013",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Avinyonet del Penedès"
+  },
+  "Badalona": {
+   "ine": "08015",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Badalona"
+  },
+  "Badia del Vallès": {
+   "ine": "08904",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Badia del Vallès"
+  },
+  "Bagà": {
+   "ine": "08016",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Bagà"
+  },
+  "Baix Pallars": {
+   "ine": "25039",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Baix Pallars"
+  },
+  "Balaguer": {
+   "ine": "25040",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Balaguer"
+  },
+  "Balsareny": {
+   "ine": "08018",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Balsareny"
+  },
+  "Banyeres del Penedès": {
+   "ine": "43020",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Banyeres del Penedès"
+  },
+  "Banyoles": {
+   "ine": "17015",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Banyoles"
+  },
+  "Barbens": {
+   "ine": "25041",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Barbens"
+  },
+  "Barberà de la Conca": {
+   "ine": "43021",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Barberà de la Conca"
+  },
+  "Barberà del Vallès": {
+   "ine": "08252",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Barberà del Vallès"
+  },
+  "Bàscara": {
+   "ine": "17016",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Bàscara"
+  },
+  "Bassella": {
+   "ine": "25044",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Bassella"
+  },
+  "Batea": {
+   "ine": "43022",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Batea"
+  },
+  "Bausen": {
+   "ine": "25045",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Bausen"
+  },
+  "Begues": {
+   "ine": "08020",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Begues"
+  },
+  "Begur": {
+   "ine": "17013",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Begur"
+  },
+  "Belianes": {
+   "ine": "25046",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Belianes"
+  },
+  "Bellaguarda": {
+   "ine": "25170",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Bellaguarda"
+  },
+  "Bellcaire d'Empordà": {
+   "ine": "17018",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Bellcaire d'Empordà"
+  },
+  "Bellcaire d'Urgell": {
+   "ine": "25047",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Bellcaire d'Urgell"
+  },
+  "Bell·lloc d'Urgell": {
+   "ine": "25048",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Bell-lloc d'Urgell"
+  },
+  "Bellmunt del Priorat": {
+   "ine": "43023",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Bellmunt del Priorat"
+  },
+  "Bellmunt d'Urgell": {
+   "ine": "25049",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Bellmunt d'Urgell"
+  },
+  "Bellprat": {
+   "ine": "08021",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Bellprat"
+  },
+  "Bellpuig": {
+   "ine": "25050",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Bellpuig"
+  },
+  "Bellvei": {
+   "ine": "43024",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Bellvei"
+  },
+  "Bellver de Cerdanya": {
+   "ine": "25051",
+   "zona": "B",
+   "ptsh": "Rural",
+   "nom_oficial": "Bellver de Cerdanya"
+  },
+  "Bellvís": {
+   "ine": "25052",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Bellvís"
+  },
+  "Benavent de Segrià": {
+   "ine": "25053",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Benavent de Segrià"
+  },
+  "Benifallet": {
+   "ine": "43025",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Benifallet"
+  },
+  "Benissanet": {
+   "ine": "43026",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Benissanet"
+  },
+  "Berga": {
+   "ine": "08022",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Berga"
+  },
+  "Besalú": {
+   "ine": "17019",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Besalú"
+  },
+  "Bescanó": {
+   "ine": "17020",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Bescanó"
+  },
+  "Beuda": {
+   "ine": "17021",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Beuda"
+  },
+  "Bigues I Riells": {
+   "ine": "08023",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Bigues i Riells del Fai"
+  },
+  "Biosca": {
+   "ine": "25055",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Biosca"
+  },
+  "Biure": {
+   "ine": "17234",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Biure"
+  },
+  "Blancafort": {
+   "ine": "43029",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Blancafort"
+  },
+  "Blanes": {
+   "ine": "17023",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Blanes"
+  },
+  "Boadella d'Empordà": {
+   "ine": "17029",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Boadella i les Escaules"
+  },
+  "Bolvir": {
+   "ine": "17024",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Bolvir"
+  },
+  "Bonastre": {
+   "ine": "43030",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Bonastre"
+  },
+  "Bordils": {
+   "ine": "17025",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Bordils"
+  },
+  "Borrassà": {
+   "ine": "17026",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Borrassà"
+  },
+  "Borredà": {
+   "ine": "08024",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Borredà"
+  },
+  "Bossòst": {
+   "ine": "25059",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Bossòst"
+  },
+  "Bot": {
+   "ine": "43032",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Bot"
+  },
+  "Botarell": {
+   "ine": "43033",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Botarell"
+  },
+  "Bovera": {
+   "ine": "25056",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Bovera"
+  },
+  "Bràfim": {
+   "ine": "43034",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Bràfim"
+  },
+  "Breda": {
+   "ine": "17027",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Breda"
+  },
+  "Brunyola": {
+   "ine": "17028",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Brunyola i Sant Martí Sapresa"
+  },
+  "Cabacés": {
+   "ine": "43035",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Cabacés"
+  },
+  "Cabanabona": {
+   "ine": "25060",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Cabanabona"
+  },
+  "Cabanelles": {
+   "ine": "17031",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Cabanelles"
+  },
+  "Cabanes": {
+   "ine": "17030",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Cabanes"
+  },
+  "Cabó": {
+   "ine": "25061",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Cabó"
+  },
+  "Cabra del Camp": {
+   "ine": "43036",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Cabra del Camp"
+  },
+  "Cabrera de Mar": {
+   "ine": "08029",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Cabrera de Mar"
+  },
+  "Cabrera d'Igualada": {
+   "ine": "08028",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Cabrera d'Anoia"
+  },
+  "Cabrils": {
+   "ine": "08030",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Cabrils"
+  },
+  "Cadaqués": {
+   "ine": "17032",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Cadaqués"
+  },
+  "Calaf": {
+   "ine": "08031",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Calaf"
+  },
+  "Calafell": {
+   "ine": "43037",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Calafell"
+  },
+  "Calders": {
+   "ine": "08034",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Calders"
+  },
+  "Caldes de Malavella": {
+   "ine": "17033",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Caldes de Malavella"
+  },
+  "Caldes de Montbui": {
+   "ine": "08033",
+   "zona": "A",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Caldes de Montbui"
+  },
+  "Caldes d'Estrac": {
+   "ine": "08032",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Caldes d'Estrac"
+  },
+  "Calella": {
+   "ine": "08035",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Calella"
+  },
+  "Calldetenes": {
+   "ine": "08037",
+   "zona": "C",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Calldetenes"
+  },
+  "Callús": {
+   "ine": "08038",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Callús"
+  },
+  "Calonge": {
+   "ine": "17034",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Calonge i Sant Antoni"
+  },
+  "Calonge de Segarra": {
+   "ine": "08036",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Calonge de Segarra"
+  },
+  "Camarasa": {
+   "ine": "25062",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Camarasa"
+  },
+  "Camarles": {
+   "ine": "43903",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Camarles"
+  },
+  "Cambrils": {
+   "ine": "43038",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Cambrils"
+  },
+  "Camós": {
+   "ine": "17035",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Camós"
+  },
+  "Campdevànol": {
+   "ine": "17036",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Campdevànol"
+  },
+  "Campelles": {
+   "ine": "17037",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Campelles"
+  },
+  "Campins": {
+   "ine": "08039",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Campins"
+  },
+  "Campllong": {
+   "ine": "17038",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Campllong"
+  },
+  "Camprodon": {
+   "ine": "17039",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Camprodon"
+  },
+  "Canejan": {
+   "ine": "25063",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Canejan"
+  },
+  "Canet d'Adri": {
+   "ine": "17040",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Canet d'Adri"
+  },
+  "Canet de Mar": {
+   "ine": "08040",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Canet de Mar"
+  },
+  "Canovelles": {
+   "ine": "08041",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Canovelles"
+  },
+  "Cànoves I Samalús": {
+   "ine": "08042",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Cànoves i Samalús"
+  },
+  "Cantallops": {
+   "ine": "17041",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Cantallops"
+  },
+  "Canyelles": {
+   "ine": "08043",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Canyelles"
+  },
+  "Capafonts": {
+   "ine": "43039",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Capafonts"
+  },
+  "Capçanes": {
+   "ine": "43040",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Capçanes"
+  },
+  "Capellades": {
+   "ine": "08044",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Capellades"
+  },
+  "Capmany": {
+   "ine": "17042",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Capmany"
+  },
+  "Capolat": {
+   "ine": "08045",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Capolat"
+  },
+  "Cardedeu": {
+   "ine": "08046",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Cardedeu"
+  },
+  "Cardona": {
+   "ine": "08047",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Cardona"
+  },
+  "Carme": {
+   "ine": "08048",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Carme"
+  },
+  "Caseres": {
+   "ine": "43041",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Caseres"
+  },
+  "Cassà de la Selva": {
+   "ine": "17044",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Cassà de la Selva"
+  },
+  "Casserres": {
+   "ine": "08049",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Casserres"
+  },
+  "Castell de L'Areny": {
+   "ine": "08057",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Castell de l'Areny"
+  },
+  "Castell de Mur": {
+   "ine": "25904",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Castell de Mur"
+  },
+  "Castellar de La Ribera": {
+   "ine": "25064",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Castellar de la Ribera"
+  },
+  "Castellar de N'Hug": {
+   "ine": "08052",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Castellar de N'Hug"
+  },
+  "Castellar del Riu": {
+   "ine": "08050",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Castellar del Riu"
+  },
+  "Castellar del Vallès": {
+   "ine": "08051",
+   "zona": "A",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Castellar del Vallès"
+  },
+  "Castellbell I El Vilar": {
+   "ine": "08053",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Castellbell i el Vilar"
+  },
+  "Castellbisbal": {
+   "ine": "08054",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Castellbisbal"
+  },
+  "Castellcir": {
+   "ine": "08055",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Castellcir"
+  },
+  "Castelldans": {
+   "ine": "25067",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Castelldans"
+  },
+  "Castelldefels": {
+   "ine": "08056",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Castelldefels"
+  },
+  "Castellet i La Gornal": {
+   "ine": "08058",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Castellet i la Gornal"
+  },
+  "Castellfollit de La Roca": {
+   "ine": "17046",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Castellfollit de la Roca"
+  },
+  "Castellfollit de Riubregós": {
+   "ine": "08060",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Castellfollit de Riubregós"
+  },
+  "Castellfollit del Boix": {
+   "ine": "08059",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Castellfollit del Boix"
+  },
+  "Castellgalí": {
+   "ine": "08061",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Castellgalí"
+  },
+  "Castellnou de Bages": {
+   "ine": "08062",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Castellnou de Bages"
+  },
+  "Castellnou de Seana": {
+   "ine": "25068",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Castellnou de Seana"
+  },
+  "Castelló de Farfanya": {
+   "ine": "25069",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Castelló de Farfanya"
+  },
+  "Castelló d'Empúries": {
+   "ine": "17047",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Castelló d'Empúries"
+  },
+  "Castellolí": {
+   "ine": "08063",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Castellolí"
+  },
+  "Castell-Platja d'Aro": {
+   "ine": "17048",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Castell d'Aro, Platja d'Aro i s'Agaró"
+  },
+  "Castellserà": {
+   "ine": "25070",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Castellserà"
+  },
+  "Castellterçol": {
+   "ine": "08064",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Castellterçol"
+  },
+  "Castellvell del Camp": {
+   "ine": "43042",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Castellvell del Camp"
+  },
+  "Castellví de La Marca": {
+   "ine": "08065",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Castellví de la Marca"
+  },
+  "Castellví de Rosanes": {
+   "ine": "08066",
+   "zona": "B",
+   "ptsh": "Rural",
+   "nom_oficial": "Castellví de Rosanes"
+  },
+  "Cava": {
+   "ine": "25071",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Cava"
+  },
+  "Celrà": {
+   "ine": "17049",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Celrà"
+  },
+  "Centelles": {
+   "ine": "08067",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Centelles"
+  },
+  "Cercs": {
+   "ine": "08268",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Cercs"
+  },
+  "Cerdanyola del Vallès": {
+   "ine": "08266",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Cerdanyola del Vallès"
+  },
+  "Cervelló": {
+   "ine": "08068",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Cervelló"
+  },
+  "Cervera": {
+   "ine": "25072",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Cervera"
+  },
+  "Cervià de Les Garrigues": {
+   "ine": "25073",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Cervià de les Garrigues"
+  },
+  "Cervià de Ter": {
+   "ine": "17050",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Cervià de Ter"
+  },
+  "Cistella": {
+   "ine": "17051",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Cistella"
+  },
+  "Ciutadilla": {
+   "ine": "25074",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Ciutadilla"
+  },
+  "Clariana de Cardener": {
+   "ine": "25075",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Clariana de Cardener"
+  },
+  "Colera": {
+   "ine": "17054",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Colera"
+  },
+  "Coll de Nargó": {
+   "ine": "25077",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Coll de Nargó"
+  },
+  "Collbató": {
+   "ine": "08069",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Collbató"
+  },
+  "Colldejou": {
+   "ine": "43045",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Colldejou"
+  },
+  "Collsuspina": {
+   "ine": "08070",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Collsuspina"
+  },
+  "Colomers": {
+   "ine": "17055",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Colomers"
+  },
+  "Conca de Dalt": {
+   "ine": "25161",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Conca de Dalt"
+  },
+  "Conesa": {
+   "ine": "43046",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Conesa"
+  },
+  "Constantí": {
+   "ine": "43047",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Constantí"
+  },
+  "Copons": {
+   "ine": "08071",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Copons"
+  },
+  "Corbera de Llobregat": {
+   "ine": "08072",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Corbera de Llobregat"
+  },
+  "Corbera d'Ebre": {
+   "ine": "43048",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Corbera d'Ebre"
+  },
+  "Corbins": {
+   "ine": "25078",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Corbins"
+  },
+  "Corçà": {
+   "ine": "17057",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Corçà"
+  },
+  "Cornellà de Llobregat": {
+   "ine": "08073",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Cornellà de Llobregat"
+  },
+  "Cornellà del Terri": {
+   "ine": "17056",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Cornellà del Terri"
+  },
+  "Cornudella de Montsant": {
+   "ine": "43049",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Cornudella de Montsant"
+  },
+  "Creixell": {
+   "ine": "43050",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Creixell"
+  },
+  "Crespià": {
+   "ine": "17058",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Crespià"
+  },
+  "Cubelles": {
+   "ine": "08074",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Cubelles"
+  },
+  "Cubells": {
+   "ine": "25079",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Cubells"
+  },
+  "Cunit": {
+   "ine": "43051",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Cunit"
+  },
+  "Darnius": {
+   "ine": "17060",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Darnius"
+  },
+  "Das": {
+   "ine": "17061",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Das"
+  },
+  "Deltebre": {
+   "ine": "43901",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Deltebre"
+  },
+  "Dosrius": {
+   "ine": "08075",
+   "zona": "A",
+   "ptsh": "Preferent",
+   "nom_oficial": "Dosrius"
+  },
+  "Duesaigües": {
+   "ine": "43053",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Duesaigües"
+  },
+  "El Bruc": {
+   "ine": "08025",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Bruc, el"
+  },
+  "El Brull": {
+   "ine": "08026",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Brull, el"
+  },
+  "El Catllar": {
+   "ine": "43043",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Catllar, el"
+  },
+  "El Cogul": {
+   "ine": "25076",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Cogul, el"
+  },
+  "El Far d'Empordà": {
+   "ine": "17005",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Far d'Empordà, el"
+  },
+  "El Lloar": {
+   "ine": "43072",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Lloar, el"
+  },
+  "El Masnou": {
+   "ine": "08118",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Masnou, el"
+  },
+  "El Masroig": {
+   "ine": "43082",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Masroig, el"
+  },
+  "El Milà": {
+   "ine": "43083",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Milà, el"
+  },
+  "El Molar": {
+   "ine": "43085",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Molar, el"
+  },
+  "El Montmell": {
+   "ine": "43090",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Montmell, el"
+  },
+  "El Morell": {
+   "ine": "43095",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Morell, el"
+  },
+  "El Palau d'Anglesola": {
+   "ine": "25158",
+   "zona": "C",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Palau d'Anglesola, el"
+  },
+  "El Papiol": {
+   "ine": "08158",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Papiol, el"
+  },
+  "El Perelló": {
+   "ine": "43104",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Perelló, el"
+  },
+  "El Pinell de Brai": {
+   "ine": "43106",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Pinell de Brai, el"
+  },
+  "El Pla de Santa Maria": {
+   "ine": "43108",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Pla de Santa Maria, el"
+  },
+  "El Pla del Penedès": {
+   "ine": "08164",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Pla del Penedès, el"
+  },
+  "El Poal": {
+   "ine": "25168",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Poal, el"
+  },
+  "El Pont d'Armentera": {
+   "ine": "43113",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Pont d'Armentera, el"
+  },
+  "El Pont de Bar": {
+   "ine": "25030",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Pont de Bar, el"
+  },
+  "El Pont de Suert": {
+   "ine": "25173",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Pont de Suert, el"
+  },
+  "El Pont de Vilomara i Rocafort": {
+   "ine": "08182",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Pont de Vilomara i Rocafort, el"
+  },
+  "El Port de la Selva": {
+   "ine": "17140",
+   "zona": "B",
+   "ptsh": "Rural",
+   "nom_oficial": "Port de la Selva, el"
+  },
+  "El Prat de Llobregat": {
+   "ine": "08169",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Prat de Llobregat, el"
+  },
+  "El Rourell": {
+   "ine": "43134",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Rourell, el"
+  },
+  "El Soleràs": {
+   "ine": "25206",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Soleràs, el"
+  },
+  "El Vendrell": {
+   "ine": "43163",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Vendrell, el"
+  },
+  "El Vilosell": {
+   "ine": "25253",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilosell, el"
+  },
+  "Els Alamús": {
+   "ine": "25004",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Alamús, els"
+  },
+  "Els Garidells": {
+   "ine": "43066",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Garidells, els"
+  },
+  "Els Guiamets": {
+   "ine": "43070",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Guiamets, els"
+  },
+  "Els Hostalets de Pierola": {
+   "ine": "08162",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Hostalets de Pierola, els"
+  },
+  "Els Omellons": {
+   "ine": "25153",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Omellons, els"
+  },
+  "Els Omells de Na Gaia": {
+   "ine": "25154",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Omells de Na Gaia, els"
+  },
+  "Els Pallaresos": {
+   "ine": "43100",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Pallaresos, els"
+  },
+  "Els Plans de Sió": {
+   "ine": "25911",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Plans de Sió, els"
+  },
+  "Els Prats de Rei": {
+   "ine": "08170",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Prats de Rei, els"
+  },
+  "Els Torms": {
+   "ine": "25224",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Torms, els"
+  },
+  "Es Bòrdes": {
+   "ine": "25057",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Bòrdes, es"
+  },
+  "Esparreguera": {
+   "ine": "08076",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Esparreguera"
+  },
+  "Espinelves": {
+   "ine": "17063",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Espinelves"
+  },
+  "Esplugues de Llobregat": {
+   "ine": "08077",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Esplugues de Llobregat"
+  },
+  "Espolla": {
+   "ine": "17064",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Espolla"
+  },
+  "Esponellà": {
+   "ine": "17065",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Esponellà"
+  },
+  "Espot": {
+   "ine": "25082",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Espot"
+  },
+  "Estamariu": {
+   "ine": "25088",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Estamariu"
+  },
+  "Estaràs": {
+   "ine": "25085",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Estaràs"
+  },
+  "Esterri d'Àneu": {
+   "ine": "25086",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Esterri d'Àneu"
+  },
+  "Esterri de Cardós": {
+   "ine": "25087",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Esterri de Cardós"
+  },
+  "Falset": {
+   "ine": "43055",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Falset"
+  },
+  "Farrera": {
+   "ine": "25089",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Farrera"
+  },
+  "Figaró-Montmany": {
+   "ine": "08134",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Figaró-Montmany"
+  },
+  "Fígols": {
+   "ine": "08080",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Fígols"
+  },
+  "Fígols I Alinyà": {
+   "ine": "25908",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Fígols i Alinyà"
+  },
+  "Figueres": {
+   "ine": "17066",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Figueres"
+  },
+  "Figuerola del Camp": {
+   "ine": "43059",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Figuerola del Camp"
+  },
+  "Flaçà": {
+   "ine": "17067",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Flaçà"
+  },
+  "Flix": {
+   "ine": "43060",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Flix"
+  },
+  "Fogars de la Selva": {
+   "ine": "08082",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Fogars de la Selva"
+  },
+  "Fogars de Montclús": {
+   "ine": "08081",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Fogars de Montclús"
+  },
+  "Foixà": {
+   "ine": "17068",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Foixà"
+  },
+  "Folgueroles": {
+   "ine": "08083",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Folgueroles"
+  },
+  "Fondarella": {
+   "ine": "25093",
+   "zona": "C",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Fondarella"
+  },
+  "Fonollosa": {
+   "ine": "08084",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Fonollosa"
+  },
+  "Fontanals de Cerdanya": {
+   "ine": "17069",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Fontanals de Cerdanya"
+  },
+  "Fontanilles": {
+   "ine": "17070",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Fontanilles"
+  },
+  "Fontcoberta": {
+   "ine": "17071",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Fontcoberta"
+  },
+  "Font-Rubí": {
+   "ine": "08085",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Font-rubí"
+  },
+  "Foradada": {
+   "ine": "25094",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Foradada"
+  },
+  "Forallac": {
+   "ine": "17902",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Forallac"
+  },
+  "Forès": {
+   "ine": "43061",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Forès"
+  },
+  "Fornells de la Selva": {
+   "ine": "17073",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Fornells de la Selva"
+  },
+  "Fortià": {
+   "ine": "17074",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Fortià"
+  },
+  "Freginals": {
+   "ine": "43062",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Freginals"
+  },
+  "Fulleda": {
+   "ine": "25097",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Fulleda"
+  },
+  "Gaià": {
+   "ine": "08090",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Gaià"
+  },
+  "Gallifa": {
+   "ine": "08087",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Gallifa"
+  },
+  "Gandesa": {
+   "ine": "43064",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Gandesa"
+  },
+  "Garcia": {
+   "ine": "43065",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Garcia"
+  },
+  "Garrigàs": {
+   "ine": "17075",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Garrigàs"
+  },
+  "Garrigoles": {
+   "ine": "17076",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Garrigoles"
+  },
+  "Garriguella": {
+   "ine": "17077",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Garriguella"
+  },
+  "Gavà": {
+   "ine": "08089",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Gavà"
+  },
+  "Gavet de La Conca": {
+   "ine": "25098",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Gavet de la Conca"
+  },
+  "Gelida": {
+   "ine": "08091",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Gelida"
+  },
+  "Ger": {
+   "ine": "17078",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Ger"
+  },
+  "Gimenells I El Pla de La Font": {
+   "ine": "25912",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Gimenells i el Pla de la Font"
+  },
+  "Ginestar": {
+   "ine": "43067",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Ginestar"
+  },
+  "Girona": {
+   "ine": "17079",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Girona"
+  },
+  "Gironella": {
+   "ine": "08092",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Gironella"
+  },
+  "Gisclareny": {
+   "ine": "08093",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Gisclareny"
+  },
+  "Godall": {
+   "ine": "43068",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Godall"
+  },
+  "Golmés": {
+   "ine": "25099",
+   "zona": "C",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Golmés"
+  },
+  "Gombrèn": {
+   "ine": "17080",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Gombrèn"
+  },
+  "Gósol": {
+   "ine": "25100",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Gósol"
+  },
+  "Granera": {
+   "ine": "08095",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Granera"
+  },
+  "Granollers": {
+   "ine": "08096",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Granollers"
+  },
+  "Granyanella": {
+   "ine": "25103",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Granyanella"
+  },
+  "Granyena de Les Garrigues": {
+   "ine": "25105",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Granyena de les Garrigues"
+  },
+  "Granyena de Segarra": {
+   "ine": "25104",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Granyena de Segarra"
+  },
+  "Gratallops": {
+   "ine": "43069",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Gratallops"
+  },
+  "Gualba": {
+   "ine": "08097",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Gualba"
+  },
+  "Gualta": {
+   "ine": "17081",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Gualta"
+  },
+  "Guardiola de Berguedà": {
+   "ine": "08099",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Guardiola de Berguedà"
+  },
+  "Guils de Cerdanya": {
+   "ine": "17082",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Guils de Cerdanya"
+  },
+  "Guimerà": {
+   "ine": "25109",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Guimerà"
+  },
+  "Guissona": {
+   "ine": "25110",
+   "zona": "C",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Guissona"
+  },
+  "Guixers": {
+   "ine": "25111",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Guixers"
+  },
+  "Gurb": {
+   "ine": "08100",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Gurb"
+  },
+  "Horta de Sant Joan": {
+   "ine": "43071",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Horta de Sant Joan"
+  },
+  "Hostalets de Balenyà": {
+   "ine": "08017",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Balenyà"
+  },
+  "Hostalric": {
+   "ine": "17083",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Hostalric"
+  },
+  "Igualada": {
+   "ine": "08102",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Igualada"
+  },
+  "Isona I Conca Dellà": {
+   "ine": "25115",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Isona i Conca Dellà"
+  },
+  "Isòvol": {
+   "ine": "17084",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Isòvol"
+  },
+  "Ivars de Noguera": {
+   "ine": "25112",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Ivars de Noguera"
+  },
+  "Ivars d'Urgell": {
+   "ine": "25113",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Ivars d'Urgell"
+  },
+  "Ivorra": {
+   "ine": "25114",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Ivorra"
+  },
+  "Jafre": {
+   "ine": "17085",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Jafre"
+  },
+  "Jorba": {
+   "ine": "08103",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Jorba"
+  },
+  "Josa I Tuixén": {
+   "ine": "25910",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Josa i Tuixén"
+  },
+  "Juià": {
+   "ine": "17087",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Juià"
+  },
+  "Juncosa": {
+   "ine": "25118",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Juncosa"
+  },
+  "Juneda": {
+   "ine": "25119",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Juneda"
+  },
+  "La Baronia de Rialb": {
+   "ine": "25042",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Baronia de Rialb, la"
+  },
+  "La Bisbal de Falset": {
+   "ine": "43027",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Bisbal de Montsant, la"
+  },
+  "La Bisbal del Penedès": {
+   "ine": "43028",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Bisbal del Penedès, la"
+  },
+  "La Bisbal d'Empordà": {
+   "ine": "17022",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Bisbal d'Empordà, la"
+  },
+  "La Canonja": {
+   "ine": "43907",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Canonja, la"
+  },
+  "La Cellera de Ter": {
+   "ine": "17189",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Cellera de Ter, la"
+  },
+  "La Coma I La Pedra": {
+   "ine": "25163",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Coma i la Pedra, la"
+  },
+  "La Fatarella": {
+   "ine": "43056",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Fatarella, la"
+  },
+  "La Febró": {
+   "ine": "43057",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Febró, la"
+  },
+  "La Figuera": {
+   "ine": "43058",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Figuera, la"
+  },
+  "La Floresta": {
+   "ine": "25092",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Floresta, la"
+  },
+  "La Fuliola": {
+   "ine": "25096",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Fuliola, la"
+  },
+  "La Galera": {
+   "ine": "43063",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Galera, la"
+  },
+  "La Garriga": {
+   "ine": "08088",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Garriga, la"
+  },
+  "La Granada": {
+   "ine": "08094",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Granada, la"
+  },
+  "La Granadella": {
+   "ine": "25101",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Granadella, la"
+  },
+  "La Granja d'Escarp": {
+   "ine": "25102",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Granja d'Escarp, la"
+  },
+  "La Guingueta d'Àneu": {
+   "ine": "25903",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Guingueta d'Àneu, la"
+  },
+  "La Jonquera": {
+   "ine": "17086",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Jonquera, la"
+  },
+  "La Llacuna": {
+   "ine": "08104",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Llacuna, la"
+  },
+  "La Llagosta": {
+   "ine": "08105",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Llagosta, la"
+  },
+  "La Masó": {
+   "ine": "43080",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Masó, la"
+  },
+  "La Molsosa": {
+   "ine": "25136",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Molsosa, la"
+  },
+  "La Morera de Montsant": {
+   "ine": "43096",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Morera de Montsant, la"
+  },
+  "La Nou de Berguedà": {
+   "ine": "08142",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Nou de Berguedà, la"
+  },
+  "La Nou de Gaià": {
+   "ine": "43097",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Nou de Gaià, la"
+  },
+  "La Palma de Cervelló": {
+   "ine": "08905",
+   "zona": "C",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Palma de Cervelló, la"
+  },
+  "La Palma d'Ebre": {
+   "ine": "43099",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Palma d'Ebre, la"
+  },
+  "La Pera": {
+   "ine": "17130",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Pera, la"
+  },
+  "La Pobla de Cérvoles": {
+   "ine": "25169",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Pobla de Cérvoles, la"
+  },
+  "La Pobla de Claramunt": {
+   "ine": "08165",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Pobla de Claramunt, la"
+  },
+  "La Pobla de Lillet": {
+   "ine": "08166",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Pobla de Lillet, la"
+  },
+  "La Pobla de Mafumet": {
+   "ine": "43109",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Pobla de Mafumet, la"
+  },
+  "La Pobla de Massaluca": {
+   "ine": "43110",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Pobla de Massaluca, la"
+  },
+  "La Pobla de Montornès": {
+   "ine": "43111",
+   "zona": "B",
+   "ptsh": "Rural",
+   "nom_oficial": "Pobla de Montornès, la"
+  },
+  "La Pobla de Segur": {
+   "ine": "25171",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Pobla de Segur, la"
+  },
+  "La Portella": {
+   "ine": "25174",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Portella, la"
+  },
+  "La Quar": {
+   "ine": "08177",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Quar, la"
+  },
+  "La Riba": {
+   "ine": "43124",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Riba, la"
+  },
+  "La Riera de Gaià": {
+   "ine": "43126",
+   "zona": "B",
+   "ptsh": "Rural",
+   "nom_oficial": "Riera de Gaià, la"
+  },
+  "La Roca del Vallès": {
+   "ine": "08181",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Roca del Vallès, la"
+  },
+  "La Secuita": {
+   "ine": "43144",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Secuita, la"
+  },
+  "La Selva de Mar": {
+   "ine": "17188",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Selva de Mar, la"
+  },
+  "La Selva del Camp": {
+   "ine": "43145",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Selva del Camp, la"
+  },
+  "La Sénia": {
+   "ine": "43044",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sénia, la"
+  },
+  "La Sentiu de Sió": {
+   "ine": "25035",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sentiu de Sió, la"
+  },
+  "La Seu d'Urgell": {
+   "ine": "25203",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Seu d'Urgell, la"
+  },
+  "La Tallada d'Empordà": {
+   "ine": "17195",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Tallada d'Empordà, la"
+  },
+  "La Torre de Cabdella": {
+   "ine": "25227",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Torre de Cabdella, la"
+  },
+  "La Torre de Claramunt": {
+   "ine": "08286",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Torre de Claramunt, la"
+  },
+  "La Torre de Fontaubella": {
+   "ine": "43151",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Torre de Fontaubella, la"
+  },
+  "La Torre de L'Espanyol": {
+   "ine": "43152",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Torre de l'Espanyol, la"
+  },
+  "La Vajol": {
+   "ine": "17014",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Vajol, la"
+  },
+  "La Vall de Bianya": {
+   "ine": "17208",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vall de Bianya, la"
+  },
+  "La Vall d'En Bas": {
+   "ine": "17207",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vall d'en Bas, la"
+  },
+  "La Vansa I Fórnols": {
+   "ine": "25909",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Vansa i Fórnols, la"
+  },
+  "La Vilella Alta": {
+   "ine": "43173",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilella Alta, la"
+  },
+  "La Vilella Baixa": {
+   "ine": "43174",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilella Baixa, la"
+  },
+  "L'Albagés": {
+   "ine": "25006",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Albagés, l'"
+  },
+  "L'Albi": {
+   "ine": "25009",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Albi, l'"
+  },
+  "L'Albiol": {
+   "ine": "43003",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Albiol, l'"
+  },
+  "L'Aldea": {
+   "ine": "43904",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Aldea, l'"
+  },
+  "L'Aleixar": {
+   "ine": "43007",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Aleixar, l'"
+  },
+  "L'Ametlla de Mar": {
+   "ine": "43013",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Ametlla de Mar, l'"
+  },
+  "L'Ametlla del Vallès": {
+   "ine": "08005",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Ametlla del Vallès, l'"
+  },
+  "L'Ampolla": {
+   "ine": "43906",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Ampolla, l'"
+  },
+  "L'Arboç": {
+   "ine": "43016",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Arboç, l'"
+  },
+  "L'Argentera": {
+   "ine": "43017",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Argentera, l'"
+  },
+  "L'Armentera": {
+   "ine": "17011",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Armentera, l'"
+  },
+  "Les": {
+   "ine": "25121",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Les"
+  },
+  "Les Avellanes I Santa Linya": {
+   "ine": "25037",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Avellanes i Santa Linya, les"
+  },
+  "Les Borges Blanques": {
+   "ine": "25058",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Borges Blanques, les"
+  },
+  "Les Borges del Camp": {
+   "ine": "43031",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Borges del Camp, les"
+  },
+  "Les Cabanyes": {
+   "ine": "08027",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Cabanyes, les"
+  },
+  "Les Franqueses del Vallès": {
+   "ine": "08086",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Franqueses del Vallès, les"
+  },
+  "Les Llosses": {
+   "ine": "17096",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Llosses, les"
+  },
+  "Les Masies de Roda": {
+   "ine": "08116",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Masies de Roda, les"
+  },
+  "Les Masies de Voltregà": {
+   "ine": "08117",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Masies de Voltregà, les"
+  },
+  "Les Oluges": {
+   "ine": "25152",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Oluges, les"
+  },
+  "Les Piles": {
+   "ine": "43105",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Piles, les"
+  },
+  "Les Planes d'Hostoles": {
+   "ine": "17133",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Planes d'Hostoles, les"
+  },
+  "Les Preses": {
+   "ine": "17139",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Preses, les"
+  },
+  "Les Valls d'Aguilar": {
+   "ine": "25906",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Valls d'Aguilar, les"
+  },
+  "Les Valls de Valira": {
+   "ine": "25239",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Valls de Valira, les"
+  },
+  "L'Escala": {
+   "ine": "17062",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Escala, l'"
+  },
+  "L'Espluga Calba": {
+   "ine": "25081",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Espluga Calba, l'"
+  },
+  "L'Espluga de Francolí": {
+   "ine": "43054",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Espluga de Francolí, l'"
+  },
+  "L'Espunyola": {
+   "ine": "08078",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Espunyola, l'"
+  },
+  "L'Esquirol": {
+   "ine": "08254",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Esquirol, l'"
+  },
+  "L'Estany": {
+   "ine": "08079",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Estany, l'"
+  },
+  "L'Hospitalet de Llobregat": {
+   "ine": "08101",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Hospitalet de Llobregat, l'"
+  },
+  "Linyola": {
+   "ine": "25122",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Linyola"
+  },
+  "Lladó": {
+   "ine": "17088",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Lladó"
+  },
+  "Lladorre": {
+   "ine": "25123",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Lladorre"
+  },
+  "Lladurs": {
+   "ine": "25124",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Lladurs"
+  },
+  "Llagostera": {
+   "ine": "17089",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Llagostera"
+  },
+  "Llambilles": {
+   "ine": "17090",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Llambilles"
+  },
+  "Llanars": {
+   "ine": "17091",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Llanars"
+  },
+  "Llançà": {
+   "ine": "17092",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Llançà"
+  },
+  "Llardecans": {
+   "ine": "25125",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Llardecans"
+  },
+  "Llavorsí": {
+   "ine": "25126",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Llavorsí"
+  },
+  "Lleida": {
+   "ine": "25120",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Lleida"
+  },
+  "Llers": {
+   "ine": "17093",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Llers"
+  },
+  "Lles de Cerdanya": {
+   "ine": "25127",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Lles de Cerdanya"
+  },
+  "Lliçà d'Amunt": {
+   "ine": "08107",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Lliçà d'Amunt"
+  },
+  "Lliçà de Vall": {
+   "ine": "08108",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Lliçà de Vall"
+  },
+  "Llimiana": {
+   "ine": "25128",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Llimiana"
+  },
+  "Llinars del Vallès": {
+   "ine": "08106",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Llinars del Vallès"
+  },
+  "Llívia": {
+   "ine": "17094",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Llívia"
+  },
+  "Llobera": {
+   "ine": "25129",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Llobera"
+  },
+  "Llorac": {
+   "ine": "43073",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Llorac"
+  },
+  "Llorenç del Penedès": {
+   "ine": "43074",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Llorenç del Penedès"
+  },
+  "Lloret de Mar": {
+   "ine": "17095",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Lloret de Mar"
+  },
+  "Lluçà": {
+   "ine": "08109",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Lluçà"
+  },
+  "Maçanet de Cabrenys": {
+   "ine": "17102",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Maçanet de Cabrenys"
+  },
+  "Maçanet de la Selva": {
+   "ine": "17103",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Maçanet de la Selva"
+  },
+  "Madremanya": {
+   "ine": "17097",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Madremanya"
+  },
+  "Maià de Montcal": {
+   "ine": "17098",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Maià de Montcal"
+  },
+  "Maials": {
+   "ine": "25133",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Maials"
+  },
+  "Maldà": {
+   "ine": "25130",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Maldà"
+  },
+  "Malgrat de Mar": {
+   "ine": "08110",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Malgrat de Mar"
+  },
+  "Malla": {
+   "ine": "08111",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Malla"
+  },
+  "Manlleu": {
+   "ine": "08112",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Manlleu"
+  },
+  "Manresa": {
+   "ine": "08113",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Manresa"
+  },
+  "Marçà": {
+   "ine": "43076",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Marçà"
+  },
+  "Margalef": {
+   "ine": "43075",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Margalef"
+  },
+  "Marganell": {
+   "ine": "08242",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Marganell"
+  },
+  "Martorell": {
+   "ine": "08114",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Martorell"
+  },
+  "Martorelles": {
+   "ine": "08115",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Martorelles"
+  },
+  "Mas de Barberans": {
+   "ine": "43077",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Mas de Barberans"
+  },
+  "Masarac": {
+   "ine": "17100",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Masarac i Vilarnadal"
+  },
+  "Masdenverge": {
+   "ine": "43078",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Masdenverge"
+  },
+  "Masllorenç": {
+   "ine": "43079",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Masllorenç"
+  },
+  "Maspujols": {
+   "ine": "43081",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Maspujols"
+  },
+  "Masquefa": {
+   "ine": "08119",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Masquefa"
+  },
+  "Massalcoreig": {
+   "ine": "25131",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Massalcoreig"
+  },
+  "Massanes": {
+   "ine": "17101",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Massanes"
+  },
+  "Massoteres": {
+   "ine": "25132",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Massoteres"
+  },
+  "Matadepera": {
+   "ine": "08120",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Matadepera"
+  },
+  "Mataró": {
+   "ine": "08121",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Mataró"
+  },
+  "Mediona": {
+   "ine": "08122",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Mediona"
+  },
+  "Menàrguens": {
+   "ine": "25134",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Menàrguens"
+  },
+  "Meranges": {
+   "ine": "17099",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Meranges"
+  },
+  "Mieres": {
+   "ine": "17105",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Mieres"
+  },
+  "Miralcamp": {
+   "ine": "25135",
+   "zona": "C",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Miralcamp"
+  },
+  "Miravet": {
+   "ine": "43084",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Miravet"
+  },
+  "Moià": {
+   "ine": "08138",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Moià"
+  },
+  "Molins de Rei": {
+   "ine": "08123",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Molins de Rei"
+  },
+  "Mollerussa": {
+   "ine": "25137",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Mollerussa"
+  },
+  "Mollet de Peralada": {
+   "ine": "17106",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Mollet de Peralada"
+  },
+  "Mollet del Vallès": {
+   "ine": "08124",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Mollet del Vallès"
+  },
+  "Molló": {
+   "ine": "17107",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Molló"
+  },
+  "Monells Cruilles": {
+   "ine": "17901",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Cruïlles, Monells i Sant Sadurní de l'Heura"
+  },
+  "Monistrol de Calders": {
+   "ine": "08128",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Monistrol de Calders"
+  },
+  "Monistrol de Montserrat": {
+   "ine": "08127",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Monistrol de Montserrat"
+  },
+  "Montagut": {
+   "ine": "17109",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Montagut i Oix"
+  },
+  "Montblanc": {
+   "ine": "43086",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Montblanc"
+  },
+  "Montbrió del Camp": {
+   "ine": "43088",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Montbrió del Camp"
+  },
+  "Montcada I Reixac": {
+   "ine": "08125",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Montcada i Reixac"
+  },
+  "Montclar": {
+   "ine": "08130",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Montclar"
+  },
+  "Montellà i Martinet": {
+   "ine": "25139",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Montellà i Martinet"
+  },
+  "Montesquiu": {
+   "ine": "08131",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Montesquiu"
+  },
+  "Montferrer I Castellbò": {
+   "ine": "25140",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Montferrer i Castellbò"
+  },
+  "Montferri": {
+   "ine": "43089",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Montferri"
+  },
+  "Montgai": {
+   "ine": "25138",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Montgai"
+  },
+  "Montgat": {
+   "ine": "08126",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Montgat"
+  },
+  "Montmajor": {
+   "ine": "08132",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Montmajor"
+  },
+  "Montmaneu": {
+   "ine": "08133",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Montmaneu"
+  },
+  "Montmeló": {
+   "ine": "08135",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Montmeló"
+  },
+  "Montoliu de Lleida": {
+   "ine": "25142",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Montoliu de Lleida"
+  },
+  "Montoliu de Segarra": {
+   "ine": "25141",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Montoliu de Segarra"
+  },
+  "Montornès de Segarra": {
+   "ine": "25143",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Montornès de Segarra"
+  },
+  "Montornès del Vallès": {
+   "ine": "08136",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Montornès del Vallès"
+  },
+  "Mont-Ral": {
+   "ine": "43091",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Mont-ral"
+  },
+  "Mont-Ras": {
+   "ine": "17110",
+   "zona": "C",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Mont-ras"
+  },
+  "Mont-Roig del Camp": {
+   "ine": "43092",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Mont-roig del Camp"
+  },
+  "Montseny": {
+   "ine": "08137",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Montseny"
+  },
+  "Móra d'Ebre": {
+   "ine": "43093",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Móra d'Ebre"
+  },
+  "Móra La Nova": {
+   "ine": "43094",
+   "zona": "C",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Móra la Nova"
+  },
+  "Muntanyola": {
+   "ine": "08129",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Muntanyola"
+  },
+  "Mura": {
+   "ine": "08139",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Mura"
+  },
+  "Nalec": {
+   "ine": "25145",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Nalec"
+  },
+  "Naut Aran": {
+   "ine": "25025",
+   "zona": "B",
+   "ptsh": "Rural",
+   "nom_oficial": "Naut Aran"
+  },
+  "Navarcles": {
+   "ine": "08140",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Navarcles"
+  },
+  "Navàs": {
+   "ine": "08141",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Navàs"
+  },
+  "Navata": {
+   "ine": "17111",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Navata"
+  },
+  "Navès": {
+   "ine": "25146",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Navès"
+  },
+  "Nulles": {
+   "ine": "43098",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Nulles"
+  },
+  "Odèn": {
+   "ine": "25148",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Odèn"
+  },
+  "Òdena": {
+   "ine": "08143",
+   "zona": "C",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Òdena"
+  },
+  "Ogassa": {
+   "ine": "17112",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Ogassa"
+  },
+  "Olèrdola": {
+   "ine": "08145",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Olèrdola"
+  },
+  "Olesa de Bonesvalls": {
+   "ine": "08146",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Olesa de Bonesvalls"
+  },
+  "Olesa de Montserrat": {
+   "ine": "08147",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Olesa de Montserrat"
+  },
+  "Oliana": {
+   "ine": "25149",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Oliana"
+  },
+  "Oliola": {
+   "ine": "25150",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Oliola"
+  },
+  "Olius": {
+   "ine": "25151",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Olius"
+  },
+  "Olivella": {
+   "ine": "08148",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Olivella"
+  },
+  "Olost": {
+   "ine": "08149",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Olost"
+  },
+  "Olot": {
+   "ine": "17114",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Olot"
+  },
+  "Olvan": {
+   "ine": "08144",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Olvan"
+  },
+  "Ordis": {
+   "ine": "17115",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Ordis"
+  },
+  "Organyà": {
+   "ine": "25155",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Organyà"
+  },
+  "Orís": {
+   "ine": "08150",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Orís"
+  },
+  "Oristà": {
+   "ine": "08151",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Oristà"
+  },
+  "Orpí": {
+   "ine": "08152",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Orpí"
+  },
+  "Orrius (Òrrius)": {
+   "ine": "08153",
+   "zona": "A",
+   "ptsh": "Rural",
+   "nom_oficial": "Òrrius"
+  },
+  "Os de Balaguer": {
+   "ine": "25156",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Os de Balaguer"
+  },
+  "Osor": {
+   "ine": "17116",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Osor"
+  },
+  "Ossó de Sió": {
+   "ine": "25157",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Ossó de Sió"
+  },
+  "Pacs del Penedès": {
+   "ine": "08154",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Pacs del Penedès"
+  },
+  "Palafolls": {
+   "ine": "08155",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Palafolls"
+  },
+  "Palafrugell": {
+   "ine": "17117",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Palafrugell"
+  },
+  "Palamós": {
+   "ine": "17118",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Palamós"
+  },
+  "Palau de Santa Eulàlia": {
+   "ine": "17119",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Palau de Santa Eulàlia"
+  },
+  "Palau-Sator": {
+   "ine": "17121",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Palau-sator"
+  },
+  "Palau-Saverdera": {
+   "ine": "17120",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Palau-saverdera"
+  },
+  "Palau-solità i Plegamans": {
+   "ine": "08156",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Palau-solità i Plegamans"
+  },
+  "Pallejà": {
+   "ine": "08157",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Pallejà"
+  },
+  "Palol de Revardit": {
+   "ine": "17123",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Palol de Revardit"
+  },
+  "Pals": {
+   "ine": "17124",
+   "zona": "B",
+   "ptsh": "Rural",
+   "nom_oficial": "Pals"
+  },
+  "Pardines": {
+   "ine": "17125",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Pardines"
+  },
+  "Parets del Vallès": {
+   "ine": "08159",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Parets del Vallès"
+  },
+  "Parlavà": {
+   "ine": "17126",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Parlavà"
+  },
+  "Passanant": {
+   "ine": "43101",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Passanant i Belltall"
+  },
+  "Pau": {
+   "ine": "17128",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Pau"
+  },
+  "Paüls": {
+   "ine": "43102",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Paüls"
+  },
+  "Pedret I Marzà": {
+   "ine": "17129",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Pedret i Marzà"
+  },
+  "Penelles": {
+   "ine": "25164",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Penelles"
+  },
+  "Perafita": {
+   "ine": "08160",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Perafita"
+  },
+  "Perafort": {
+   "ine": "43103",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Perafort"
+  },
+  "Peralada": {
+   "ine": "17132",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Peralada"
+  },
+  "Peramola": {
+   "ine": "25165",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Peramola"
+  },
+  "Piera": {
+   "ine": "08161",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Piera"
+  },
+  "Pineda de Mar": {
+   "ine": "08163",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Pineda de Mar"
+  },
+  "Pinell de Solsonès": {
+   "ine": "25166",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Pinell de Solsonès"
+  },
+  "Pinós": {
+   "ine": "25167",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Pinós"
+  },
+  "Pira": {
+   "ine": "43107",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Pira"
+  },
+  "Planoles": {
+   "ine": "17134",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Planoles"
+  },
+  "Poboleda": {
+   "ine": "43112",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Poboleda"
+  },
+  "Polinyà": {
+   "ine": "08167",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Polinyà"
+  },
+  "Pont de Molins": {
+   "ine": "17135",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Pont de Molins"
+  },
+  "Pontils": {
+   "ine": "43141",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Pontils"
+  },
+  "Pontons": {
+   "ine": "08168",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Pontons"
+  },
+  "Pontós": {
+   "ine": "17136",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Pontós"
+  },
+  "Ponts": {
+   "ine": "25172",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Ponts"
+  },
+  "Porqueres": {
+   "ine": "17137",
+   "zona": "C",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Porqueres"
+  },
+  "Porrera": {
+   "ine": "43114",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Porrera"
+  },
+  "Portbou": {
+   "ine": "17138",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Portbou"
+  },
+  "Pradell de La Teixeta": {
+   "ine": "43115",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Pradell de la Teixeta"
+  },
+  "Prades": {
+   "ine": "43116",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Prades"
+  },
+  "Prat de Comte": {
+   "ine": "43117",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Prat de Comte"
+  },
+  "Pratdip": {
+   "ine": "43118",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Pratdip"
+  },
+  "Prats de Lluçanès": {
+   "ine": "08171",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Prats de Lluçanès"
+  },
+  "Prats I Sansor": {
+   "ine": "25175",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Prats i Sansor"
+  },
+  "Preixana": {
+   "ine": "25176",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Preixana"
+  },
+  "Preixens": {
+   "ine": "25177",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Preixens"
+  },
+  "Premià de Dalt": {
+   "ine": "08230",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Premià de Dalt"
+  },
+  "Premià de Mar": {
+   "ine": "08172",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Premià de Mar"
+  },
+  "Prullans": {
+   "ine": "25179",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Prullans"
+  },
+  "Puigcerdà": {
+   "ine": "17141",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Puigcerdà"
+  },
+  "Puigdàlber": {
+   "ine": "08174",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Puigdàlber"
+  },
+  "Puiggròs": {
+   "ine": "25180",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Puiggròs"
+  },
+  "Puigpelat": {
+   "ine": "43119",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Puigpelat"
+  },
+  "Puig-Reig": {
+   "ine": "08175",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Puig-reig"
+  },
+  "Puigverd d'Agramunt": {
+   "ine": "25181",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Puigverd d'Agramunt"
+  },
+  "Puigverd de Lleida": {
+   "ine": "25182",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Puigverd de Lleida"
+  },
+  "Pujalt": {
+   "ine": "08176",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Pujalt"
+  },
+  "Quart": {
+   "ine": "17142",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Quart"
+  },
+  "Queralbs": {
+   "ine": "17043",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Queralbs"
+  },
+  "Querol": {
+   "ine": "43120",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Querol"
+  },
+  "Rabós": {
+   "ine": "17143",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Rabós"
+  },
+  "Rajadell": {
+   "ine": "08178",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Rajadell"
+  },
+  "Rasquera": {
+   "ine": "43121",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Rasquera"
+  },
+  "Regencós": {
+   "ine": "17144",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Regencós"
+  },
+  "Rellinars": {
+   "ine": "08179",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Rellinars"
+  },
+  "Renau": {
+   "ine": "43122",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Renau"
+  },
+  "Reus": {
+   "ine": "43123",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Reus"
+  },
+  "Rialp": {
+   "ine": "25183",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Rialp"
+  },
+  "Riba-Roja d'Ebre": {
+   "ine": "43125",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Riba-roja d'Ebre"
+  },
+  "Ribera d'Ondara": {
+   "ine": "25905",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Ribera d'Ondara"
+  },
+  "Ribera d'Urgellet": {
+   "ine": "25185",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Ribera d'Urgellet"
+  },
+  "Ribes de Freser": {
+   "ine": "17145",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Ribes de Freser"
+  },
+  "Riells I Viabrea": {
+   "ine": "17146",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Riells i Viabrea"
+  },
+  "Riner": {
+   "ine": "25186",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Riner"
+  },
+  "Ripoll": {
+   "ine": "17147",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Ripoll"
+  },
+  "Ripollet": {
+   "ine": "08180",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Ripollet"
+  },
+  "Riu de Cerdanya": {
+   "ine": "25913",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Riu de Cerdanya"
+  },
+  "Riudarenes": {
+   "ine": "17148",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Riudarenes"
+  },
+  "Riudaura": {
+   "ine": "17149",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Riudaura"
+  },
+  "Riudecanyes": {
+   "ine": "43127",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Riudecanyes"
+  },
+  "Riudecols": {
+   "ine": "43128",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Riudecols"
+  },
+  "Riudellots de la Selva": {
+   "ine": "17150",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Riudellots de la Selva"
+  },
+  "Riudoms": {
+   "ine": "43129",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Riudoms"
+  },
+  "Riumors": {
+   "ine": "17151",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Riumors"
+  },
+  "Rocafort de Queralt": {
+   "ine": "43130",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Rocafort de Queralt"
+  },
+  "Roda de Barà": {
+   "ine": "43131",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Roda de Berà"
+  },
+  "Roda de Ter": {
+   "ine": "08183",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Roda de Ter"
+  },
+  "Rodonyà": {
+   "ine": "43132",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Rodonyà"
+  },
+  "Roquetes": {
+   "ine": "43133",
+   "zona": "C",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Roquetes"
+  },
+  "Roses": {
+   "ine": "17152",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Roses"
+  },
+  "Rosselló": {
+   "ine": "25189",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Rosselló"
+  },
+  "Rubí": {
+   "ine": "08184",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Rubí"
+  },
+  "Rubió": {
+   "ine": "08185",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Rubió"
+  },
+  "Rupià": {
+   "ine": "17153",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Rupià"
+  },
+  "Rupit I Pruit": {
+   "ine": "08901",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Rupit i Pruit"
+  },
+  "Sabadell": {
+   "ine": "08187",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Sabadell"
+  },
+  "Sagàs": {
+   "ine": "08188",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sagàs"
+  },
+  "Salàs de Pallars": {
+   "ine": "25190",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Salàs de Pallars"
+  },
+  "Saldes": {
+   "ine": "08190",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Saldes"
+  },
+  "Sales de Llierca": {
+   "ine": "17154",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sales de Llierca"
+  },
+  "Sallent": {
+   "ine": "08191",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sallent"
+  },
+  "Salomó": {
+   "ine": "43135",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Salomó"
+  },
+  "Salou": {
+   "ine": "43905",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Salou"
+  },
+  "Salt": {
+   "ine": "17155",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Salt"
+  },
+  "Sanaüja": {
+   "ine": "25191",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sanaüja"
+  },
+  "Sant Adrià de Besòs": {
+   "ine": "08194",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Sant Adrià de Besòs"
+  },
+  "Sant Agustí de Lluçanès": {
+   "ine": "08195",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Agustí de Lluçanès"
+  },
+  "Sant Andreu de la Barca": {
+   "ine": "08196",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Sant Andreu de la Barca"
+  },
+  "Sant Andreu de Llavaneres": {
+   "ine": "08197",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Sant Andreu de Llavaneres"
+  },
+  "Sant Andreu Salou": {
+   "ine": "17157",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Andreu Salou"
+  },
+  "Sant Aniol de Finestres": {
+   "ine": "17183",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Aniol de Finestres"
+  },
+  "Sant Antoni de Vilamajor": {
+   "ine": "08198",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Sant Antoni de Vilamajor"
+  },
+  "Sant Bartomeu del Grau": {
+   "ine": "08199",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Bartomeu del Grau"
+  },
+  "Sant Boi de Llobregat": {
+   "ine": "08200",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Sant Boi de Llobregat"
+  },
+  "Sant Boi de Lluçanès": {
+   "ine": "08201",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Boi de Lluçanès"
+  },
+  "Sant Carles de La Ràpita": {
+   "ine": "43136",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Ràpita, la"
+  },
+  "Sant Cebrià de Vallalta": {
+   "ine": "08203",
+   "zona": "B",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Cebrià de Vallalta"
+  },
+  "Sant Celoni": {
+   "ine": "08202",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Sant Celoni"
+  },
+  "Sant Climent de Llobregat": {
+   "ine": "08204",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Sant Climent de Llobregat"
+  },
+  "Sant Climent Sescebes": {
+   "ine": "17158",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Climent Sescebes"
+  },
+  "Sant Cugat del Vallès": {
+   "ine": "08205",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Sant Cugat del Vallès"
+  },
+  "Sant Cugat Sesgarrigues": {
+   "ine": "08206",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Cugat Sesgarrigues"
+  },
+  "Sant Esteve de La Sarga": {
+   "ine": "25196",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Esteve de la Sarga"
+  },
+  "Sant Esteve de Palautordera": {
+   "ine": "08207",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Esteve de Palautordera"
+  },
+  "Sant Esteve Sesrovires": {
+   "ine": "08208",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Sant Esteve Sesrovires"
+  },
+  "Sant Feliu de Buixalleu": {
+   "ine": "17159",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Feliu de Buixalleu"
+  },
+  "Sant Feliu de Codines": {
+   "ine": "08210",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Sant Feliu de Codines"
+  },
+  "Sant Feliu de Guíxols": {
+   "ine": "17160",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Sant Feliu de Guíxols"
+  },
+  "Sant Feliu de Llobregat": {
+   "ine": "08211",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Sant Feliu de Llobregat"
+  },
+  "Sant Feliu de Pallerols": {
+   "ine": "17161",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Feliu de Pallerols"
+  },
+  "Sant Feliu Sasserra": {
+   "ine": "08212",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Feliu Sasserra"
+  },
+  "Sant Ferriol": {
+   "ine": "17162",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Ferriol"
+  },
+  "Sant Fost de Campsentelles": {
+   "ine": "08209",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Sant Fost de Campsentelles"
+  },
+  "Sant Fruitós de Bages": {
+   "ine": "08213",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Sant Fruitós de Bages"
+  },
+  "Sant Gregori": {
+   "ine": "17163",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Gregori"
+  },
+  "Sant Guim de Freixenet": {
+   "ine": "25192",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Guim de Freixenet"
+  },
+  "Sant Guim de La Plana": {
+   "ine": "25197",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Guim de la Plana"
+  },
+  "Sant Hilari Sacalm": {
+   "ine": "17164",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Hilari Sacalm"
+  },
+  "Sant Hipòlit de Voltregà": {
+   "ine": "08215",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Hipòlit de Voltregà"
+  },
+  "Sant Iscle de Vallalta": {
+   "ine": "08193",
+   "zona": "B",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Iscle de Vallalta"
+  },
+  "Sant Jaume de Frontanyà": {
+   "ine": "08216",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Jaume de Frontanyà"
+  },
+  "Sant Jaume de Llierca": {
+   "ine": "17165",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Jaume de Llierca"
+  },
+  "Sant Jaume Dels Domenys": {
+   "ine": "43137",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Jaume dels Domenys"
+  },
+  "Sant Jaume d'Enveja": {
+   "ine": "43902",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Jaume d'Enveja"
+  },
+  "Sant Joan de les Abadesses": {
+   "ine": "17167",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Joan de les Abadesses"
+  },
+  "Sant Joan de Mollet": {
+   "ine": "17168",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Joan de Mollet"
+  },
+  "Sant Joan de Vilatorrada": {
+   "ine": "08218",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Joan de Vilatorrada"
+  },
+  "Sant Joan Despí": {
+   "ine": "08217",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Sant Joan Despí"
+  },
+  "Sant Joan Les Fonts": {
+   "ine": "17185",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Joan les Fonts"
+  },
+  "Sant Jordi Desvalls": {
+   "ine": "17166",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Jordi Desvalls"
+  },
+  "Sant Julià de Cerdanyola": {
+   "ine": "08903",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Julià de Cerdanyola"
+  },
+  "Sant Julià de Ramis": {
+   "ine": "17169",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Julià de Ramis"
+  },
+  "Sant Julià de Vilatorta": {
+   "ine": "08220",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Julià de Vilatorta"
+  },
+  "Sant Julià del Llor I Bonmatí": {
+   "ine": "17903",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Julià del Llor i Bonmatí"
+  },
+  "Sant Just Desvern": {
+   "ine": "08221",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Sant Just Desvern"
+  },
+  "Sant Llorenç de La Muga": {
+   "ine": "17171",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Llorenç de la Muga"
+  },
+  "Sant Llorenç de Morunys": {
+   "ine": "25193",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Llorenç de Morunys"
+  },
+  "Sant Llorenç d'Hortons": {
+   "ine": "08222",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Llorenç d'Hortons"
+  },
+  "Sant Llorenç Savall": {
+   "ine": "08223",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Llorenç Savall"
+  },
+  "Sant Martí d'Albars": {
+   "ine": "08225",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Martí d'Albars"
+  },
+  "Sant Martí de Centelles": {
+   "ine": "08224",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Martí de Centelles"
+  },
+  "Sant Martí de Llémena": {
+   "ine": "17172",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Martí de Llémena"
+  },
+  "Sant Martí de Riucorb": {
+   "ine": "25902",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Martí de Riucorb"
+  },
+  "Sant Martí de Tous": {
+   "ine": "08226",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Martí de Tous"
+  },
+  "Sant Martí Sarroca": {
+   "ine": "08227",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Martí Sarroca"
+  },
+  "Sant Martí Sesgueioles": {
+   "ine": "08228",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Martí Sesgueioles"
+  },
+  "Sant Martí Vell": {
+   "ine": "17173",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Martí Vell"
+  },
+  "Sant Mateu de Bages": {
+   "ine": "08229",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Mateu de Bages"
+  },
+  "Sant Miquel de Campmajor": {
+   "ine": "17174",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Miquel de Campmajor"
+  },
+  "Sant Miquel de Fluvià": {
+   "ine": "17175",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Miquel de Fluvià"
+  },
+  "Sant Mori": {
+   "ine": "17176",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Mori"
+  },
+  "Sant Pau de Segúries": {
+   "ine": "17177",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Pau de Segúries"
+  },
+  "Sant Pere de Ribes": {
+   "ine": "08231",
+   "zona": "A",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Sant Pere de Ribes"
+  },
+  "Sant Pere de Riudebitlles": {
+   "ine": "08232",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Pere de Riudebitlles"
+  },
+  "Sant Pere de Torelló": {
+   "ine": "08233",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Pere de Torelló"
+  },
+  "Sant Pere de Vilamajor": {
+   "ine": "08234",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Pere de Vilamajor"
+  },
+  "Sant Pere Pescador": {
+   "ine": "17178",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Pere Pescador"
+  },
+  "Sant Pere Sallavinera": {
+   "ine": "08189",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Pere Sallavinera"
+  },
+  "Sant Pol de Mar": {
+   "ine": "08235",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Sant Pol de Mar"
+  },
+  "Sant Quintí de Mediona": {
+   "ine": "08236",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Quintí de Mediona"
+  },
+  "Sant Quirze de Besora": {
+   "ine": "08237",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Quirze de Besora"
+  },
+  "Sant Quirze del Vallès": {
+   "ine": "08238",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Sant Quirze del Vallès"
+  },
+  "Sant Quirze Safaja": {
+   "ine": "08239",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Quirze Safaja"
+  },
+  "Sant Ramon": {
+   "ine": "25194",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Ramon"
+  },
+  "Sant Sadurní d'Anoia": {
+   "ine": "08240",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Sant Sadurní d'Anoia"
+  },
+  "Sant Sadurní d'Osormort": {
+   "ine": "08241",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sant Sadurní d'Osormort"
+  },
+  "Sant Salvador de Guardiola": {
+   "ine": "08098",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Salvador de Guardiola"
+  },
+  "Sant Vicenç de Castellet": {
+   "ine": "08262",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Sant Vicenç de Castellet"
+  },
+  "Sant Vicenç de Montalt": {
+   "ine": "08264",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Sant Vicenç de Montalt"
+  },
+  "Sant Vicenç de Torelló": {
+   "ine": "08265",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Sant Vicenç de Torelló"
+  },
+  "Sant Vicenç dels Horts": {
+   "ine": "08263",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Sant Vicenç dels Horts"
+  },
+  "Santa Bàrbara": {
+   "ine": "43138",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Santa Bàrbara"
+  },
+  "Santa Cecília de Voltregà": {
+   "ine": "08243",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Santa Cecília de Voltregà"
+  },
+  "Santa Coloma de Cervelló": {
+   "ine": "08244",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Santa Coloma de Cervelló"
+  },
+  "Santa Coloma de Farners": {
+   "ine": "17180",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Santa Coloma de Farners"
+  },
+  "Santa Coloma de Gramenet": {
+   "ine": "08245",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Santa Coloma de Gramenet"
+  },
+  "Santa Coloma de Queralt": {
+   "ine": "43139",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Santa Coloma de Queralt"
+  },
+  "Santa Cristina d'Aro": {
+   "ine": "17181",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Santa Cristina d'Aro"
+  },
+  "Santa Eugènia de Berga": {
+   "ine": "08246",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Santa Eugènia de Berga"
+  },
+  "Santa Eulàlia de Riuprimer": {
+   "ine": "08247",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Santa Eulàlia de Riuprimer"
+  },
+  "Santa Eulàlia de Ronçana": {
+   "ine": "08248",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Santa Eulàlia de Ronçana"
+  },
+  "Santa Fe del Penedès": {
+   "ine": "08249",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Santa Fe del Penedès"
+  },
+  "Santa Llogaia d'Àlguema": {
+   "ine": "17182",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Santa Llogaia d'Àlguema"
+  },
+  "Santa Margarida de Montbui": {
+   "ine": "08250",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Santa Margarida de Montbui"
+  },
+  "Santa Margarida i Els Monjos": {
+   "ine": "08251",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Santa Margarida i els Monjos"
+  },
+  "Santa Maria de Besora": {
+   "ine": "08253",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Santa Maria de Besora"
+  },
+  "Santa Maria de Martorelles": {
+   "ine": "08256",
+   "zona": "A",
+   "ptsh": "Rural",
+   "nom_oficial": "Santa Maria de Martorelles"
+  },
+  "Santa Maria de Merlès": {
+   "ine": "08255",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Santa Maria de Merlès"
+  },
+  "Santa Maria de Miralles": {
+   "ine": "08257",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Santa Maria de Miralles"
+  },
+  "Santa Maria de Palautordera": {
+   "ine": "08259",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Santa Maria de Palautordera"
+  },
+  "Santa Maria d'Oló": {
+   "ine": "08258",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Santa Maria d'Oló"
+  },
+  "Santa Oliva": {
+   "ine": "43140",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Santa Oliva"
+  },
+  "Santa Pau": {
+   "ine": "17184",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Santa Pau"
+  },
+  "Santa Perpètua de Mogoda": {
+   "ine": "08260",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Santa Perpètua de Mogoda"
+  },
+  "Santa Susanna": {
+   "ine": "08261",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Santa Susanna"
+  },
+  "Santpedor": {
+   "ine": "08192",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Santpedor"
+  },
+  "Sarral": {
+   "ine": "43142",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sarral"
+  },
+  "Sarrià de Ter": {
+   "ine": "17186",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Sarrià de Ter"
+  },
+  "Sarroca de Bellera": {
+   "ine": "25201",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sarroca de Bellera"
+  },
+  "Sarroca de Lleida": {
+   "ine": "25200",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sarroca de Lleida"
+  },
+  "Saus": {
+   "ine": "17187",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Saus, Camallera i Llampaies"
+  },
+  "Savallà del Comtat": {
+   "ine": "43143",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Savallà del Comtat"
+  },
+  "Senan": {
+   "ine": "43146",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Senan"
+  },
+  "Senterada": {
+   "ine": "25202",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Senterada"
+  },
+  "Sentmenat": {
+   "ine": "08267",
+   "zona": "A",
+   "ptsh": "Preferent",
+   "nom_oficial": "Sentmenat"
+  },
+  "Serinyà": {
+   "ine": "17190",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Serinyà"
+  },
+  "Seròs": {
+   "ine": "25204",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Seròs"
+  },
+  "Serra de Daró": {
+   "ine": "17191",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Serra de Daró"
+  },
+  "Setcases": {
+   "ine": "17192",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Setcases"
+  },
+  "Seva": {
+   "ine": "08269",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Seva"
+  },
+  "Sidamon": {
+   "ine": "25205",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sidamon"
+  },
+  "Sils": {
+   "ine": "17193",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Sils"
+  },
+  "Sitges": {
+   "ine": "08270",
+   "zona": "A",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Sitges"
+  },
+  "Siurana": {
+   "ine": "17052",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Siurana"
+  },
+  "Sobremunt": {
+   "ine": "08271",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sobremunt"
+  },
+  "Solivella": {
+   "ine": "43147",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Solivella"
+  },
+  "Solsona": {
+   "ine": "25207",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Solsona"
+  },
+  "Sora": {
+   "ine": "08272",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Sora"
+  },
+  "Soriguera": {
+   "ine": "25208",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Soriguera"
+  },
+  "Sort": {
+   "ine": "25209",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Sort"
+  },
+  "Soses": {
+   "ine": "25210",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Soses"
+  },
+  "Subirats": {
+   "ine": "08273",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Subirats"
+  },
+  "Sudanell": {
+   "ine": "25211",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sudanell"
+  },
+  "Sunyer": {
+   "ine": "25212",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Sunyer"
+  },
+  "Súria": {
+   "ine": "08274",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Súria"
+  },
+  "Susqueda": {
+   "ine": "17194",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Susqueda"
+  },
+  "Tagamanent": {
+   "ine": "08276",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Tagamanent"
+  },
+  "Talamanca": {
+   "ine": "08277",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Talamanca"
+  },
+  "Talarn": {
+   "ine": "25215",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Talarn"
+  },
+  "Talavera": {
+   "ine": "25216",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Talavera"
+  },
+  "Taradell": {
+   "ine": "08278",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Taradell"
+  },
+  "Tarragona": {
+   "ine": "43148",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Tarragona"
+  },
+  "Tàrrega": {
+   "ine": "25217",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Tàrrega"
+  },
+  "Tarrés": {
+   "ine": "25218",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Tarrés"
+  },
+  "Tarroja de Segarra": {
+   "ine": "25219",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Tarroja de Segarra"
+  },
+  "Tavèrnoles": {
+   "ine": "08275",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Tavèrnoles"
+  },
+  "Tavertet": {
+   "ine": "08280",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Tavertet"
+  },
+  "Teià": {
+   "ine": "08281",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Teià"
+  },
+  "Térmens": {
+   "ine": "25220",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Térmens"
+  },
+  "Terrades": {
+   "ine": "17196",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Terrades"
+  },
+  "Terrassa": {
+   "ine": "08279",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Terrassa"
+  },
+  "Tiana": {
+   "ine": "08282",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Tiana"
+  },
+  "Tírvia": {
+   "ine": "25221",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Tírvia"
+  },
+  "Tiurana": {
+   "ine": "25222",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Tiurana"
+  },
+  "Tivenys": {
+   "ine": "43149",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Tivenys"
+  },
+  "Tivissa": {
+   "ine": "43150",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Tivissa"
+  },
+  "Tona": {
+   "ine": "08283",
+   "zona": "C",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Tona"
+  },
+  "Torà": {
+   "ine": "25223",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Torà"
+  },
+  "Tordera": {
+   "ine": "08284",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Tordera"
+  },
+  "Torelló": {
+   "ine": "08285",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Torelló"
+  },
+  "Tornabous": {
+   "ine": "25225",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Tornabous"
+  },
+  "Torrebesses": {
+   "ine": "25226",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Torrebesses"
+  },
+  "Torredembarra": {
+   "ine": "43153",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Torredembarra"
+  },
+  "Torrefarrera": {
+   "ine": "25228",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Torrefarrera"
+  },
+  "Torrefeta I Florejacs": {
+   "ine": "25907",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Torrefeta i Florejacs"
+  },
+  "Torregrossa": {
+   "ine": "25230",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Torregrossa"
+  },
+  "Torrelameu": {
+   "ine": "25231",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Torrelameu"
+  },
+  "Torrelavit": {
+   "ine": "08287",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Torrelavit"
+  },
+  "Torrelles de Foix": {
+   "ine": "08288",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Torrelles de Foix"
+  },
+  "Torrelles de Llobregat": {
+   "ine": "08289",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Torrelles de Llobregat"
+  },
+  "Torrent": {
+   "ine": "17197",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Torrent"
+  },
+  "Torres de Segre": {
+   "ine": "25232",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Torres de Segre"
+  },
+  "Torre-Serona": {
+   "ine": "25233",
+   "zona": "B",
+   "ptsh": "Rural",
+   "nom_oficial": "Torre-serona"
+  },
+  "Torroella de Fluvià": {
+   "ine": "17198",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Torroella de Fluvià"
+  },
+  "Torroella de Montgrí": {
+   "ine": "17199",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Torroella de Montgrí"
+  },
+  "Torroja del Priorat": {
+   "ine": "43154",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Torroja del Priorat"
+  },
+  "Tortellà": {
+   "ine": "17200",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Tortellà"
+  },
+  "Tortosa": {
+   "ine": "43155",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Tortosa"
+  },
+  "Toses": {
+   "ine": "17201",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Toses"
+  },
+  "Tossa de Mar": {
+   "ine": "17202",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Tossa de Mar"
+  },
+  "Tremp": {
+   "ine": "25234",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Tremp"
+  },
+  "Ullà": {
+   "ine": "17204",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Ullà"
+  },
+  "Ullastrell": {
+   "ine": "08290",
+   "zona": "B",
+   "ptsh": "No preferent",
+   "nom_oficial": "Ullastrell"
+  },
+  "Ullastret": {
+   "ine": "17205",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Ullastret"
+  },
+  "Ulldecona": {
+   "ine": "43156",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Ulldecona"
+  },
+  "Ulldemolins": {
+   "ine": "43157",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Ulldemolins"
+  },
+  "Ultramort": {
+   "ine": "17203",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Ultramort"
+  },
+  "Urús": {
+   "ine": "17206",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Urús"
+  },
+  "Vacarisses": {
+   "ine": "08291",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Vacarisses"
+  },
+  "Vall de Boí": {
+   "ine": "25043",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vall de Boí, la"
+  },
+  "Vall de Cardós": {
+   "ine": "25901",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vall de Cardós"
+  },
+  "Vallbona d'Anoia": {
+   "ine": "08292",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vallbona d'Anoia"
+  },
+  "Vallbona de Les Monges": {
+   "ine": "25238",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Vallbona de les Monges"
+  },
+  "Vallcebre": {
+   "ine": "08293",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vallcebre"
+  },
+  "Vallclara": {
+   "ine": "43158",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Vallclara"
+  },
+  "Vallfogona de Balaguer": {
+   "ine": "25240",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vallfogona de Balaguer"
+  },
+  "Vallfogona de Ripollès": {
+   "ine": "17170",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Vallfogona de Ripollès"
+  },
+  "Vallfogona de Riucorb": {
+   "ine": "43159",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Vallfogona de Riucorb"
+  },
+  "Vallgorguina": {
+   "ine": "08294",
+   "zona": "B",
+   "ptsh": "Rural",
+   "nom_oficial": "Vallgorguina"
+  },
+  "Vallirana": {
+   "ine": "08295",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Vallirana"
+  },
+  "Vall-Llobrega": {
+   "ine": "17209",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vall-llobrega"
+  },
+  "Vallmoll": {
+   "ine": "43160",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vallmoll"
+  },
+  "Vallromanes": {
+   "ine": "08296",
+   "zona": "A",
+   "ptsh": "No preferent",
+   "nom_oficial": "Vallromanes"
+  },
+  "Valls": {
+   "ine": "43161",
+   "zona": "B",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Valls"
+  },
+  "Vandellòs i L'Hospitalet de L'": {
+   "ine": "43162",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Vandellòs i l'Hospitalet de l'Infant"
+  },
+  "Veciana": {
+   "ine": "08297",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Veciana"
+  },
+  "Ventalló": {
+   "ine": "17210",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Ventalló"
+  },
+  "Verdú": {
+   "ine": "25242",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Verdú"
+  },
+  "Verges": {
+   "ine": "17211",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Verges"
+  },
+  "Vespella de Gaià": {
+   "ine": "43164",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vespella de Gaià"
+  },
+  "Vic": {
+   "ine": "08298",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Vic"
+  },
+  "Vidrà": {
+   "ine": "17212",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vidrà"
+  },
+  "Vidreres": {
+   "ine": "17213",
+   "zona": "C",
+   "ptsh": "Preferent",
+   "nom_oficial": "Vidreres"
+  },
+  "Vielha E Mijaran": {
+   "ine": "25243",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Vielha e Mijaran"
+  },
+  "Vilabella": {
+   "ine": "43165",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilabella"
+  },
+  "Vilabertran": {
+   "ine": "17214",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilabertran"
+  },
+  "Vilablareix": {
+   "ine": "17215",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Vilablareix"
+  },
+  "Vilada": {
+   "ine": "08299",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilada"
+  },
+  "Viladamat": {
+   "ine": "17217",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Viladamat"
+  },
+  "Viladasens": {
+   "ine": "17216",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Viladasens"
+  },
+  "Viladecans": {
+   "ine": "08301",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Viladecans"
+  },
+  "Viladecavalls": {
+   "ine": "08300",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Viladecavalls"
+  },
+  "Vilademuls": {
+   "ine": "17218",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilademuls"
+  },
+  "Viladrau": {
+   "ine": "17220",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Viladrau"
+  },
+  "Vilafant": {
+   "ine": "17221",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Vilafant"
+  },
+  "Vilafranca del Penedès": {
+   "ine": "08305",
+   "zona": "B",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Vilafranca del Penedès"
+  },
+  "Vilagrassa": {
+   "ine": "25244",
+   "zona": "C",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Vilagrassa"
+  },
+  "Vilajuïga": {
+   "ine": "17223",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilajuïga"
+  },
+  "Vilalba Dels Arcs": {
+   "ine": "43175",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilalba dels Arcs"
+  },
+  "Vilalba Sasserra": {
+   "ine": "08306",
+   "zona": "B",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilalba Sasserra"
+  },
+  "Vilaller": {
+   "ine": "25245",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilaller"
+  },
+  "Vilallonga de Ter": {
+   "ine": "17224",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilallonga de Ter"
+  },
+  "Vilallonga del Camp": {
+   "ine": "43166",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Vilallonga del Camp"
+  },
+  "Vilamacolum": {
+   "ine": "17225",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilamacolum"
+  },
+  "Vilamalla": {
+   "ine": "17226",
+   "zona": "C",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Vilamalla"
+  },
+  "Vilamaniscle": {
+   "ine": "17227",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilamaniscle"
+  },
+  "Vilamòs": {
+   "ine": "25247",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilamòs"
+  },
+  "Vilanant": {
+   "ine": "17228",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilanant"
+  },
+  "Vilanova de Bellpuig": {
+   "ine": "25248",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilanova de Bellpuig"
+  },
+  "Vilanova de la Barca": {
+   "ine": "25254",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilanova de la Barca"
+  },
+  "Vilanova de L'Aguda": {
+   "ine": "25249",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilanova de l'Aguda"
+  },
+  "Vilanova de Meià": {
+   "ine": "25250",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilanova de Meià"
+  },
+  "Vilanova de Prades": {
+   "ine": "43168",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilanova de Prades"
+  },
+  "Vilanova de Sau": {
+   "ine": "08303",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilanova de Sau"
+  },
+  "Vilanova de Segrià": {
+   "ine": "25251",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilanova de Segrià"
+  },
+  "Vilanova del Camí": {
+   "ine": "08302",
+   "zona": "C",
+   "ptsh": "ADFA 2",
+   "nom_oficial": "Vilanova del Camí"
+  },
+  "Vilanova del Vallès": {
+   "ine": "08902",
+   "zona": "A",
+   "ptsh": "Preferent",
+   "nom_oficial": "Vilanova del Vallès"
+  },
+  "Vilanova d'Escornalbou": {
+   "ine": "43167",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilanova d'Escornalbou"
+  },
+  "Vilanova i la Geltrú": {
+   "ine": "08307",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Vilanova i la Geltrú"
+  },
+  "Vilaplana": {
+   "ine": "43169",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilaplana"
+  },
+  "Vila-Rodona": {
+   "ine": "43170",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vila-rodona"
+  },
+  "Vila-Sacra": {
+   "ine": "17230",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vila-sacra"
+  },
+  "Vila-Sana": {
+   "ine": "25252",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vila-sana"
+  },
+  "Vila-Seca": {
+   "ine": "43171",
+   "zona": "B",
+   "ptsh": "Preferent",
+   "nom_oficial": "Vila-seca"
+  },
+  "Vilassar de Dalt": {
+   "ine": "08214",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Vilassar de Dalt"
+  },
+  "Vilassar de Mar": {
+   "ine": "08219",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Vilassar de Mar"
+  },
+  "Vilaür": {
+   "ine": "17222",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilaür"
+  },
+  "Vilaverd": {
+   "ine": "43172",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilaverd"
+  },
+  "Vilobí del Penedès": {
+   "ine": "08304",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilobí del Penedès"
+  },
+  "Vilobí d'Onyar": {
+   "ine": "17233",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilobí d'Onyar"
+  },
+  "Vilopriu": {
+   "ine": "17232",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vilopriu"
+  },
+  "Vimbodí": {
+   "ine": "43176",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vimbodí i Poblet"
+  },
+  "Vinaixa": {
+   "ine": "25255",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vinaixa"
+  },
+  "Vinebre": {
+   "ine": "43177",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Vinebre"
+  },
+  "Vinyols I Els Arcs": {
+   "ine": "43178",
+   "zona": "C",
+   "ptsh": "No preferent",
+   "nom_oficial": "Vinyols i els Arcs"
+  },
+  "Viver I Serrateix": {
+   "ine": "08308",
+   "zona": "D",
+   "ptsh": "Rural",
+   "nom_oficial": "Viver i Serrateix"
+  },
+  "Xerta": {
+   "ine": "43052",
+   "zona": "C",
+   "ptsh": "Rural",
+   "nom_oficial": "Xerta"
+  },
+  "Barcelona": {
+   "ine": "08019",
+   "zona": "A",
+   "ptsh": "ADFA 1",
+   "nom_oficial": "Barcelona"
+  }
+ }
+}

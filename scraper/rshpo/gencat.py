@@ -98,3 +98,149 @@ def main_text(page: str) -> str:
 
 def fingerprint(page: str) -> str:
     return hashlib.sha256(main_text(page).encode()).hexdigest()[:16]
+
+
+# --------------------------------------------------------------------------
+# Límits d'ingressos i zones (per a la calculadora "Puc optar-hi?")
+# --------------------------------------------------------------------------
+
+INGRESSOS_PATH = PAGINES_REFERENCIA["ingressos-hpo"][1]
+ZONES_XLSX = GENCAT + "/web/.content/home/ambits_dactuacio/Zones_preus/Arees_i_zones_de_referencia/Taula_Municipis_Zones_i_Arees.xlsx"
+
+
+def _num(s: str) -> float | None:
+    s = s.strip().replace(".", "").replace(",", ".")
+    try:
+        return float(s)
+    except ValueError:
+        return None
+
+
+def parse_ingressos(page: str) -> list[dict]:
+    """Taules de límits d'ingressos de la pàgina oficial.
+
+    Retorna seccions (una per normativa de qualificació, «1. Habitatges
+    qualificats a partir del ...»), cadascuna amb blocs:
+    {'titol': '2,5 vegades IRSC - règim especial ...', 'vegades': 2.5,
+     'indicador': 'IRSC'|'IPREM', 'columnes': ['1 membre', ...],
+     'files': {'Zona A': [..], ...}}  o  {'files': {'Totes': [..]}} si no hi ha zones.
+    """
+    parts = re.split(r"(?is)<h2\b[^>]*>(?:(?!</h2>).)*?(\d\.\s(?:(?!</h2>).)*?)</h2>", page)
+    sections = []
+    for title, body in zip(parts[1::2], parts[2::2]):
+        title = text(title)
+        blocs: list[dict] = []
+        cur = None
+        for tbl in re.findall(r"(?is)<table\b.*?</table>", body):
+            for tr in re.findall(r"(?is)<tr\b.*?</tr>", tbl):
+                cells = [text(c) for c in re.findall(r"(?is)<t[dh]\b[^>]*>(.*?)</t[dh]>", tr)]
+                if not any(cells):
+                    continue
+                first = cells[0]
+                if first.lower().startswith("vegades"):  # taula sense zones (una fila per múltiple)
+                    cur = {"sense_zones": True, "indicador": first.split()[-1], "columnes": cells[1:]}
+                    continue
+                if len([c for c in cells if c]) == 1 and "vegades" in first:
+                    cur = {"titol": first, "columnes": [], "files": {}}
+                    blocs.append(cur)
+                    continue
+                if not first and cur is not None:
+                    cur["columnes"] = [c for c in cells[1:] if c]
+                    continue
+                vals = [_num(c) for c in cells[1:] if c]
+                if cur is None or not vals or any(v is None for v in vals):
+                    continue
+                if cur.get("sense_zones"):
+                    blocs.append({"titol": f"{first} vegades {cur['indicador']}", "columnes": cur["columnes"],
+                                  "files": {"Totes": vals}})
+                else:
+                    cur["files"][first] = vals
+        for b in blocs:
+            vm = re.match(r"\s*([\d,]+)\s*vegades\s+(.*)", b["titol"])
+            b["vegades"] = _num(vm.group(1)) if vm else None
+            ind = vm.group(2) if vm else ""
+            b["indicador"] = "IPREM" if "IPREM" in ind else "IRSC"
+            b["titol"] = re.sub(r"Indicador de Renda de Sufici[eè]ncia de Catalunya \(IRSC\)", "IRSC", b["titol"])
+            b["titol"] = re.sub(r"Indicador Públic de Renda d.Efectes Múltiples \(IPREM\)", "IPREM", b["titol"])
+        blocs = [b for b in blocs if b["files"]]
+        if blocs:
+            sections.append({"titol": title, "blocs": blocs})
+    return sections
+
+
+def parse_zones_xlsx(data: bytes) -> dict:
+    """Municipi -> {'zona': 'A'..'D', 'ptsh': 'ADFA 1'|..., 'ine': '08001'} del full 1."""
+    import html as _html
+    import io
+    import zipfile
+
+    z = zipfile.ZipFile(io.BytesIO(data))
+    shared = []
+    if "xl/sharedStrings.xml" in z.namelist():
+        x = z.read("xl/sharedStrings.xml").decode("utf-8")
+        for si in re.findall(r"(?s)<si>(.*?)</si>", x):
+            shared.append(_html.unescape("".join(re.findall(r"(?s)<t[^>]*>(.*?)</t>", si))))
+    sheet = z.read("xl/worksheets/sheet1.xml").decode("utf-8")
+    out: dict = {}
+    header: dict = {}
+    for row in re.findall(r"(?s)<row[^>]*>(.*?)</row>", sheet):
+        cells = {}
+        for ref, attrs, inner in re.findall(r'(?s)<c r="([A-Z]+)\d+"([^>]*?)(?:/>|>(.*?)</c>)', row):
+            v = re.search(r"(?s)<v>(.*?)</v>", inner or "")
+            t = re.search(r"(?s)<t[^>]*>(.*?)</t>", inner or "")
+            if 't="s"' in attrs and v:
+                val = shared[int(v.group(1))]
+            elif t:
+                val = _html.unescape(t.group(1))
+            else:
+                val = v.group(1) if v else ""
+            cells[ref] = val.strip()
+        if not header and cells.get("A") == "INE":
+            header = {k: v for k, v in cells.items()}
+            continue
+        if header and cells.get("B"):
+            col = {re.sub(r"\s+", " ", h).split(" (")[0].strip(): k for k, h in header.items()}
+            zona_col = next((k for h, k in col.items() if h.lower().startswith("zones geogr")), "E")
+            ptsh_col = next((k for h, k in col.items() if "PTSH" in h), "C")
+            out[cells["B"]] = {"ine": cells.get("A", ""), "zona": cells.get(zona_col, ""), "ptsh": cells.get(ptsh_col, "")}
+    return out
+
+
+def _clau_municipi(nom: str) -> str:
+    import unicodedata
+    m = re.search(r"\(([^)]+)\)", nom)  # "Ager (Àger)"
+    if m:
+        nom = m.group(1)
+    nom = re.sub(r",\s*(el|la|els|les|es|l')\s*$", "", nom, flags=re.I)
+    nom = unicodedata.normalize("NFKD", nom.replace("’", "'")).encode("ascii", "ignore").decode().lower()
+    nom = re.sub(r"^(el|la|els|les|es)\s+|^l'", "", nom.strip())
+    return re.sub(r"[^a-z0-9]", "", nom)
+
+
+# Noms del Registre que no coincideixen amb la taula oficial (canvis de nom o grafies antigues).
+ALIES_MUNICIPIS = {
+    "Boadella d'Empordà": "Boadella i les Escaules",
+    "Cabrera d'Igualada": "Cabrera d'Anoia",
+    "Calonge": "Calonge i Sant Antoni",
+    "Castell-Platja d'Aro": "Castell d'Aro, Platja d'Aro i s'Agaró",
+    "Hostalets de Balenyà": "Balenyà",
+    "La Bisbal de Falset": "Bisbal de Montsant, la",
+    "Monells Cruilles": "Cruïlles, Monells i Sant Sadurní de l'Heura",
+    "Roda de Barà": "Roda de Berà",
+    "Sant Carles de La Ràpita": "Ràpita, la",
+}
+
+
+def zones_per_municipis(zones: dict, noms: list[str]) -> dict:
+    """Associa els noms del Registre ('El Masnou', 'Bigues I Riells') als de la taula oficial."""
+    per_clau = {_clau_municipi(k): k for k in zones}
+    out = {}
+    for nom in noms:
+        c = _clau_municipi(nom)
+        key = ALIES_MUNICIPIS.get(nom) if ALIES_MUNICIPIS.get(nom) in zones else per_clau.get(c)
+        if key is None:
+            cands = [k for kc, k in per_clau.items() if kc.startswith(c) or c.startswith(kc)]
+            key = cands[0] if len(cands) == 1 else None
+        if key:
+            out[nom] = dict(zones[key], nom_oficial=key)
+    return out
