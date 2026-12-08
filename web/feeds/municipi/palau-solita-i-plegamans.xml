@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
-<title>RSHPO Monitor · Palau-solità i Plegamans</title>
+<title>Pisos de Protecció Oficial · Palau-solità i Plegamans</title>
 <id>urn:rshpo:municipi:palau-solita-i-plegamans</id>
-<link rel="alternate" href=""/>
-<link rel="self" href="/feeds/municipi/palau-solita-i-plegamans.xml"/>
+<link rel="alternate" href="https://padrocatalan.github.io/rshpo-monitor/"/>
+<link rel="self" href="https://padrocatalan.github.io/rshpo-monitor/feeds/municipi/palau-solita-i-plegamans.xml"/>
 <updated>2026-12-08T09:10:32Z</updated>
-<author><name>RSHPO Monitor (no oficial)</name></author>
+<author><name>Pisos de Protecció Oficial (eina ciutadana no oficial)</name></author>
 <entry><title>Anunci Inici Procediment d'Adjudicació de 52 habitatges d'HPO en règim de lloguer al municipi de Palau-solità i Plegamans.</title><id>urn:rshpo:anunci_nou:10943</id><link href="https://www.registresolicitants.cat/files/File/BasesAdjudicacio2026_HabitatgesCanRiera_APSP_AD.pdf"/><updated>2026-12-08T09:10:32Z</updated><published>2026-11-09T00:00:00Z</published><category term="Palau-solità i Plegamans"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 52 habitatges d'HPO en règim de lloguer al municipi de Palau-solità i Plegamans.</summary></entry>
 <entry><title>Esmena a l'Anunci Inici Procediment d'Adjudicació de 52 habitatges d'HPO en règim de lloguer al municipi de Palau-solità i Plegamans publicades el 9 de novembre de 2026.</title><id>urn:rshpo:anunci_nou:11042</id><link href="https://www.registresolicitants.cat/files/File/BBAA_2026_Hab_CanRiera_APSP_AD_Rectificaci%C3%83%C2%B3_errades_Diligencia_26.11.2026.pdf"/><updated>2026-12-08T09:10:22Z</updated><published>2026-11-26T00:00:00Z</published><category term="Palau-solità i Plegamans"/><category term="lloguer"/><category term="anunci_nou"/><summary>Esmena a l'Anunci Inici Procediment d'Adjudicació de 52 habitatges d'HPO en règim de lloguer al municipi de Palau-solità i Plegamans publicades el 9 de novembre de 2026.</summary></entry>
 </feed>

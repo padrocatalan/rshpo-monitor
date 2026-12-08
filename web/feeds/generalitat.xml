@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
-<title>RSHPO Monitor · Generalitat (habitatge)</title>
+<title>Pisos de Protecció Oficial · Notícies de la Generalitat</title>
 <id>urn:rshpo:gencat</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/generalitat.xml"/>
-<updated>2026-12-08T09:39:53Z</updated>
-<author><name>RSHPO Monitor (no oficial)</name></author>
+<link rel="alternate" href="https://padrocatalan.github.io/rshpo-monitor/"/>
+<link rel="self" href="https://padrocatalan.github.io/rshpo-monitor/feeds/generalitat.xml"/>
+<updated>2026-12-08T10:25:03Z</updated>
+<author><name>Pisos de Protecció Oficial (eina ciutadana no oficial)</name></author>
 </feed>

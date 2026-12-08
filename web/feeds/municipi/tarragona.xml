@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
-<title>RSHPO Monitor · Tarragona</title>
+<title>Pisos de Protecció Oficial · Tarragona</title>
 <id>urn:rshpo:municipi:tarragona</id>
-<link rel="alternate" href=""/>
-<link rel="self" href="/feeds/municipi/tarragona.xml"/>
+<link rel="alternate" href="https://padrocatalan.github.io/rshpo-monitor/"/>
+<link rel="self" href="https://padrocatalan.github.io/rshpo-monitor/feeds/municipi/tarragona.xml"/>
 <updated>2026-12-08T09:12:08Z</updated>
-<author><name>RSHPO Monitor (no oficial)</name></author>
+<author><name>Pisos de Protecció Oficial (eina ciutadana no oficial)</name></author>
 <entry><title>Anunci Inici Procediment d'Adjudicació de 192 habitatges d'HPO en règim de lloguer al municipi de Tarragona.</title><id>urn:rshpo:anunci_nou:10343</id><link href="https://www.registresolicitants.cat/files/File/260323_Bases%20Adjudicacio_v16_Tarragona.pdf"/><updated>2026-12-08T09:12:08Z</updated><published>2026-06-18T00:00:00Z</published><category term="Tarragona"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 192 habitatges d'HPO en règim de lloguer al municipi de Tarragona.</summary></entry>
 </feed>

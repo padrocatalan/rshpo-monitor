@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
-<title>RSHPO Monitor · Tàrrega</title>
+<title>Pisos de Protecció Oficial · Tàrrega</title>
 <id>urn:rshpo:municipi:tarrega</id>
-<link rel="alternate" href=""/>
-<link rel="self" href="/feeds/municipi/tarrega.xml"/>
+<link rel="alternate" href="https://padrocatalan.github.io/rshpo-monitor/"/>
+<link rel="self" href="https://padrocatalan.github.io/rshpo-monitor/feeds/municipi/tarrega.xml"/>
 <updated>2026-12-08T09:11:11Z</updated>
-<author><name>RSHPO Monitor (no oficial)</name></author>
+<author><name>Pisos de Protecció Oficial (eina ciutadana no oficial)</name></author>
 <entry><title>Anunci Inici Procediment d'Adjudicació d'habitatges en règim lloguer promoguts per l'Ajuntament al municipi de Tàrrega.</title><id>urn:rshpo:anunci_nou:10645</id><link href="https://www.registresolicitants.cat/files/File/NORMES%20PARTICULARS%207%20HABITATGES%20LLOGUER_TARREGA.pdf"/><updated>2026-12-08T09:11:11Z</updated><published>2026-09-21T00:00:00Z</published><category term="Tàrrega"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació d'habitatges en règim lloguer promoguts per l'Ajuntament al municipi de Tàrrega.</summary></entry>
 </feed>

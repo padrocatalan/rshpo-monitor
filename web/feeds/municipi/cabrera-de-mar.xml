@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
-<title>RSHPO Monitor · Cabrera de Mar</title>
+<title>Pisos de Protecció Oficial · Cabrera de Mar</title>
 <id>urn:rshpo:municipi:cabrera-de-mar</id>
-<link rel="alternate" href=""/>
-<link rel="self" href="/feeds/municipi/cabrera-de-mar.xml"/>
+<link rel="alternate" href="https://padrocatalan.github.io/rshpo-monitor/"/>
+<link rel="self" href="https://padrocatalan.github.io/rshpo-monitor/feeds/municipi/cabrera-de-mar.xml"/>
 <updated>2026-12-08T09:14:04Z</updated>
-<author><name>RSHPO Monitor (no oficial)</name></author>
+<author><name>Pisos de Protecció Oficial (eina ciutadana no oficial)</name></author>
 <entry><title>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per CABRERA SUSTAINABLE DEVELOPMENT S.L a Cabrera de Mar. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació</title><id>urn:rshpo:anunci_nou:9382</id><link href="https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9382"/><updated>2026-12-08T09:14:04Z</updated><published>2025-10-09T00:00:00Z</published><category term="Cabrera de Mar"/><category term="venda"/><category term="anunci_nou"/><summary>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per CABRERA SUSTAINABLE DEVELOPMENT S.L a Cabrera de Mar. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació</summary></entry>
 <entry><title>Anunci Inici Procediment d'Adjudicació de 4 habitatges d'HPO de venda promoguts per CABRERA SUSTAINABLE DEVELOPMENT S.L al municipi de Cabrera de Mar.</title><id>urn:rshpo:anunci_nou:9702</id><link href="https://www.registresolicitants.cat/files/File/ANUNCIO%20BASES%20DE%20ADJUDICACION%20ANUNCIO%20CABRERA_ok.pdf"/><updated>2026-12-08T09:13:39Z</updated><published>2025-12-09T00:00:00Z</published><category term="Cabrera de Mar"/><category term="venda"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 4 habitatges d'HPO de venda promoguts per CABRERA SUSTAINABLE DEVELOPMENT S.L al municipi de Cabrera de Mar.</summary></entry>
 </feed>

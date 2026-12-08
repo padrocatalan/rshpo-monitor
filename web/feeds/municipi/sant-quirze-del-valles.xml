@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
-<title>RSHPO Monitor · Sant Quirze del Vallès</title>
+<title>Pisos de Protecció Oficial · Sant Quirze del Vallès</title>
 <id>urn:rshpo:municipi:sant-quirze-del-valles</id>
-<link rel="alternate" href=""/>
-<link rel="self" href="/feeds/municipi/sant-quirze-del-valles.xml"/>
+<link rel="alternate" href="https://padrocatalan.github.io/rshpo-monitor/"/>
+<link rel="self" href="https://padrocatalan.github.io/rshpo-monitor/feeds/municipi/sant-quirze-del-valles.xml"/>
 <updated>2026-12-08T09:13:56Z</updated>
-<author><name>RSHPO Monitor (no oficial)</name></author>
+<author><name>Pisos de Protecció Oficial (eina ciutadana no oficial)</name></author>
 <entry><title>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per FATEBO ITG S.L. a Sant Quirze del Vallès. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.</title><id>urn:rshpo:anunci_nou:9482</id><link href="https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9482"/><updated>2026-12-08T09:13:56Z</updated><published>2025-10-29T00:00:00Z</published><category term="Sant Quirze del Vallès"/><category term="venda"/><category term="anunci_nou"/><summary>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per FATEBO ITG S.L. a Sant Quirze del Vallès. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.</summary></entry>
 <entry><title>Anunci Inici Procediment d'Adjudicació de venda de 24 habitatges d'HPO promoguts per FATEBO ITG, SL al municipi de Sant Quirze del Vallès.</title><id>urn:rshpo:anunci_nou:9742</id><link href="https://www.registresolicitants.cat/files/File/20220606%20Anuncio%20SNT%20QUIRZE%20Basico%204.pdf"/><updated>2026-12-08T09:13:29Z</updated><published>2025-12-29T00:00:00Z</published><category term="Sant Quirze del Vallès"/><category term="venda"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de venda de 24 habitatges d'HPO promoguts per FATEBO ITG, SL al municipi de Sant Quirze del Vallès.</summary></entry>
 </feed>

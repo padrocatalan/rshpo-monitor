@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
-<title>RSHPO Monitor · Camprodon</title>
+<title>Pisos de Protecció Oficial · Camprodon</title>
 <id>urn:rshpo:municipi:camprodon</id>
-<link rel="alternate" href=""/>
-<link rel="self" href="/feeds/municipi/camprodon.xml"/>
+<link rel="alternate" href="https://padrocatalan.github.io/rshpo-monitor/"/>
+<link rel="self" href="https://padrocatalan.github.io/rshpo-monitor/feeds/municipi/camprodon.xml"/>
 <updated>2026-12-08T09:08:21Z</updated>
-<author><name>RSHPO Monitor (no oficial)</name></author>
+<author><name>Pisos de Protecció Oficial (eina ciutadana no oficial)</name></author>
 <entry><title>Camprodon · PLAÇA DE LA VILA</title><id>urn:rshpo:procediment_nou:22651db8b771</id><link href="https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=1189"/><updated>2026-12-08T09:08:21Z</updated><published>2026-12-08T09:08:21Z</published><category term="Camprodon"/><category term="procediment_nou"/><summary>Límit d'inscripció: 2024-04-22</summary></entry>
 </feed>
