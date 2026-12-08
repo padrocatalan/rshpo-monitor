@@ -2,4 +2,6 @@
 window.RSHPO_CONFIG = {
   // Enllaç públic del canal de Telegram, p. ex. "https://t.me/nom_del_canal".
   telegramUrl: "",
+  // Adreça del servei d'avisos push (Cloudflare Worker). La posa sola el workflow de desplegament.
+  avisosUrl: "",
 };

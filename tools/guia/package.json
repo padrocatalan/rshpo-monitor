@@ -1,0 +1,11 @@
+{
+  "name": "guia-pdf",
+  "private": true,
+  "type": "module",
+  "description": "Genera la guia en PDF (ca, es, en, ar) a web/guia/",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": {
+    "@fontsource/noto-sans": "^5.0.0",
+    "@fontsource/noto-sans-arabic": "^5.0.0"
+  }
+}

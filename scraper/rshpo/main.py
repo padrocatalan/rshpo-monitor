@@ -324,6 +324,9 @@ def run(data_dir: Path, feeds_dir: Path, max_pages: int, site_url: str, notify: 
     save(data_dir / "meta.json", meta)
     write_feeds(feeds_dir, events, site_url)
 
+    if not bootstrap and new_events and os.environ.get("RSHPO_NOUS_EVENTS"):
+        # El workflow els envia al servei d'avisos push (Cloudflare Worker), que filtra per perfil.
+        Path(os.environ["RSHPO_NOUS_EVENTS"]).write_text(json.dumps(new_events, ensure_ascii=False), "utf-8")
     if notify and not bootstrap and new_events:
         meta["telegram_enviats"] = telegram.send(new_events)
     return meta

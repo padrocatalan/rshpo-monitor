@@ -1,6 +1,6 @@
 /* Service worker: la closca de l'app es serveix des de la memòria cau;
    les dades i els canals, primer de la xarxa (si no hi ha connexió, la darrera còpia). */
-const VERSION = "rshpo-v4";
+const VERSION = "rshpo-v6";
 const SHELL = ["./", "index.html", "style.css", "app.js", "config.js", "icon.svg", "icons/icon-192.png", "icons/apple-touch-icon.png", "manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {
@@ -45,7 +45,24 @@ self.addEventListener("fetch", (e) => {
   }
 });
 
+self.addEventListener("push", (e) => {
+  let d = {};
+  try { d = e.data ? e.data.json() : {}; } catch { d = { body: e.data ? e.data.text() : "" }; }
+  e.waitUntil(self.registration.showNotification(d.title || "Pisos de Protecció Oficial", {
+    body: d.body || "Hi ha novetats als teus municipis.",
+    icon: "icons/icon-192.png",
+    badge: "icons/icon-192.png",
+    tag: d.tag || "pisos",
+    data: { url: d.url || "./" },
+  }));
+});
+
 self.addEventListener("notificationclick", (e) => {
   e.notification.close();
-  e.waitUntil(self.clients.matchAll({ type: "window" }).then((cs) => (cs[0] ? cs[0].focus() : self.clients.openWindow("./"))));
+  const target = new URL((e.notification.data && e.notification.data.url) || "./", self.registration.scope).href;
+  e.waitUntil(self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((cs) => {
+    const same = cs.find((c) => c.url.startsWith(self.registration.scope));
+    if (same) return same.navigate(target).then((c) => (c || same).focus()).catch(() => same.focus());
+    return self.clients.openWindow(target);
+  }));
 });

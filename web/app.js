@@ -103,6 +103,7 @@ function savePerfil(patch) {
   const p = { ...perfil(), ...patch };
   p.municipis = [...new Set(p.municipis)].sort(byCa);
   try { localStorage.setItem(LS_PERFIL, JSON.stringify(p)); } catch { /* sense emmagatzematge */ }
+  schedulePushSync();
   return p;
 }
 const isMine = (m) => !!m && perfil().municipis.includes(m);
@@ -322,11 +323,7 @@ function renderPerfil() {
   const feeds = [link("feeds/tot.xml", "tots els avisos")];
   for (const m of p.municipis) feeds.push(", ", link(`feeds/municipi/${slug(m)}.xml`, m));
   $("#feed-list").replaceChildren(...feeds, ".");
-  const st = !("Notification" in window) ? "Aquest navegador no admet notificacions."
-    : Notification.permission === "granted" ? "Notificacions activades."
-    : Notification.permission === "denied" ? "Has blocat les notificacions per a aquest lloc." : "";
-  $("#notif-state").textContent = st;
-  $("#notif-btn").hidden = !("Notification" in window) || Notification.permission !== "default";
+  renderPushState();
 }
 
 function fillSelect(sel, values, labels = {}) {
@@ -571,6 +568,105 @@ function renderAvisosWeb() {
 
 function renderAll() { renderInici(); renderPerfil(); renderAnuncis(); renderProcs(); renderGuies(); renderApte(); renderAvisosWeb(); }
 
+
+// ------------------------------------------------------------ avisos push
+const LS_PUSH = "rshpo.push";
+const pushOn = () => { try { return localStorage.getItem(LS_PUSH) === "1"; } catch { return false; } };
+const pushSupported = () => "serviceWorker" in navigator && "PushManager" in window && "Notification" in window;
+const isIOS = () => /iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+let pushMsg = "";
+function b64ToBytes(s) {
+  s = s.replace(/-/g, "+").replace(/_/g, "/");
+  while (s.length % 4) s += "=";
+  return Uint8Array.from(atob(s), (c) => c.charCodeAt(0));
+}
+async function pushApi(path, body) {
+  const r = await fetch(CFG.avisosUrl.replace(/\/$/, "") + path, body
+    ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) } : {});
+  if (!r.ok) throw new Error(`${path}: ${r.status}`);
+  return r.json();
+}
+async function syncPush(sub) {
+  const p = perfil();
+  await pushApi("/subscribe", { subscription: sub.toJSON(), municipis: p.municipis, modalitats: p.modalitats, seguits: p.seguits });
+}
+let syncTimer = null;
+function schedulePushSync() {
+  if (!CFG.avisosUrl || !pushOn() || !pushSupported()) return;
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(async () => {
+    try {
+      const reg = await navigator.serviceWorker.ready;
+      const sub = await reg.pushManager.getSubscription();
+      if (sub) await syncPush(sub);
+    } catch { /* es tornarà a provar al proper canvi */ }
+  }, 800);
+}
+async function activarAvisos() {
+  pushMsg = "";
+  if (!("Notification" in window)) { pushMsg = "Aquest navegador no admet notificacions."; return renderPushState(); }
+  if (isIOS() && !standalone()) {
+    pushMsg = "A l'iPhone, primer has d'instal·lar l'app a la pantalla d'inici i obrir-la des d'allà.";
+    renderPushState(); return showTab("installa", true);
+  }
+  let perm = Notification.permission;
+  try { if (perm === "default") perm = await Notification.requestPermission(); } catch { /* res */ }
+  if (perm !== "granted") { pushMsg = perm === "denied" ? "Has blocat les notificacions. Les pots tornar a permetre a la configuració del navegador." : ""; return renderPushState(); }
+  if (!CFG.avisosUrl || !pushSupported()) { renderPushState(); return; } // només avisos en obrir l'app
+  try {
+    $("#notif-btn").disabled = true;
+    const reg = await navigator.serviceWorker.ready;
+    const { publicKey } = await pushApi("/vapid");
+    let sub = await reg.pushManager.getSubscription();
+    if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64ToBytes(publicKey) });
+    await syncPush(sub);
+    try { localStorage.setItem(LS_PUSH, "1"); } catch { /* res */ }
+  } catch (err) {
+    console.error(err);
+    pushMsg = "No s'han pogut activar els avisos. Torna-ho a provar més tard.";
+  } finally { $("#notif-btn").disabled = false; }
+  renderPushState();
+}
+async function desactivarAvisos() {
+  try {
+    const reg = await navigator.serviceWorker.ready;
+    const sub = await reg.pushManager.getSubscription();
+    if (sub) {
+      await pushApi("/unsubscribe", { endpoint: sub.endpoint }).catch(() => {});
+      await sub.unsubscribe();
+    }
+  } catch { /* res */ }
+  try { localStorage.removeItem(LS_PUSH); } catch { /* res */ }
+  pushMsg = "Avisos desactivats. Hem esborrat les teves dades del servidor d'avisos.";
+  renderPushState();
+}
+function renderPushState() {
+  const remot = !!CFG.avisosUrl && pushSupported();
+  const on = remot && pushOn() && Notification.permission === "granted";
+  const local = !remot && "Notification" in window && Notification.permission === "granted";
+  const p = perfil();
+  let st = pushMsg;
+  if (!st) {
+    if (on) st = p.municipis.length || p.seguits.length
+      ? `Avisos activats per a: ${[...p.municipis, ...(p.seguits.length ? [`${p.seguits.length} sorteigs que segueixes`] : [])].join(", ")}. T'arribaran encara que tinguis l'app tancada.`
+      : "Avisos activats, però encara no has triat cap municipi. Afegeix-ne a dalt.";
+    else if (local) st = "Notificacions activades: t'avisarem de les novetats quan obris l'app.";
+    else if ("Notification" in window && Notification.permission === "denied") st = "Has blocat les notificacions per a aquest lloc.";
+    else if (!("Notification" in window)) st = "Aquest navegador no admet notificacions.";
+  }
+  $("#notif-state").textContent = st;
+  $("#notif-btn").hidden = on || local || !("Notification" in window) || Notification.permission === "denied";
+  $("#notif-btn").textContent = remot ? "Activa els avisos" : "Activa les notificacions";
+  $("#push-off").hidden = !on;
+  $("#push-privacy").hidden = !remot;
+  const exp = $("#exp-avisos");
+  if (exp && CFG.avisosUrl) {
+    exp.className = "si";
+    exp.querySelector("use").setAttribute("href", "#i-check-circle");
+    exp.querySelector("span").replaceChildren(h("b", {}, "Els avisos poden arribar amb l'app tancada"), " si els actives al perfil. Poden tardar unes hores i el mòbil els pot silenciar (estalvi de bateria, mode no molestar): no hi confiïs per a terminis urgents.");
+  }
+}
+
 // ------------------------------------------------------------ notificacions locals
 async function notifyNew() {
   const seen = localStorage.getItem(LS_SEEN);
@@ -644,7 +740,8 @@ async function init() {
   $("#mun-add").addEventListener("click", add);
   $("#mun-search").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); add(); } });
   $("#mun-search").addEventListener("input", (e) => e.target.setCustomValidity(""));
-  $("#notif-btn").addEventListener("click", async () => { try { await Notification.requestPermission(); } catch { /* res */ } renderPerfil(); });
+  $("#notif-btn").addEventListener("click", activarAvisos);
+  $("#push-off").addEventListener("click", desactivarAvisos);
 
   initApte();
   renderAll();

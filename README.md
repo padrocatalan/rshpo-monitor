@@ -44,6 +44,11 @@ L'app no demana mai credencials. Els municipis preferits es desen al dispositiu 
 
 - La web és una PWA: es pot instal·lar al mòbil (Android i iPhone) des del navegador, sense botigues.
   La pestanya «Instal·la l'app» (`#installa`) explica com fer-ho a cada sistema.
+- **Guia en PDF** en català, castellà, anglès i àrab (`web/guia/guia-*.pdf`), amb botó de descàrrega a
+  «Com funciona» i «Ja estic inscrit/a». Els textos són a `tools/guia/textos.mjs`; les traduccions són
+  automàtiques (fetes amb IA) i convé que les revisi una persona nativa. Per regenerar-los (cal Playwright):
+  `cd tools/guia && npm install && node build.mjs`. Ho has de fer cada cop que canviïs la guia o
+  `GUIA_REVISADA`, perquè el PDF porta la data de revisió.
 - `web/cartell.html` és un cartell A4 per imprimir amb codi QR. Si canvia l'adreça pública, regenera
   el QR amb `pip install qrcode && python tools/qr.py https://la-nova-adreça/`.
 
@@ -115,6 +120,13 @@ i `TELEGRAM_CHAT_ID`.
   detectar-ho, però el workflow fallarà si l'estructura canvia molt.
 - El servidor del Registre només accepta xifrats TLS 1.2 antics: el rastrejador els activa
   només per a aquest domini, sense desactivar la verificació del certificat.
+
+## Crèdits
+
+Elaborat amb intel·ligència artificial: **Claude**, d'Anthropic, n'ha fet el disseny, el codi
+(rastrejador, web, servei d'avisos) i els textos de les guies, per encàrrec i sota la direcció de
+**PACAgraf**. Els textos s'han redactat a partir de les fonts oficials citades a cada apartat i les
+traduccions de la guia en PDF també són automàtiques: si hi trobes un error, obre una *issue*.
 
 ## Llicència
 

@@ -57,14 +57,21 @@
 <symbol id="i-dots" viewBox="0 0 24 24"><path d="M12 5h.01M12 12h.01M12 19h.01"/></symbol>
 <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 21h14"/></symbol>
 <symbol id="i-phone-app" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
 </svg>
 <a class="skip" href="#main">Salta al contingut</a>
 <header class="top">
-  <div class="brand">
-    <img src="icon.svg" alt="" width="40" height="40">
-    <div>
-      <h1>Pisos de Protecció Oficial</h1>
-      <p class="sub">Eina ciutadana i no oficial · Catalunya</p>
+  <svg class="skyline" viewBox="0 0 1200 120" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <path d="M0 120V78h46V52l22-16 22 16v26h30V40h54v80h18V64l30-24 30 24v56h24V30h60v90h20V70h40V48l26-20 26 20v72h22V58h48v62h16V36l34-26 34 26v84h24V66h44v54h22V44h56v76h20V60l28-22 28 22v60h26V72h40V50h38v70h18V34l30-22 30 22v86h24V62h52v58h20V76h28V56l24-18 24 18v64z"/>
+  </svg>
+  <div class="top-in">
+    <div class="brand">
+      <img src="icon.svg" alt="" width="60" height="60">
+      <div>
+        <h1>Pisos de Protecció Oficial</h1>
+        <p class="sub">Tota la informació del Registre d'habitatge protegit, clara i al dia</p>
+        <p class="badge-unoff">Eina ciutadana i no oficial · Catalunya</p>
+      </div>
     </div>
   </div>
 </header>
@@ -120,7 +127,7 @@
           <li class="no"><svg class="ic" aria-hidden="true"><use href="#i-x-circle"/></svg><span><b>No t'inscriu al Registre ni modifica la teva inscripció.</b> Això només es pot fer amb la sol·licitud oficial o a l'oficina d'habitatge.</span></li>
           <li class="no"><svg class="ic" aria-hidden="true"><use href="#i-x-circle"/></svg><span><b>No substitueix les notificacions oficials.</b> Les llistes, els sorteigs i els requeriments es publiquen al Registre i t'arriben pels canals oficials. Si no reps un avís d'aquesta web, no vol dir que no hi hagi res: consulta també la <a href="https://www.registresolicitants.cat/registre/paginas/consultaTuParticipacion.jsp" rel="noopener">teva participació</a>.</span></li>
           <li class="no"><svg class="ic" aria-hidden="true"><use href="#i-x-circle"/></svg><span><b>La calculadora és orientativa.</b> Qui decideix si compleixes els requisits és l'Administració, amb les bases de cada promoció.</span></li>
-          <li class="no"><svg class="ic" aria-hidden="true"><use href="#i-x-circle"/></svg><span><b>Els avisos al mòbil, ara per ara, només arriben quan obres l'app.</b> Per no perdre't res, entra-hi sovint o fes servir el canal de Telegram o l'RSS.</span></li>
+          <li class="no" id="exp-avisos"><svg class="ic" aria-hidden="true"><use href="#i-x-circle"/></svg><span><b>Els avisos al mòbil, ara per ara, només arriben quan obres l'app.</b> Per no perdre't res, entra-hi sovint o fes servir el canal de Telegram o l'RSS.</span></li>
         </ul>
       </div>
     </details>
@@ -276,8 +283,10 @@
     <div class="panel" id="avisos">
       <h3><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg> Rep avisos dels teus municipis</h3>
       <ul class="channels">
-        <li><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg><div><b>En aquest mòbil o ordinador.</b> <a href="#installa" data-go="installa">Instal·la l'app</a> i dona-hi permís. T'avisarà de les novetats quan l'obris.
-          <div><button id="notif-btn">Activa les notificacions</button> <span class="small" id="notif-state"></span></div></div></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg><div><b>Al mòbil o a l'ordinador.</b> <span id="push-intro">T'avisem quan surt un sorteig o un anunci als teus municipis, o un document nou als sorteigs que segueixes.</span>
+          <div class="push-actions"><button id="notif-btn" type="button">Activa els avisos</button> <button id="push-off" type="button" class="link" hidden>Desactiva'ls</button></div>
+          <p class="small" id="notif-state" aria-live="polite"></p>
+          <p class="small" id="push-privacy" hidden>Per enviar-te'ls, guardem en un servidor (Cloudflare) només l'adreça tècnica de notificació d'aquest navegador i els municipis i sorteigs que tries. Ni nom, ni correu, ni telèfon. Si els desactives, s'esborra.</p></div></li>
         <li><svg class="ic" aria-hidden="true"><use href="#i-send"/></svg><div><b>Telegram.</b> <span id="tg-box"></span> Cada missatge porta l'etiqueta del municipi (p. ex. <code>#llinars_del_valles</code>).</div></li>
         <li><svg class="ic" aria-hidden="true"><use href="#i-rss"/></svg><div><b>RSS</b>, per a lectors de notícies: <span id="feed-list"></span></div></li>
       </ul>
@@ -323,6 +332,12 @@
       <li><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg><div><b>Espera els sorteigs dels teus municipis</b><span>T'avisem quan en surti un.</span><a href="#perfil" data-go="perfil">Activa els avisos</a></div></li>
     </ol>
 
+    <div class="pdf-box" id="pdf-vull">
+      <svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>
+      <div><b>Descarrega la guia en PDF</b> <span class="small">Per imprimir-la o enviar-la. Tria la llengua:</span>
+        <div class="langs"><a href="guia/guia-ca.pdf" download hreflang="ca">Català</a><a href="guia/guia-es.pdf" download hreflang="es" lang="es">Castellano</a><a href="guia/guia-en.pdf" download hreflang="en" lang="en">English</a><a href="guia/guia-ar.pdf" download hreflang="ar" lang="ar" dir="rtl">العربية</a></div>
+        <p class="small">El castellà, l'anglès i l'àrab són traduccions fetes amb IA: en cas de dubte, val l'original en català.</p></div>
+    </div>
     <h3 class="sep">Vols entendre-ho millor?</h3>
 
     <details class="fold" id="g-tipus">
@@ -459,6 +474,12 @@
       <li data-k="reclamacio"><span class="cl-ic"><svg class="ic" aria-hidden="true"><use href="#i-scale"/></svg></span><div><b>Si no hi estàs d'acord</b>, tens <strong>un mes</strong> per presentar un escrit a la <a href="https://www.registresolicitants.cat/registre/paginas/05_ComisionReclamacion.jsp" rel="noopener">Comissió de Reclamacions d'Habitatge Protegit</a>.</div></li>
     </ol>
     <p class="src">Fonts: <a href="https://www.registresolicitants.cat/registre/paginas/02_Sghp.jsp" rel="noopener">Què és el Registre</a>, <a href="https://www.registresolicitants.cat/registre/paginas/pagina.jsp?idPagina=11" rel="noopener">Requisits</a>, <a href="https://www.registresolicitants.cat/registre/paginas/04_Adjudicacion.jsp" rel="noopener">Procediment d'adjudicació</a>.</p>
+    <div class="pdf-box" id="pdf-ja">
+      <svg class="ic" aria-hidden="true"><use href="#i-download"/></svg>
+      <div><b>Descarrega la guia en PDF</b> <span class="small">Per imprimir-la o enviar-la. Tria la llengua:</span>
+        <div class="langs"><a href="guia/guia-ca.pdf" download hreflang="ca">Català</a><a href="guia/guia-es.pdf" download hreflang="es" lang="es">Castellano</a><a href="guia/guia-en.pdf" download hreflang="en" lang="en">English</a><a href="guia/guia-ar.pdf" download hreflang="ar" lang="ar" dir="rtl">العربية</a></div>
+        <p class="small">El castellà, l'anglès i l'àrab són traduccions fetes amb IA: en cas de dubte, val l'original en català.</p></div>
+    </div>
 
     <details class="fold">
       <summary><span class="fic"><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg></span><span><b>Pàgines oficials que vigilem</b><small>T'avisem si canvien</small></span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
@@ -505,6 +526,7 @@
 <footer class="foot">
   <p>Dades actualitzades: <span id="updated">—</span>. Guies revisades: <span id="revisades">—</span>. Fonts: Registre de Sol·licitants d'HPO i habitatge.gencat.cat. Projecte ciutadà de codi obert: no reprodueix els llistats de persones ni els resultats dels sorteigs; només hi enllaça.</p>
   <p><a href="https://github.com/padrocatalan/rshpo-monitor" rel="noopener">Codi font</a> (AGPL v3) · Textos amb llicència <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ca" rel="noopener">CC BY-SA 4.0</a> · <a href="https://github.com/padrocatalan/rshpo-monitor/issues" rel="noopener">Avisa'ns d'un error</a> · <a href="cartell.html">Cartell per imprimir</a></p>
+  <p class="credits"><svg class="ic" aria-hidden="true"><use href="#i-sparkle"/></svg><span>Elaborat amb intel·ligència artificial: <b>Claude</b>, d'Anthropic, n'ha fet el disseny, el codi i els textos, per encàrrec i sota la direcció de <b>PACAgraf</b>. Els textos s'han redactat a partir de les fonts oficials citades; si hi trobes un error, <a href="https://github.com/padrocatalan/rshpo-monitor/issues" rel="noopener">avisa'ns</a>.</span></p>
 </footer>
 
 <script src="config.js"></script>

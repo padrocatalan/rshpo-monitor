@@ -63,8 +63,22 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           RSHPO_CANVIS_FONTS: ${{ runner.temp }}/canvis_fonts.json
+          RSHPO_NOUS_EVENTS: ${{ runner.temp }}/nous_events.json
           RSHPO_SITE_URL: ${{ vars.RSHPO_SITE_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name || 'rshpo-monitor') }}
         run: python -m rshpo.main --data ../web/data --feeds ../web/feeds
+      - name: Envia els avisos push
+        if: github.event_name != 'push'
+        env:
+          AVISOS_TOKEN: ${{ secrets.AVISOS_TOKEN }}
+          NOUS: ${{ runner.temp }}/nous_events.json
+          SITE: ${{ vars.RSHPO_SITE_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name || 'rshpo-monitor') }}
+        run: |
+          [ -f "$NOUS" ] && [ -n "$AVISOS_TOKEN" ] || { echo "Res a enviar o avisos push no configurats."; exit 0; }
+          URL=$(sed -n 's/^ *avisosUrl: *"\([^"]*\)".*/\1/p' web/config.js)
+          [ -n "$URL" ] || { echo "avisosUrl buit a web/config.js"; exit 0; }
+          python3 -c 'import json,os; print(json.dumps({"events": json.load(open(os.environ["NOUS"])), "site_url": os.environ["SITE"]}))' > "$RUNNER_TEMP/notify.json"
+          curl -fsS --retry 3 -X POST "${URL%/}/notify" -H "Authorization: Bearer $AVISOS_TOKEN" \
+            -H "Content-Type: application/json" --data-binary @"$RUNNER_TEMP/notify.json" || echo "::warning::No s'han pogut enviar els avisos push"
       - name: Obre una tasca si ha canviat una font oficial
         if: github.event_name != 'push'
         env:
@@ -79,7 +93,9 @@ jobs:
               body = (f"La pàgina oficial **{e['titol']}** ha canviat ({e['detectat'][:10]}).\n\n"
                       f"Font: {e['url']}\n\n"
                       "Comprova si el canvi afecta aquests apartats de la web i, si cal, corregeix-los "
-                      "i actualitza la data de revisió (`GUIA_REVISADA` a `web/app.js`):\n\n"
+                      "i actualitza la data de revisió (`GUIA_REVISADA` a `web/app.js`). Si afecta la guia en PDF, "
+                      "corregeix també `tools/guia/textos.mjs` (les 4 llengües) i torna-la a generar "
+                      "(`cd tools/guia && npm install && node build.mjs`):\n\n"
                       f"{apartats}\n\n"
                       "Fins que s'actualitzi aquesta data, la web mostra un avís que el text pot no estar al dia.")
               subprocess.run(["gh", "api", f"repos/{os.environ['GITHUB_REPOSITORY']}/issues",

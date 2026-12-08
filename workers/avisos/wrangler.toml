@@ -1,0 +1,21 @@
+name = "pisos-hpo-avisos"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+workers_dev = true
+
+[vars]
+SITE_URL = "https://padrocatalan.github.io/rshpo-monitor/"
+# Orígens que poden subscriure's (separats per comes). "*" = qualsevol.
+ALLOWED_ORIGINS = "*"
+VAPID_SUBJECT = "https://github.com/padrocatalan/rshpo-monitor"
+
+[[durable_objects.bindings]]
+name = "STORE"
+class_name = "AvisosStore"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["AvisosStore"]
+
+[observability]
+enabled = true
