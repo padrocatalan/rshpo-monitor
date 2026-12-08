@@ -1,0 +1,5 @@
+/* Configuració pública de la web. Edita-la en desplegar. */
+window.RSHPO_CONFIG = {
+  // Enllaç públic del canal de Telegram, p. ex. "https://t.me/nom_del_canal".
+  telegramUrl: "",
+};

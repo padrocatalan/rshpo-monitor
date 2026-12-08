@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
+<title>RSHPO Monitor · Arenys de Mar</title>
+<id>urn:rshpo:municipi:arenys-de-mar</id>
+<link rel="alternate" href="https://example.org/rshpo"/>
+<link rel="self" href="https://example.org/rshpo/feeds/municipi/arenys-de-mar.xml"/>
+<updated>2026-12-08T09:16:51Z</updated>
+<author><name>RSHPO Monitor (no oficial)</name></author>
+<entry><title>Anunci Inici Procediment d'Adjudicació de 13 habitatges d'HPO de venda promoguts per RESI MARIS, S.L. al municipi d'Arenys de Mar.</title><id>urn:rshpo:anunci_nou:7982</id><link href="https://www.registresolicitants.cat/files/File/NORMES%20RESI%20MARIS.pdf"/><updated>2026-12-08T09:16:51Z</updated><published>2024-09-02T00:00:00Z</published><category term="Arenys de Mar"/><category term="venda"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 13 habitatges d'HPO de venda promoguts per RESI MARIS, S.L. al municipi d'Arenys de Mar.</summary></entry>
+<entry><title>Anunci Inici Procediment d'Adjudicació de 50 habitatges d'HPO en règim de lloguer al municipi d'Arenys de Mar.</title><id>urn:rshpo:anunci_nou:10202</id><link href="https://www.registresolicitants.cat/files/File/Bases_ARENYS_OK.pdf"/><updated>2026-12-08T09:12:28Z</updated><published>2026-04-30T00:00:00Z</published><category term="Arenys de Mar"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 50 habitatges d'HPO en règim de lloguer al municipi d'Arenys de Mar.</summary></entry>
+<entry><title>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per METROVACESA S.A a Arenys de Mar. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.</title><id>urn:rshpo:anunci_nou:10384</id><link href="https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10384"/><updated>2026-12-08T09:11:53Z</updated><published>2026-07-01T00:00:00Z</published><category term="Arenys de Mar"/><category term="venda"/><category term="anunci_nou"/><summary>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per METROVACESA S.A a Arenys de Mar. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.</summary></entry>
+</feed>

@@ -1,0 +1,3315 @@
+[
+ {
+  "id": 11125,
+  "data": "2026-12-04",
+  "titol": "AVÍS: Anul·lació de l’alerta del procediment d’adjudicació dels habitatges amb protecció oficial promoguts per TITAN ACTIVOS a Badalona, publicada el 16/07/2026.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11125",
+  "detectat": "2026-12-08T09:10:09Z",
+  "tipus": "anul·lacio",
+  "regim": null,
+  "habitatges": null,
+  "municipi": "Badalona"
+ },
+ {
+  "id": 11122,
+  "data": "2026-12-04",
+  "titol": "Anunci Inici Procediment d’Adjudicació d’habitatges d'HPO en règim de lloguer promoguts per Habitatge Metròpolis Barcelona, S.A., situats al carrer Joanot Martorell, 10-14, de Montgat.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/2026-11-30%20BASES%20Adjudicaci%C3%83%C2%B3%20HMB%2018%20A%20Montgat%20CATF_ok.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11122",
+  "detectat": "2026-12-08T09:10:11Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": null,
+  "municipi": "Montgat"
+ },
+ {
+  "id": 11102,
+  "data": "2026-12-03",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 48 habitatges d'HPO i els seus annexos en règim de lloguer al municipi de Girona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/CERT_BASES_GIRONA_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11102",
+  "detectat": "2026-12-08T09:10:13Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 48,
+  "municipi": "Girona"
+ },
+ {
+  "id": 11083,
+  "data": "2026-11-30",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per URBELAN PROYECTOS E INVERSIONES, SL a Llinars del Vallès. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11083",
+  "detectat": "2026-12-08T09:10:17Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Llinars del Vallès"
+ },
+ {
+  "id": 11082,
+  "data": "2026-11-30",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per URBELAN PROYECTOS E INVERSIONES, SL a Llinars del Vallès. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11082",
+  "detectat": "2026-12-08T09:10:15Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Llinars del Vallès"
+ },
+ {
+  "id": 11062,
+  "data": "2026-11-27",
+  "titol": "ALERTA: Propera adjudicació d'habitatge d'HPO de venda promoguts per GR HOMES INVERSIONES a Salou. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11062",
+  "detectat": "2026-12-08T09:10:19Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Salou"
+ },
+ {
+  "id": 11042,
+  "data": "2026-11-26",
+  "titol": "Esmena a l'Anunci Inici Procediment d'Adjudicació de 52 habitatges d'HPO en règim de lloguer al municipi de Palau-solità i Plegamans publicades el 9 de novembre de 2026.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BBAA_2026_Hab_CanRiera_APSP_AD_Rectificaci%C3%83%C2%B3_errades_Diligencia_26.11.2026.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11042",
+  "detectat": "2026-12-08T09:10:22Z",
+  "tipus": "anul·lacio",
+  "regim": "lloguer",
+  "habitatges": 52,
+  "municipi": "Palau-solità i Plegamans"
+ },
+ {
+  "id": 11023,
+  "data": "2026-11-19",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per 2AE INBAR MARESME S.L. a Alella. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11023",
+  "detectat": "2026-12-08T09:10:24Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Alella"
+ },
+ {
+  "id": 11003,
+  "data": "2026-11-18",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 66 habitatges d'HPO en règim de lloguer al municipi de Mataró.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Bases_quadre_QP_signat_16_11_26.pdf"
+   }
+  ],
+  "cos": "Llegir-ne mes",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11003",
+  "detectat": "2026-12-08T09:10:26Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 66,
+  "municipi": "Mataró"
+ },
+ {
+  "id": 10982,
+  "data": "2026-11-16",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 7 habitatges d'HPO de venda promoguts per REALIA BUSINESS, S.A a Badalona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/SOMNIA%20MARE%20Bases%20Adjudicacion%20VPO.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10982",
+  "detectat": "2026-12-08T09:10:28Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 7,
+  "municipi": "Badalona"
+ },
+ {
+  "id": 10963,
+  "data": "2026-11-12",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per WAY HOUSE S.L. a Pallejà. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10963",
+  "detectat": "2026-12-08T09:10:30Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Pallejà"
+ },
+ {
+  "id": 10943,
+  "data": "2026-11-09",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 52 habitatges d'HPO en règim de lloguer al municipi de Palau-solità i Plegamans.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BasesAdjudicacio2026_HabitatgesCanRiera_APSP_AD.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10943",
+  "detectat": "2026-12-08T09:10:32Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 52,
+  "municipi": "Palau-solità i Plegamans"
+ },
+ {
+  "id": 10923,
+  "data": "2026-11-05",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 51 habitatges d'HPO amb dret de superfície al municipi de Terrassa.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Bases%20adjudicacio%20dret%20superficie%20Terrassa%20AEG%206_definitives_ok.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10923",
+  "detectat": "2026-12-08T09:10:34Z",
+  "tipus": "inici",
+  "regim": "dret de superfície",
+  "habitatges": 51,
+  "municipi": "Terrassa"
+ },
+ {
+  "id": 10903,
+  "data": "2026-10-19",
+  "titol": "ALERTA: Propera adjudicació d'habitatge d'HPO de venda promoguts per TURISSA HABITATGES, SL a TOSSA DE MAR. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10903",
+  "detectat": "2026-12-08T09:10:39Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Tossa de Mar"
+ },
+ {
+  "id": 10882,
+  "data": "2026-10-19",
+  "titol": "ALERTA: Propera adjudicació d'habitatge d'HPO de venda promoguts per WHITE AND YOU SL a VILALLONGA DEL CAMP. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10882",
+  "detectat": "2026-12-08T09:10:37Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Vilallonga del Camp"
+ },
+ {
+  "id": 10864,
+  "data": "2026-10-15",
+  "titol": "AVÍS: Anul·lació de l’alerta del procediment d’adjudicació dels habitatges amb protecció oficial promoguts per ELORA VALLES, S.L. a Mataró, publicada el 28/07/2026.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10864",
+  "detectat": "2026-12-08T09:10:43Z",
+  "tipus": "anul·lacio",
+  "regim": null,
+  "habitatges": null,
+  "municipi": "Mataró"
+ },
+ {
+  "id": 10863,
+  "data": "2026-10-15",
+  "titol": "ALERTA: Propera adjudicació d'habitatge d'HPO de venda promoguts per LANDCOMPANY 2020, SLU a Vilafranca del Penedès. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10863",
+  "detectat": "2026-12-08T09:10:41Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Vilafranca del Penedès"
+ },
+ {
+  "id": 10822,
+  "data": "2026-10-08",
+  "titol": "ALERTA: Propera adjudicació d'habitatge d'HPO de venda promoguts per PROMIMAT 2020 S.L a Mataró. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10822",
+  "detectat": "2026-12-08T09:10:45Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Mataró"
+ },
+ {
+  "id": 10789,
+  "data": "2026-10-02",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 36 habitatges d'HPO en règim de lloguer al municipi de Santa Susanna.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES%20ADJUDICACIO%20Santa%20Susanna%20DEF.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10789",
+  "detectat": "2026-12-08T09:10:49Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 36,
+  "municipi": "Santa Susanna"
+ },
+ {
+  "id": 10787,
+  "data": "2026-10-02",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 20 habitatges d'HPO en règim de lloguer al municipi de Gironella.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/20260922_Anunci_BOPB_22_09_2026_GIRONELLA_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10787",
+  "detectat": "2026-12-08T09:10:54Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 20,
+  "municipi": "Gironella"
+ },
+ {
+  "id": 10785,
+  "data": "2026-10-02",
+  "titol": "Anunci Inici Procediment d'Adjudicació d'habitatges d'HPO en règim de lloguer promoguts per HABITATGE METRÒPOLIS BARCELONA, S.A a Montgat.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/2026-09-25%20BASES%20Adjudicacio%20HMB_18%20B%20Montgat_CAT%20SIGNAT%20DM.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10785",
+  "detectat": "2026-12-08T09:10:47Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": null,
+  "municipi": "Montgat"
+ },
+ {
+  "id": 10782,
+  "data": "2026-10-02",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 72 habitatges d'HPO en règim de lloguer promoguts per PRAT ESPAIS SLU a El Prat de Llobregat.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Bases_72hab_PRAT%20ESPAIS_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10782",
+  "detectat": "2026-12-08T09:10:52Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 72,
+  "municipi": "El Prat de Llobregat"
+ },
+ {
+  "id": 10762,
+  "data": "2026-10-01",
+  "titol": "Anunci Inici Procediment d'Adjudicació d'habitatges d'HPO en règim de lloguer promoguts per l'IMPSOL al municipi de Molins de Rei.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES%20R10%20R13%20MOLINS%20DE%20REI_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10762",
+  "detectat": "2026-12-08T09:10:56Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": null,
+  "municipi": "Molins de Rei"
+ },
+ {
+  "id": 10743,
+  "data": "2026-09-30",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 80 habitatges d'HPO en règim de lloguer al municipi de Sant Joan Despí.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASESVISOREN.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10743",
+  "detectat": "2026-12-08T09:10:58Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 80,
+  "municipi": "Sant Joan Despí"
+ },
+ {
+  "id": 10723,
+  "data": "2026-09-29",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 132 habitatges d'HPO en règim de lloguer de la Promoció Mas Iglesias del Carrer Jaume Vidal i Alcover 24 de Reus.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Bases_REUS.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10723",
+  "detectat": "2026-12-08T09:11:02Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 132,
+  "municipi": "Reus"
+ },
+ {
+  "id": 10703,
+  "data": "2026-09-29",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 106 habitatges d'HPO en règim de lloguer al municipi de Terrassa.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/ESMENA%20I%20BASES%20PROCEDIMENT%20106%20TERRASSA_PUBLICADES.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10703",
+  "detectat": "2026-12-08T09:11:04Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 106,
+  "municipi": "Terrassa"
+ },
+ {
+  "id": 10683,
+  "data": "2026-09-29",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 6 habitatges d'HPO de venda promoguts per CEVASA Proyectos Inmobiliarios, S.L.U. al municipi de Montgat.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/2026-09-29%20Bases%20d'adjudicacio%20venda%206%20HPO%20Marina%20Montgat%20CATf.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10683",
+  "detectat": "2026-12-08T09:11:00Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 6,
+  "municipi": "Montgat"
+ },
+ {
+  "id": 10663,
+  "data": "2026-09-28",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 3 habitatges d'HPO de venda promoguts per FICTION STUDIO, S.L a Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/ANUNCIO%20FICTION%20STUDIO_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10663",
+  "detectat": "2026-12-08T09:11:07Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 3,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 10645,
+  "data": "2026-09-21",
+  "titol": "Anunci Inici Procediment d'Adjudicació d'habitatges en règim lloguer promoguts per l'Ajuntament al municipi de Tàrrega.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/NORMES%20PARTICULARS%207%20HABITATGES%20LLOGUER_TARREGA.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10645",
+  "detectat": "2026-12-08T09:11:11Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": null,
+  "municipi": "Tàrrega"
+ },
+ {
+  "id": 10643,
+  "data": "2026-09-21",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 2 habitatges d'HPO de venda promoguts per JOSEP PONS CALLEJO al municipi de Sabadell.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/ANUNCIO%20SUMASA%20HPO.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10643",
+  "detectat": "2026-12-08T09:11:09Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 2,
+  "municipi": "Sabadell"
+ },
+ {
+  "id": 10624,
+  "data": "2026-09-15",
+  "titol": "Anunci Inici Procediment d'adjudicació d'habitatges d'HPO en règim de lloguer per a contingents especials al municipi de La Garriga.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/5599%20ESPECIALS.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10624",
+  "detectat": "2026-12-08T09:11:15Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": null,
+  "municipi": "La Garriga"
+ },
+ {
+  "id": 10623,
+  "data": "2026-09-15",
+  "titol": "Anunci Inici Procediment d'adjudicació d'habitatges d'HPO en règim de lloguer per a joves al municipi de La Garriga.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/5598%20JOVES.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10623",
+  "detectat": "2026-12-08T09:11:13Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": null,
+  "municipi": "La Garriga"
+ },
+ {
+  "id": 10603,
+  "data": "2026-09-14",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per Realia Bussines, S.A a Badalona. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10603",
+  "detectat": "2026-12-08T09:11:17Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Badalona"
+ },
+ {
+  "id": 10587,
+  "data": "2026-09-01",
+  "titol": "NOU TERMINI: A petició del promotor el termini establert a l'ALERTA del 01/07/2026 relatiu a l'adjudicació de 3 habitatges d'HPO de venda promoguts per FICTION STUDIO SL a Barcelona s'amplia fins al 25 de setembre de 2026.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10587",
+  "detectat": "2026-12-08T09:11:21Z",
+  "tipus": "anul·lacio",
+  "regim": "venda",
+  "habitatges": 3,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 10584,
+  "data": "2026-09-01",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 25 habitatges d'HPO de venda promoguts per PROMOCIONES HABITAT, S.A.U, al municipi de Terrassa.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/PROCEDIMIENTO%20BASES%20ADJUDICACION%20VPC-%20ANUNCIO%20Castellano%20v6.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10584",
+  "detectat": "2026-12-08T09:11:24Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 25,
+  "municipi": "Terrassa"
+ },
+ {
+  "id": 10583,
+  "data": "2026-09-01",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 96 habitatges d'HPO de venda promoguts per METROVACESA, S.A al municipi d’Arenys de Mar.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/20260701_Brises_F3_v2_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10583",
+  "detectat": "2026-12-08T09:11:19Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 96,
+  "municipi": "Arenys de Mar"
+ },
+ {
+  "id": 10563,
+  "data": "2026-07-29",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per CEVASA PROYECTOS INMOBILIARIOS, S.L. a Montgat. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10563",
+  "detectat": "2026-12-08T09:11:26Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Montgat"
+ },
+ {
+  "id": 10542,
+  "data": "2026-07-28",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per ELORA VALLÈS, S.L a Mataró. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10542",
+  "detectat": "2026-12-08T09:11:28Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Mataró"
+ },
+ {
+  "id": 10523,
+  "data": "2026-07-23",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 120 habitatges amb protecció oficial en règim de lloguer promoguts per l'IMPSOL al municipi de Viladecans.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/NOTIFDECRET_VILADECANS_IMPSOL.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10523",
+  "detectat": "2026-12-08T09:11:30Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 120,
+  "municipi": "Viladecans"
+ },
+ {
+  "id": 10505,
+  "data": "2026-07-16",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per TITAN ACTIVOS INMOBILIARIOS, S.L.U a Badalona. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10505",
+  "detectat": "2026-12-08T09:11:32Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Badalona"
+ },
+ {
+  "id": 10503,
+  "data": "2026-07-16",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 110 habitatges d'HPO en règim de lloguer al carrer Jaume Pallarès núm. 5 de Calafell.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/260707%20BASES%20HPO%20CALAFELL_Proc%20Privat_V10.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10503",
+  "detectat": "2026-12-08T09:11:34Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 110,
+  "municipi": "Calafell"
+ },
+ {
+  "id": 10366,
+  "data": "2026-07-16",
+  "titol": "Esmena de l’Anunci Inici Procediment d'Adjudicació de 19 habitatges d'HPO en règim de lloguer ubicats al carrer de Pere Puig 111-115 de Martorell.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/ESMENA_2_Bases_Pere%20Puig.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10366",
+  "detectat": "2026-12-08T09:11:36Z",
+  "tipus": "anul·lacio",
+  "regim": "lloguer",
+  "habitatges": 19,
+  "municipi": "Martorell"
+ },
+ {
+  "id": 10364,
+  "data": "2026-07-16",
+  "titol": "Esmena a l’ Anunci Inici Procediment d'Adjudicació de 9 habitatges d'HPO en règim de lloguer ubicats al carrer de Sant Josep 9-13 de Martorell.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/ESMENA_2_Bases_Sant%20Josep.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10364",
+  "detectat": "2026-12-08T09:11:38Z",
+  "tipus": "anul·lacio",
+  "regim": "lloguer",
+  "habitatges": 9,
+  "municipi": "Martorell"
+ },
+ {
+  "id": 10483,
+  "data": "2026-07-10",
+  "titol": "Esmena a l'Anunci Inici Procediment d'Adjudicació de 28 habitatges d'HPO en règim de lloguer ubicats al carrer Indústria, 4 d'Olesa de Montserrat publicat el dia 9 de juliol de 2026.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Esmena_Bases_Olesa.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10483",
+  "detectat": "2026-12-08T09:11:40Z",
+  "tipus": "anul·lacio",
+  "regim": "lloguer",
+  "habitatges": 28,
+  "municipi": "Olesa de Montserrat"
+ },
+ {
+  "id": 10463,
+  "data": "2026-07-09",
+  "titol": "ALERTA: Propera adjudicació de 2 habitatges d'HPO de venda promoguts per JOSEP PONS CALLEJO a Sabadell. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10463",
+  "detectat": "2026-12-08T09:11:45Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": 2,
+  "municipi": "Sabadell"
+ },
+ {
+  "id": 10443,
+  "data": "2026-07-09",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 28 habitatges d'HPO en règim de lloguer ubicats al carrer Indústria, 4 d'Olesa de Montserrat.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Bases%20Adjudicacio%20Olesa_v12.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10443",
+  "detectat": "2026-12-08T09:11:43Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 28,
+  "municipi": "Olesa de Montserrat"
+ },
+ {
+  "id": 10422,
+  "data": "2026-07-08",
+  "titol": "Esmena a l'Anunci Inici Procediment d'Adjudicació de 35 habitatges d'HPO en règim de lloguer promoguts per la Fundació Privada Salas al municipi de Montmeló publicades el 22 de maig de 2026.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/ESMENA_MONTMELO.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10422",
+  "detectat": "2026-12-08T09:11:47Z",
+  "tipus": "anul·lacio",
+  "regim": "lloguer",
+  "habitatges": 35,
+  "municipi": "Montmeló"
+ },
+ {
+  "id": 10404,
+  "data": "2026-07-02",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 24 habitatges amb protecció oficial en règim de lloguer ubicats a la Ronda Masia Nova, 66-68 de Sant Pere de Ribes.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES%20ADJUDICACIO%20RIBES%2024%20HAB.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10404",
+  "detectat": "2026-12-08T09:11:51Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 24,
+  "municipi": "Sant Pere de Ribes"
+ },
+ {
+  "id": 10402,
+  "data": "2026-07-02",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 42 habitatges amb protecció oficial en règim de lloguer ubicats a la Ronda Masia Nova, 70-76 de Sant Pere de Ribes.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES%20ADJUDICACIO%20RIBES%2042%20HAB.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10402",
+  "detectat": "2026-12-08T09:11:49Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 42,
+  "municipi": "Sant Pere de Ribes"
+ },
+ {
+  "id": 10387,
+  "data": "2026-07-01",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per PROMOCIONES HABITAT S.A a Terrassa. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10387",
+  "detectat": "2026-12-08T09:11:55Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Terrassa"
+ },
+ {
+  "id": 10384,
+  "data": "2026-07-01",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per METROVACESA S.A a Arenys de Mar. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10384",
+  "detectat": "2026-12-08T09:11:53Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Arenys de Mar"
+ },
+ {
+  "id": 10382,
+  "data": "2026-07-01",
+  "titol": "ALERTA: Popera adjudicació de 3 habitatges d'HPO de venda promoguts per FICTION STUDIO SL a Barcelona. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d’adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10382",
+  "detectat": "2026-12-08T09:11:58Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": 3,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 10367,
+  "data": "2026-06-26",
+  "titol": "Esmena de l’Anunci Inici Procediment d'Adjudicació de 19 habitatges d'HPO en règim de lloguer ubicats al carrer de Pere Puig 111-115 de Martorell.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Esmena_Bases_Pere%20Puig.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10367",
+  "detectat": "2026-12-08T09:12:04Z",
+  "tipus": "anul·lacio",
+  "regim": "lloguer",
+  "habitatges": 19,
+  "municipi": "Martorell"
+ },
+ {
+  "id": 10365,
+  "data": "2026-06-26",
+  "titol": "Esmena a l’ Anunci Inici Procediment d'Adjudicació de 9 habitatges d'HPO en règim de lloguer ubicats al carrer de Sant Josep 9-13 de Martorell.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Esmena_Bases_Sant%20Josep.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10365",
+  "detectat": "2026-12-08T09:12:00Z",
+  "tipus": "anul·lacio",
+  "regim": "lloguer",
+  "habitatges": 9,
+  "municipi": "Martorell"
+ },
+ {
+  "id": 10362,
+  "data": "2026-06-26",
+  "titol": "Inici Procediment d'Adjudicació de 36 habitatges d'HPO en règim de lloguer al municipi de Vilafranca del Penedès.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=1144"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10362",
+  "detectat": "2026-12-08T09:12:02Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 36,
+  "municipi": "Vilafranca del Penedès"
+ },
+ {
+  "id": 10345,
+  "data": "2026-06-18",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 19 habitatges d'HPO en règim de lloguer ubicats al carrer de Pere Puig 111-115 de Martorell.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/250807_Bases%20Adjudicacio%20Martorell%20Pere%20Puig_v9def.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10345",
+  "detectat": "2026-12-08T09:12:10Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 19,
+  "municipi": "Martorell"
+ },
+ {
+  "id": 10344,
+  "data": "2026-06-18",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 9 habitatges d'HPO en règim de lloguer ubicats al carrer de Sant Josep 9-13 de Martorell.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Bases%20Adjudicacio%20Martorell%20Sant%20Josep_v12_.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10344",
+  "detectat": "2026-12-08T09:12:06Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 9,
+  "municipi": "Martorell"
+ },
+ {
+  "id": 10343,
+  "data": "2026-06-18",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 192 habitatges d'HPO en règim de lloguer al municipi de Tarragona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/260323_Bases%20Adjudicacio_v16_Tarragona.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10343",
+  "detectat": "2026-12-08T09:12:08Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 192,
+  "municipi": "Tarragona"
+ },
+ {
+  "id": 10323,
+  "data": "2026-06-15",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 2 habitatges d'HPO de venda promoguts per Marmara Masters, S.L al municipi de Montcada i Reixac.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/ANUNCI%20HABITATGE%20MONTCADA_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10323",
+  "detectat": "2026-12-08T09:12:13Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 2,
+  "municipi": "Montcada I Reixac"
+ },
+ {
+  "id": 10304,
+  "data": "2026-06-01",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 8 habitatges d'HPO en règim de lloguer al municipi de Badalona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASESGORGRECTIFICADES.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10304",
+  "detectat": "2026-12-08T09:12:17Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 8,
+  "municipi": "Badalona"
+ },
+ {
+  "id": 10303,
+  "data": "2026-06-01",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 1 habitatge d'HPO de venda promogut per CASA X CASA 1980 S.L a Montmeló.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES%20Montmel%C3%83%C2%B3%20ok.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10303",
+  "detectat": "2026-12-08T09:12:15Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Montmeló"
+ },
+ {
+  "id": 10282,
+  "data": "2026-05-26",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 4 habitatges d'HPO de venda promoguts per TAMUZ INVESTMENTS 5783, S.L al municipi de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/ANUNCI%20PG%20COLL%2092%2008B004624_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10282",
+  "detectat": "2026-12-08T09:12:19Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 4,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 10262,
+  "data": "2026-05-22",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 38 habitatges d'HPO en règim de lloguer promoguts per la Fundació Privada Salas al municipi de Montmeló.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/251218_BASES%20ADJUDICACIO_Montmelo_v8%20def.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10262",
+  "detectat": "2026-12-08T09:12:21Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 38,
+  "municipi": "Montmeló"
+ },
+ {
+  "id": 10242,
+  "data": "2026-05-14",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 10 habitatges d'HPO en règim de lloguer al municipi de Sant Boi de Llobregat.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASESlloguerhabitatgesAVARAGO3_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10242",
+  "detectat": "2026-12-08T09:12:23Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 10,
+  "municipi": "Sant Boi de Llobregat"
+ },
+ {
+  "id": 10222,
+  "data": "2026-05-04",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 31 habitatges d'HPO en règim de venda promoguts per METROVACESA, S.A al municipi de Terrassa.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/260224_Anunci%2008-0034-25%20Terrassa_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10222",
+  "detectat": "2026-12-08T09:12:25Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 31,
+  "municipi": "Terrassa"
+ },
+ {
+  "id": 10202,
+  "data": "2026-04-30",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 50 habitatges d'HPO en règim de lloguer al municipi d'Arenys de Mar.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Bases_ARENYS_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10202",
+  "detectat": "2026-12-08T09:12:28Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 50,
+  "municipi": "Arenys de Mar"
+ },
+ {
+  "id": 10182,
+  "data": "2026-04-24",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 135 habitatges d'HPO en règim de lloguer al municipi del Prat de Llobregat.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/bases_FIBS_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10182",
+  "detectat": "2026-12-08T09:12:30Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 135,
+  "municipi": "El Prat de Llobregat"
+ },
+ {
+  "id": 10162,
+  "data": "2026-04-23",
+  "titol": "ALERTA: Propera adjudicació de 4 habitatges d'HPO de venda promoguts per TAMUZ INVESTMENTS 5783, S.L a Barcelona. En el termini de 30 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d’adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10162",
+  "detectat": "2026-12-08T09:12:32Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": 4,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 10142,
+  "data": "2026-04-21",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 7 habitatges d'HPO de venda promoguts per ESPAI LA SINIA SETBE, SL al municipi de Martorell.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/NORMES%20DEL%20PROCEDIMENT%20HPC%20ESPAI%20LA%20SINIA%20SETBE.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10142",
+  "detectat": "2026-12-08T09:12:34Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 7,
+  "municipi": "Martorell"
+ },
+ {
+  "id": 10122,
+  "data": "2026-04-15",
+  "titol": "ALERTA: Propera adjudicació de 2 habitatges d'HPO de venda promoguts per MARMARA MASTER, S.L a Montcada i Reixac. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d’adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10122",
+  "detectat": "2026-12-08T09:12:36Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": 2,
+  "municipi": "Montcada I Reixac"
+ },
+ {
+  "id": 10103,
+  "data": "2026-04-07",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 8 habitatges d'HPO de venda promoguts per MIMA INDUSTRIAL LLOBREGAT, SRL al municipi de Sant Joan Despí.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Bases_MIMA_VDEF..pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10103",
+  "detectat": "2026-12-08T09:12:38Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 8,
+  "municipi": "Sant Joan Despí"
+ },
+ {
+  "id": 10102,
+  "data": "2026-04-07",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 42 habitatges amb protecció oficial en règim de lloguer promoguts per l'IMPSOL al municipi de Sant Boi de Llobregat.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Notificacio_bases_adjudicacio_St.Boi.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10102",
+  "detectat": "2026-12-08T09:12:40Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 42,
+  "municipi": "Sant Boi de Llobregat"
+ },
+ {
+  "id": 10082,
+  "data": "2026-03-30",
+  "titol": "ALERTA: Propera adjudicació d'1 habitatge d'HPO de venda promogut per CASA X CASA 1980 S.L a Montmeló. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d’adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10082",
+  "detectat": "2026-12-08T09:12:44Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Montmeló"
+ },
+ {
+  "id": 10042,
+  "data": "2026-03-30",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 3 habitatges d'HPO de venda promoguts per CASAS NUEVAS LOW COST, S.L al municipi de Parets del Vallès.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES%20PARETS%20DEL%20VALLES_VDEF.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10042",
+  "detectat": "2026-12-08T09:12:42Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 3,
+  "municipi": "Parets del Vallès"
+ },
+ {
+  "id": 10062,
+  "data": "2026-03-27",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 3 habitatges d'HPO en règim de lloguer promoguts per REALTOR GESTION, S.L ubicats al carrer Vallirana 25-27 de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_VALLIRANA_25_27_VDEF..pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10062",
+  "detectat": "2026-12-08T09:12:46Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 3,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 10023,
+  "data": "2026-03-23",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 3 habitatges d'HPO de venda promoguts per ARQURA HOMES FAB al municipi de Pineda de Mar.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/PROCEDIMIENT_ADJUDICACIO_HPO_2321AKIER_v1_4MARZO26.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10023",
+  "detectat": "2026-12-08T09:12:51Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 3,
+  "municipi": "Pineda de Mar"
+ },
+ {
+  "id": 10022,
+  "data": "2026-03-23",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 4 habitatges d'HPO de venda promoguts per MARESME PARK 2000, S.L. al municipi de Mataró.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/4_2_PROCEDIMENT_ADJUDICACI%C3%83%C2%93_v5.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10022",
+  "detectat": "2026-12-08T09:12:49Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 4,
+  "municipi": "Mataró"
+ },
+ {
+  "id": 10002,
+  "data": "2026-03-16",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 79 habitatges d'HPO en règim de lloguer al municipi de Lleida.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES%20ADJUDICACI%C3%83%C2%93%20LLOGUER_LLEIDA.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10002",
+  "detectat": "2026-12-08T09:12:53Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 79,
+  "municipi": "Lleida"
+ },
+ {
+  "id": 9982,
+  "data": "2026-03-11",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 27 d’habitatges d'HPO de venda promoguts per PLAINVILLE INVEST S.L al municipi de Mataró.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/PLAINVILLE%20MATARO_VDEF.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9982",
+  "detectat": "2026-12-08T09:12:55Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Mataró"
+ },
+ {
+  "id": 9963,
+  "data": "2026-03-09",
+  "titol": "Anunci Inici Procediment d'Adjudicació d’habitatges d'HPO de venda promoguts per RESIDENCIAL FORUM MAR S.L al municipi de Vallromanes.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Procedimiento_Adjudicacion_Vallromanes.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9963",
+  "detectat": "2026-12-08T09:12:59Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Vallromanes"
+ },
+ {
+  "id": 9962,
+  "data": "2026-03-09",
+  "titol": "Anunci Inici Procediment d'Adjudicació d’habitatges d'HPO en règim de lloguer al municipi d’Esplugues de Llobregat",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/26_02_24_NUEVO%20ANUNCIO%20VPO%20BRATMA_PUBLICAT.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9962",
+  "detectat": "2026-12-08T09:12:57Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": null,
+  "municipi": "Esplugues de Llobregat"
+ },
+ {
+  "id": 9942,
+  "data": "2026-03-04",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per METROVACESA S.A a Terrassa. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9942",
+  "detectat": "2026-12-08T09:13:01Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Terrassa"
+ },
+ {
+  "id": 9922,
+  "data": "2026-03-03",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 36 habitatges amb protecció oficial en règim de lloguer situats a l'Av. Vallcarca, 112-120 de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/bases_VALLCARCA.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9922",
+  "detectat": "2026-12-08T09:13:04Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 36,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 9884,
+  "data": "2026-02-18",
+  "titol": "Anunci Inici Procediment d'Adjudicació de venda de 32 habitatges d'HPO promoguts per ACCIONA INMOBILIARIA SLU situats al Ps Francesc Candel, 24-26 de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/PROCED%20HPC%20B1%20FEBRER%2026.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9884",
+  "detectat": "2026-12-08T09:13:10Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 32,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 9883,
+  "data": "2026-02-18",
+  "titol": "Anunci Inici Procediment d'Adjudicació de venda de 47 habitatges d'HPO promoguts per ACCIONA INMOBILIARIA SLU situats al carrer Acer, 40 de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/PROCED%20HPC%20A3%20%20FEBRER%2026.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9883",
+  "detectat": "2026-12-08T09:13:06Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 47,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 9882,
+  "data": "2026-02-18",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 8 habitatges d'HPO en règim de lloguer al municipi de Sant Andreu de Llavaneres.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Basescanrivieredilig_ok.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9882",
+  "detectat": "2026-12-08T09:13:08Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 8,
+  "municipi": "Sant Andreu de Llavaneres"
+ },
+ {
+  "id": 9862,
+  "data": "2026-02-17",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per ESPAI LA SINIA SETBE, S.L al municipi de Martorell. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9862",
+  "detectat": "2026-12-08T09:13:12Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Martorell"
+ },
+ {
+  "id": 9842,
+  "data": "2026-02-05",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per MIMA INDUSTRIAL LLOBREGAT, SRL al municipi de Sant Joan Despí. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9842",
+  "detectat": "2026-12-08T09:13:14Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Sant Joan Despí"
+ },
+ {
+  "id": 9822,
+  "data": "2026-01-26",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per CASAS NUEVAS LOW COST, S.L. a Parets del Vallès. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9822",
+  "detectat": "2026-12-08T09:13:16Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Parets del Vallès"
+ },
+ {
+  "id": 9802,
+  "data": "2026-01-22",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 6 habitatges d'HPO en règim de lloguer al municipi del Port de la Selva.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/20251201_Uns+altres_Bases+reguladores+pel+lloguer+de+6+pisos+d'HPO+(1).pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9802",
+  "detectat": "2026-12-08T09:13:19Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 6,
+  "municipi": "El Port de la Selva"
+ },
+ {
+  "id": 9783,
+  "data": "2026-01-20",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per MARESME PARK 2000 S.L a Mataró. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9783",
+  "detectat": "2026-12-08T09:13:23Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Mataró"
+ },
+ {
+  "id": 9782,
+  "data": "2026-01-20",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per ARQURA HOMES FAB a Pineda de Mar. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9782",
+  "detectat": "2026-12-08T09:13:21Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Pineda de Mar"
+ },
+ {
+  "id": 9763,
+  "data": "2026-01-08",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per RESIDENCIAL FORUM MAR, S.L al municipi de Vallromanes. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9763",
+  "detectat": "2026-12-08T09:13:27Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Vallromanes"
+ },
+ {
+  "id": 9762,
+  "data": "2026-01-08",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 4 habitatges d'HPO en règim de lloguer promoguts per MPH EUROPE INVESTMENTS, SL a Badalona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/20250115%20BASES%20VPO%20BADALONA%20MPH_okk.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9762",
+  "detectat": "2026-12-08T09:13:25Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 4,
+  "municipi": "Badalona"
+ },
+ {
+  "id": 9742,
+  "data": "2025-12-29",
+  "titol": "Anunci Inici Procediment d'Adjudicació de venda de 24 habitatges d'HPO promoguts per FATEBO ITG, SL al municipi de Sant Quirze del Vallès.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/20220606%20Anuncio%20SNT%20QUIRZE%20Basico%204.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9742",
+  "detectat": "2026-12-08T09:13:29Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 24,
+  "municipi": "Sant Quirze del Vallès"
+ },
+ {
+  "id": 9723,
+  "data": "2025-12-16",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 76 habitatges amb protecció oficial en règim de lloguer situats al carrer Bolívia, 25-29 de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_BOLIVIA_VDEF.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9723",
+  "detectat": "2026-12-08T09:13:33Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 76,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 9722,
+  "data": "2025-12-16",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 30 habitatges amb protecció oficial en règim de lloguer situats al carrer Badajoz, 11-15 de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_ILLA_SIBERIA_VDEF.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9722",
+  "detectat": "2026-12-08T09:13:31Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 30,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 9702,
+  "data": "2025-12-09",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 4 habitatges d'HPO de venda promoguts per CABRERA SUSTAINABLE DEVELOPMENT S.L al municipi de Cabrera de Mar.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/ANUNCIO%20BASES%20DE%20ADJUDICACION%20ANUNCIO%20CABRERA_ok.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9702",
+  "detectat": "2026-12-08T09:13:39Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 4,
+  "municipi": "Cabrera de Mar"
+ },
+ {
+  "id": 9682,
+  "data": "2025-12-09",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 4 habitatges d'HPO de venda promoguts per PROMARBE INVERSIONES, S. L. al municipi de Sant Joan Despí.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/ANUNCI%20PROMARBE_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9682",
+  "detectat": "2026-12-08T09:13:36Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 4,
+  "municipi": "Sant Joan Despí"
+ },
+ {
+  "id": 9663,
+  "data": "2025-12-03",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 110 habitatges d'HPO en règim de lloguer promoguts per Habitatge Metròpolis Barcelona, S.A al municipi de Sant Boi de Llobregat.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES%20ADJUDICACIO_HMB_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9663",
+  "detectat": "2026-12-08T09:13:43Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 110,
+  "municipi": "Sant Boi de Llobregat"
+ },
+ {
+  "id": 9662,
+  "data": "2025-12-03",
+  "titol": "Inici Procediment d'Adjudicació de 3 habitatges d'HPO en règim de lloguer al municipi d'Aiguafreda.",
+  "documents": [
+   {
+    "nom": "/www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=855",
+    "url": "http:///www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=855"
+   }
+  ],
+  "cos": "Url: /www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=855",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9662",
+  "detectat": "2026-12-08T09:13:41Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 3,
+  "municipi": "Aiguafreda"
+ },
+ {
+  "id": 9622,
+  "data": "2025-11-26",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per ACCIONA INMOBILIARIA SLU a Barcelona. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9622",
+  "detectat": "2026-12-08T09:13:45Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 9602,
+  "data": "2025-11-24",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 17 habitatges d'HPO en règim de lloguer al municipi de Granollers.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Bases_definitives_04.11.25_.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9602",
+  "detectat": "2026-12-08T09:13:47Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 17,
+  "municipi": "Granollers"
+ },
+ {
+  "id": 9582,
+  "data": "2025-11-17",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 3 habitatges d'HPO en règim de lloguer promoguts per SOCIETAT DE ARRENDAMENTS 2007 NN, S.L.U. al carrer Maladeta, 110-114 de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/10112025RM%20-%20Bases%20Adjudicacio_MALADETA%20110-114%20VFINAL.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9582",
+  "detectat": "2026-12-08T09:13:49Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 3,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 9562,
+  "data": "2025-11-11",
+  "titol": "Anunci Inici Procediment d'Adjudicació d'11 habitatges d'HPO amb dret de superfície situats al Carrer Botella, 16-16B de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_BOTELLA_VDEF2.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9562",
+  "detectat": "2026-12-08T09:13:51Z",
+  "tipus": "inici",
+  "regim": "dret de superfície",
+  "habitatges": 11,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 9502,
+  "data": "2025-11-04",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 15 habitatges d'HPO en règim de lloguer situats al Passatge Calafell, 6 de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_PTGE_CALAFELL_Vdef.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9502",
+  "detectat": "2026-12-08T09:13:53Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 15,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 9482,
+  "data": "2025-10-29",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per FATEBO ITG S.L. a Sant Quirze del Vallès. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9482",
+  "detectat": "2026-12-08T09:13:56Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Sant Quirze del Vallès"
+ },
+ {
+  "id": 9462,
+  "data": "2025-10-20",
+  "titol": "Inici Procediment d'Adjudicació de 46 habitatges d'HPO en règim de lloguer promoguts per VISOREN, S.L. al municipi de Malgrat de Mar.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/bases_i_annex1_MALGRATDEMAR.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9462",
+  "detectat": "2026-12-08T09:13:58Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 46,
+  "municipi": "Malgrat de Mar"
+ },
+ {
+  "id": 9442,
+  "data": "2025-10-15",
+  "titol": "Inici Procediment d'Adjudicació de 19 habitatges d'HPO en règim de lloguer al municipi de Sant Feliu de Llobregat.",
+  "documents": [
+   {
+    "nom": "/www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?ambito=1050",
+    "url": "http:///www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?ambito=1050"
+   }
+  ],
+  "cos": "Url: /www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?ambito=1050",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9442",
+  "detectat": "2026-12-08T09:14:00Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 19,
+  "municipi": "Sant Feliu de Llobregat"
+ },
+ {
+  "id": 9422,
+  "data": "2025-10-13",
+  "titol": "Inici Procediment d'Adjudicació de 40 habitatges d'HPO en règim de lloguer al municipi de Sant Boi de Llobregat.",
+  "documents": [
+   {
+    "nom": "/www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1039",
+    "url": "http:///www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1039"
+   }
+  ],
+  "cos": "Url: /www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1039",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9422",
+  "detectat": "2026-12-08T09:14:02Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 40,
+  "municipi": "Sant Boi de Llobregat"
+ },
+ {
+  "id": 9403,
+  "data": "2025-10-09",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per PROMARBE INVERSIONES, S.L a Sant Joan Despí. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9403",
+  "detectat": "2026-12-08T09:14:06Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Sant Joan Despí"
+ },
+ {
+  "id": 9382,
+  "data": "2025-10-09",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per CABRERA SUSTAINABLE DEVELOPMENT S.L a Cabrera de Mar. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9382",
+  "detectat": "2026-12-08T09:14:04Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Cabrera de Mar"
+ },
+ {
+  "id": 9363,
+  "data": "2025-10-07",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 20 habitatges d'HPO en règim de lloguer de la promoció \"Trinitat Nova UA3 ED. E\" al municipi de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_TRINITAT_NOVA_LLS_VDEF.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9363",
+  "detectat": "2026-12-08T09:14:11Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 20,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 9362,
+  "data": "2025-10-07",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 44 habitatges d'HPO en règim de lloguer de la promoció \"Trinitat Nova UA3 Bloc E\" al municipi de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_TRINITAT_NOVA_LLA_VDEF.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9362",
+  "detectat": "2026-12-08T09:14:08Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 44,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 9342,
+  "data": "2025-10-01",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 77 habitatges d'HPO de venda promoguts per MAS VILANOVA, S.L en el municipi de El Prat de Llobregat",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES%20PER%20AL%20PROCEDIMENT%20DADJUDICACIO%206A1%20EL%20PRAT.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9342",
+  "detectat": "2026-12-08T09:14:13Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 77,
+  "municipi": "El Prat de Llobregat"
+ },
+ {
+  "id": 9322,
+  "data": "2025-09-26",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per METROVACESA, S.A a Terrassa. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9322",
+  "detectat": "2026-12-08T09:14:15Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Terrassa"
+ },
+ {
+  "id": 9302,
+  "data": "2025-09-19",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 12 habitatges d'HPO en règim de lloguer al municipi de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_JOAN_DE_BORBO_VDEF.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9302",
+  "detectat": "2026-12-08T09:14:17Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 12,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 9282,
+  "data": "2025-09-16",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 46 habitatges d'HPO en règim de lloguer al municipi de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_BINEFAR_V5.Def.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9282",
+  "detectat": "2026-12-08T09:14:19Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 46,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 9262,
+  "data": "2025-09-15",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 75 habitatges d'HPO de venda promoguts per URBELAN PROYECTOS E INVERSIONES, S.L. al municipi de Llinars del Vallès.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/ANUNCI_URBELAN_VDEF.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9262",
+  "detectat": "2026-12-08T09:14:23Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 75,
+  "municipi": "Llinars del Vallès"
+ },
+ {
+  "id": 9242,
+  "data": "2025-09-15",
+  "titol": "Anunci Inici Procediment d'Adjudicació d'1 habitatge d'HPO de venda promogut per JOSE MARIA CAMPOS GARCIA al municipi de Santa Coloma de Gramenet.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Anuncio%20piso%20Jose%20Maria.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9242",
+  "detectat": "2026-12-08T09:14:21Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Santa Coloma de Gramenet"
+ },
+ {
+  "id": 9222,
+  "data": "2025-09-08",
+  "titol": "Inici Procediment d'Adjudicació de 18 habitatges d'HPO en règim de lloguer al municipi de Montmeló.",
+  "documents": [
+   {
+    "nom": "/www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=976",
+    "url": "http:///www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=976"
+   }
+  ],
+  "cos": "Url: /www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=976",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9222",
+  "detectat": "2026-12-08T09:14:25Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 18,
+  "municipi": "Montmeló"
+ },
+ {
+  "id": 9202,
+  "data": "2025-09-08",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 13 habitatges d'HPO de venda promoguts per ARQURA HOMES, FONDO DE ACTIVOS BANCARIOS al municipi de Terrassa.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/PROCEDIMIENT_ADJUDICACIO_HPO-2312ANTIC_v3_4set25.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9202",
+  "detectat": "2026-12-08T09:14:27Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 13,
+  "municipi": "Terrassa"
+ },
+ {
+  "id": 9182,
+  "data": "2025-09-02",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 43 habitatges d'HPO de venda promoguts per ESPARVER PROJECTES IMMOBILIARIS, S.L. al municipi de Viladecans.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/ANUNCI%20VILALLEVANT2%2017-7-25DEFINTIU_per%20publicar%202%20setembre.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9182",
+  "detectat": "2026-12-08T09:14:29Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 43,
+  "municipi": "Viladecans"
+ },
+ {
+  "id": 9162,
+  "data": "2025-07-31",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per MAS VILANOVA, SL a El Prat de Llobregat. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9162",
+  "detectat": "2026-12-08T09:14:32Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "El Prat de Llobregat"
+ },
+ {
+  "id": 9142,
+  "data": "2025-07-21",
+  "titol": "Inici Procediment d'Adjudicació de 44 habitatges d'HPO en règim de lloguer ubicats al Carrer Sant Marti, 12-16 de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_SANT_MARTI.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9142",
+  "detectat": "2026-12-08T09:14:34Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 44,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 9126,
+  "data": "2025-07-14",
+  "titol": "ALERTA: Propera adjudicació de 1 habitatge d'HPO de venda promogut per JOSE MARIA CAMPOS GARCIA a Santa Coloma de Gramenet. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d’adjudicació",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9126",
+  "detectat": "2026-12-08T09:14:36Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Santa Coloma de Gramenet"
+ },
+ {
+  "id": 9102,
+  "data": "2025-07-10",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per URBELAN PROYECTOS E INVERSIONES, SL a Llinars del Vallès. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9102",
+  "detectat": "2026-12-08T09:14:38Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Llinars del Vallès"
+ },
+ {
+  "id": 9082,
+  "data": "2025-07-08",
+  "titol": "Inici Procediment d'Adjudicació de 24 habitatges d'HPO en règim de lloguer al municipi d'Igualada.",
+  "documents": [
+   {
+    "nom": "/www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=943",
+    "url": "http:///www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=943"
+   }
+  ],
+  "cos": "Url: /www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=943",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9082",
+  "detectat": "2026-12-08T09:14:40Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 24,
+  "municipi": "Igualada"
+ },
+ {
+  "id": 9062,
+  "data": "2025-07-07",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 6 habitatges d'HPO de venda promoguts per PRAM 21, S.L al municipi de Martorell.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/NORMESHPCLA%20SINIAFASE2%20ok.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9062",
+  "detectat": "2026-12-08T09:14:42Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 6,
+  "municipi": "Martorell"
+ },
+ {
+  "id": 9042,
+  "data": "2025-06-27",
+  "titol": "Esmenes al Procediment d'Adjudicació de 72 habitatges d'HPO en règim de lloguer gestionats per l'Ajuntament de Montcada i Reixac al municipi de Montcada i Reixac publicades el passat 29/05/2025.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Nou%20Decret_%20BASES_Montcada.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9042",
+  "detectat": "2026-12-08T09:14:45Z",
+  "tipus": "altres",
+  "regim": "lloguer",
+  "habitatges": 72,
+  "municipi": "Montcada I Reixac"
+ },
+ {
+  "id": 9023,
+  "data": "2025-06-11",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 172 habitatges d'HPO en règim de lloguer al municipi de Barcelona",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_MARINA_ACER_LLA_VDEF.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9023",
+  "detectat": "2026-12-08T09:14:49Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 172,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 9022,
+  "data": "2025-06-11",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 62 habitatges d'HPO amb dret de superfície al municipi de Barcelona",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_MARINA_ACER_DS_VDEF.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9022",
+  "detectat": "2026-12-08T09:14:47Z",
+  "tipus": "inici",
+  "regim": "dret de superfície",
+  "habitatges": 62,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 9002,
+  "data": "2025-06-11",
+  "titol": "Anunci Inici Procediment d'Adjudicació Expd. 08-B-0011-25 de 45 habitatges d'HPO de venda promoguts per GLUKE INVESTMENTS S.L al municipi de Viladecans.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Bases%20Adjudicaci%C3%83%C2%B3%20FR-14%20%2008-B-0011-25%20VF.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9002",
+  "detectat": "2026-12-08T09:14:51Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 45,
+  "municipi": "Viladecans"
+ },
+ {
+  "id": 8982,
+  "data": "2025-06-11",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 45 habitatges d'HPO de venda promoguts per GLUKE INVESTMENTS S.L al municipi de Viladecans.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Bases%20Adjudicacio%20FR-13%20%2008-B-0010-25%20VF_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8982",
+  "detectat": "2026-12-08T09:14:53Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 45,
+  "municipi": "Viladecans"
+ },
+ {
+  "id": 8962,
+  "data": "2025-06-10",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 26 habitatges d'HPO de venda promoguts per INMOBILIARIA MAR, S.L.U. al municipi de L'Hospitalet de Llobregat.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Procediment_BOBILA_amb_annexes_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8962",
+  "detectat": "2026-12-08T09:14:55Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 26,
+  "municipi": "L'Hospitalet de Llobregat"
+ },
+ {
+  "id": 8942,
+  "data": "2025-06-06",
+  "titol": "Inici Procediment d'Adjudicació de 13 habitatges del parc públic d'habitatges de Mataró en règim de lloguer.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/bases_sorteig_ok.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8942",
+  "detectat": "2026-12-08T09:14:57Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 13,
+  "municipi": "Mataró"
+ },
+ {
+  "id": 8922,
+  "data": "2025-06-05",
+  "titol": "Inici Procediment d’Adjudicació d'habitatges d'HPO en règim de lloguer al municipi de Sant Andreu de Llavaneres.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASESADJUDICACIODEFINITIVESdilig%C3%83%C2%A8nciades.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8922",
+  "detectat": "2026-12-08T09:15:00Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": null,
+  "municipi": "Sant Andreu de Llavaneres"
+ },
+ {
+  "id": 8902,
+  "data": "2025-05-29",
+  "titol": "Inici Procediment d'Adjudicació de 72 habitatges d'HPO en règim de lloguer gestionats per l'Ajuntament de Montcada i Reixac al municipi de Montcada i Reixac.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_MONTCADA_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8902",
+  "detectat": "2026-12-08T09:15:02Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 72,
+  "municipi": "Montcada I Reixac"
+ },
+ {
+  "id": 8882,
+  "data": "2025-05-29",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per ARQURA HOMES, FAB al municipi de Terrassa. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8882",
+  "detectat": "2026-12-08T09:15:04Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Terrassa"
+ },
+ {
+  "id": 8863,
+  "data": "2025-05-19",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 5 habitatges d'HPO de venda promoguts per ANGLO MONTCADA, S.L al municipi de Girona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Procediment_Adjudicacio_Girona_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8863",
+  "detectat": "2026-12-08T09:15:08Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 5,
+  "municipi": "Girona"
+ },
+ {
+  "id": 8862,
+  "data": "2025-05-19",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 8 habitatges d'HPO de venda promoguts per GAYA&SALAT S.L al municipi de Montcada i Reixac.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Normes%20HPO%20Av%20Riera%20Sant%20Cugat%20n%2024%201_OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8862",
+  "detectat": "2026-12-08T09:15:06Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 8,
+  "municipi": "Montcada I Reixac"
+ },
+ {
+  "id": 8842,
+  "data": "2025-05-14",
+  "titol": "ALERTA: Propera Adjudicació d'habitatges d'HPO de venda promoguts per ESPARVER PROJECTES IMMOBILIARIS, S.L. al municipi de Viladecans. En el termini de 60 es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8842",
+  "detectat": "2026-12-08T09:15:10Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Viladecans"
+ },
+ {
+  "id": 8822,
+  "data": "2025-05-08",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per PRAM 21 SL al municipi de Martorell. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8822",
+  "detectat": "2026-12-08T09:15:12Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Martorell"
+ },
+ {
+  "id": 8803,
+  "data": "2025-05-06",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 5 habitatges d'HPO de venda promoguts per CIMEXCO, S.A.U al municipi de Terrassa",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/ANUNCI_CIMEXCO_TERRASSA.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8803",
+  "detectat": "2026-12-08T09:15:16Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 5,
+  "municipi": "Terrassa"
+ },
+ {
+  "id": 8802,
+  "data": "2025-05-06",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 14 habitatges d'HPO de venda promoguts per QUATRE CAMINS PASSIVE S.L al municipi de Vilassar de Mar",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/PROCEDIMENT_HPO_DEFINITIU.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8802",
+  "detectat": "2026-12-08T09:15:14Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 14,
+  "municipi": "Vilassar de Mar"
+ },
+ {
+  "id": 8782,
+  "data": "2025-04-08",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per GLUKE INVESTMENTS S.L al municipi de Viladecans. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8782",
+  "detectat": "2026-12-08T09:15:19Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Viladecans"
+ },
+ {
+  "id": 8762,
+  "data": "2025-04-07",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per INMOBILIARIA MAR, S.L.U a l'Hospitalet de Llobregat. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8762",
+  "detectat": "2026-12-08T09:15:23Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "L'Hospitalet de Llobregat"
+ },
+ {
+  "id": 8742,
+  "data": "2025-04-07",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 43 habitatges d'HPO de venda promoguts per ESPARVER PROJECTES IMMOBILIARIS S.L al municipi de Viladecans",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/ANUNCI%20FINAL%20VILALLEVANT.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8742",
+  "detectat": "2026-12-08T09:15:21Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 43,
+  "municipi": "Viladecans"
+ },
+ {
+  "id": 8722,
+  "data": "2025-04-02",
+  "titol": "Resultat del sorteig del procés d'adjudicació d'habitatges d'HPO en règim de lloguer situats a la Ronda Europa 299-305 propietat de l'INCASÒL al municipi de Sabadell",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/RESULTAT%20SORTEIG%20I%20LLISTA%20ESPERA.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8722",
+  "detectat": "2026-12-08T09:15:27Z",
+  "tipus": "sorteig",
+  "regim": "lloguer",
+  "habitatges": null,
+  "municipi": "Sabadell"
+ },
+ {
+  "id": 8702,
+  "data": "2025-04-02",
+  "titol": "Inici Procediment d'Adjudicació de 36 habitatges d'HPO de lloguer en règim de preu concertat ubicats al Carrer Gran de la Sagrera de Barcelona",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/250331_Bases%20Adjudicacio_V7_SAGRERA.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8702",
+  "detectat": "2026-12-08T09:15:25Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 36,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 8682,
+  "data": "2025-03-26",
+  "titol": "Inici Procediment d'Adjudicació de 12 habitatges d'HPO en règim de lloguer promoguts per la Promotora Municipal Igualadina d'Habitatges, SLU al municipi d'Igualada",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/130325%20BASES%20SANT%20CARLES%20sig.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8682",
+  "detectat": "2026-12-08T09:15:29Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 12,
+  "municipi": "Igualada"
+ },
+ {
+  "id": 8662,
+  "data": "2025-03-24",
+  "titol": "Sorteig per a l'adjudicació dels habitatges en règim de lloguer situats a la Ronda Europa 299-305 propietat de l'INCASÒL al municipi de Sabadell, d'acord amb l'anunci publicat el dia 16/12/2024.",
+  "documents": [
+   {
+    "nom": "https://us05web.zoom.us/j/81545947094?pwd=UYXJIgq8Id3S5xZql1hfffHNIGtnuh.1",
+    "url": "https://us05web.zoom.us/j/81545947094?pwd=UYXJIgq8Id3S5xZql1hfffHNIGtnuh.1"
+   }
+  ],
+  "cos": "El sorteig es realitzarà el proper dia 27 de març a les 9:30h. Seguiment en directe: Unir-se a la reunió Zoom https://us05web.zoom.us/j/81545947094?pwd=UYXJIgq8Id3S5xZql1hfffHNIGtnuh.1 ID de reunió: 815 4594 7094 Codi d'accés: 7VXwDJ",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8662",
+  "detectat": "2026-12-08T09:15:31Z",
+  "tipus": "sorteig",
+  "regim": "lloguer",
+  "habitatges": null,
+  "municipi": "Sabadell"
+ },
+ {
+  "id": 8642,
+  "data": "2025-03-16",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per ANGLO MONTCADA, S.L. al municipi de Girona. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8642",
+  "detectat": "2026-12-08T09:15:33Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Girona"
+ },
+ {
+  "id": 8622,
+  "data": "2025-03-14",
+  "titol": "Inici Procediment d'Adjudicació de 77 habitatges d'HPO en règim de compravenda al municipi de Martorell",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/20250305_Resoluci%C3%83%C2%B3_DECRET%202025-0610%20%5BResoluci%C3%83%C2%B3%20PR_2025_794%20560%20DECRET%20OLH%5D.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8622",
+  "detectat": "2026-12-08T09:15:35Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 77,
+  "municipi": "Martorell"
+ },
+ {
+  "id": 8602,
+  "data": "2025-03-11",
+  "titol": "Inici Procediment d'Adjudicació de 101 habitatges d'HPO en règim de lloguer a El Prat de Llobregat",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/acord%20i%20bases%20el%20prat.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8602",
+  "detectat": "2026-12-08T09:15:38Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 101,
+  "municipi": "El Prat de Llobregat"
+ },
+ {
+  "id": 8582,
+  "data": "2025-03-10",
+  "titol": "Inici Procediment d'Adjudicació de 5 habitatges d'HPO en règim de lloguer al municipi de Manlleu",
+  "documents": [
+   {
+    "nom": "/www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=953",
+    "url": "http:///www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=953"
+   }
+  ],
+  "cos": "Url: /www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=953",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8582",
+  "detectat": "2026-12-08T09:15:40Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 5,
+  "municipi": "Manlleu"
+ },
+ {
+  "id": 8562,
+  "data": "2025-03-06",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per CIMEXCO, SAU al municipi de Terrassa. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8562",
+  "detectat": "2026-12-08T09:15:42Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Terrassa"
+ },
+ {
+  "id": 8542,
+  "data": "2025-03-03",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per GAYA & SALAT, S.L al municipi de Montcada i Reixac. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8542",
+  "detectat": "2026-12-08T09:15:44Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Montcada I Reixac"
+ },
+ {
+  "id": 8522,
+  "data": "2025-02-27",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per QUATRE CAMINS PASSIVE S.L a Vilassar de Mar. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8522",
+  "detectat": "2026-12-08T09:15:46Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Vilassar de Mar"
+ },
+ {
+  "id": 8502,
+  "data": "2025-02-26",
+  "titol": "Esmena a l’Anunci de l’Inici del Procediment d'Adjudicació de 124 habitatges d'HPO en règim de lloguer promoguts per la Fundació Privada Salas al municipi de Cubelles.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Esmena.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8502",
+  "detectat": "2026-12-08T09:15:48Z",
+  "tipus": "anul·lacio",
+  "regim": "lloguer",
+  "habitatges": 124,
+  "municipi": "Cubelles"
+ },
+ {
+  "id": 8482,
+  "data": "2025-02-24",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 124 habitatges d'HPO en règim de lloguer promoguts per la Fundació Privada Salas al municipi de Cubelles.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/250220_Bases%20Adjudicacio_QP_Cubelles%209.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8482",
+  "detectat": "2026-12-08T09:15:51Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 124,
+  "municipi": "Cubelles"
+ },
+ {
+  "id": 8462,
+  "data": "2025-02-17",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 5 habitatges d'HPO en règim de lloguer propietat de l'INCASOL al municipi de Badalona",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/250213___5_HABITATGES_LLOGUER_PROTECCI%C3%83%C2%93_OFICIAL_BADALONA.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8462",
+  "detectat": "2026-12-08T09:15:53Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 5,
+  "municipi": "Badalona"
+ },
+ {
+  "id": 8442,
+  "data": "2025-02-11",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 13 habitatges d'HPO de venda promoguts per INMOBILIARIA MAR, S.L.U. al municipi de Badalona",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Anunci_MARENOSTRUM.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8442",
+  "detectat": "2026-12-08T09:15:55Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 13,
+  "municipi": "Badalona"
+ },
+ {
+  "id": 8422,
+  "data": "2025-02-05",
+  "titol": "ALERTA: Propera Adjudicació d'habitatges d'HPO de venda promoguts per ESPARVER PROJECTES IMMOBILIARIS, S.L. a Viladecans. En el termini de 60 es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8422",
+  "detectat": "2026-12-08T09:15:57Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Viladecans"
+ },
+ {
+  "id": 8402,
+  "data": "2025-02-05",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 4 habitatges d'HPO de venda promoguts per NISAN INVESTMENTS, S.L. al municipi de Barcelona",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES%20ADJ%20PG%20UNIVERSAL_VD.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8402",
+  "detectat": "2026-12-08T09:15:59Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 4,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 8382,
+  "data": "2025-01-21",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per ACCIONA INMOBILIARIA, S.L.U al municipi de Barcelona. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8382",
+  "detectat": "2026-12-08T09:16:01Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 8362,
+  "data": "2025-01-15",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 9 habitatges d'HPO de venda promoguts per PROCERCASA LAAN SL en el municipi de Mataró",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/PROCEDIMENT%20ADJUDICACIO%20F15_VD.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8362",
+  "detectat": "2026-12-08T09:16:04Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 9,
+  "municipi": "Mataró"
+ },
+ {
+  "id": 8344,
+  "data": "2025-01-08",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 16 habitatges d'HPO de lloguer social al municipi de Barcelona",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_ILLA_GLORIES_LLS.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8344",
+  "detectat": "2026-12-08T09:16:06Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 16,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 8343,
+  "data": "2025-01-08",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 113 habitatges d'HPO amb dret de superfície al municipi de Barcelona",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_ILLA_GLORIES_DS.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8343",
+  "detectat": "2026-12-08T09:16:08Z",
+  "tipus": "inici",
+  "regim": "dret de superfície",
+  "habitatges": 113,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 8342,
+  "data": "2025-01-08",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 72 habitatges d'HPO en règim de lloguer assequible al municipi de Barcelona",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_ILLA_GLORIES_LLA_08.01.2025.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8342",
+  "detectat": "2026-12-08T09:16:10Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 72,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 8322,
+  "data": "2025-01-07",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 24 habitatges d'HPO de venda promoguts per AZDIN INVESTMENTS S.L. al municipi de Barcelona",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/241220_AZDIN%20SL_BASES_adj_0073-24.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8322",
+  "detectat": "2026-12-08T09:16:12Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 24,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 8302,
+  "data": "2024-12-16",
+  "titol": "Anunci acord de Gerència d'aprovació de les normes particulars per a l'adjudicació d'habitatges en règim de lloguer dels habitatges situats a la Ronda Europa 299-305 propietat de l'INCASÒL al municipi de Sabadell",
+  "documents": [
+   {
+    "nom": "https://vimusa.cat/en-que-tajudem/habitatge-protegit/habitatge-protegit-public/informacio-de-convocatories-i-processos-dadjudicacio-dhabitatges-hpo/",
+    "url": "https://secure-web.cisco.com/1CVMX3UNgeg-oY43f0jfDCpN0ZXFTd1UeirInStuGVqZuo07d1l9x8ldWhtBGfUW0V4eueU4p7CkQR135XvcRf72hkp7NnyqXCgxyXqLDeZj7R-fiB3JnILEq2L7IksLW2SwKbOVrJYIrg6UEhdahsBF4niJFtT8XmZbQ-LMcPSuwLkItA7F3gsJtBjjBO8eHycp0IVEXRU-357rGAl0brSs6d0BKwg0UwvENhMhww61Zd7lF4DtIrFN1A__3Xm4kKbZHwc_YOgHw_X6QHQIZsSaLFiR46SawFJti8EjYmwjHWDO9zvr8BIODVCzRJcqh5ijWVIbxreGtzqKAH4tj6SThZlQ4uJApGHD9KE2CtQ8ifG5tlA6jtV2vPlnblq5vfOWRmPR7h9LohMk3-rPCxnSkz3o0aAo9ob-uMF-LsaI0hCXESlGPYPQL3NbO20doAvsPAKE2msEKQyKBSZC7X2JxNT3Df27Ft8V9R2S-Psu0Va3kUQuCh7OFRU3RWrgp/https%3A%2F%2Fvimusa.cat%2Fen-que-tajudem%2Fhabitatge-protegit%2Fhabitatge-protegit-public%2Finformacio-de-convocatories-i-processos-dadjudicacio-dhabitatges-hpo%2F"
+   },
+   {
+    "nom": "https://vimusa.cat/lagencia-de-lhabitatge-de-catalunya-sorteja-34-habitatges-de-lincasol-a-sabadell/",
+    "url": "https://secure-web.cisco.com/1UPJHUZ7seHCoLwygQO6Wq-PKQ03ioW1rY8AD2TFuGfQYiFhyBxwDaUzxCuqJ3PdXclhYAs-BGJCsFrzRqsztgzKDYN98WhWNhZ7uQLyyFxpR6z8bkfmHfCPwInURj0c9vQMjNwHARGT3qcGY24lGFmn3EsHJeAOcf33mSNJJLeTyrMkPLwaiHFgRi0zQwS8d7BOb2kVzzhIWVqe81dDpZHgDqflj1ap7VzKiWEtfg2nK7bl4HgWxZpzzbdSB8Te3eT_htueOfZxM4EV2JNjHUT5qM0Ub1A263LASq4eW-w5klUVkeCq4vjbciUhK3UxCVAbuRIBBBJeOmiEeE68etjkHB-FPALFaqQTwNWLeUUvkRL2wTIXTIFV15rPU2Iyi6OuPalJy4loTiq9xtZXGOBZr3ygbpz11064IFdoOQka5VOuKYgO2KvSGKtvwgKptV-8z7cQfIWDlbOsx3uYDDDE-Rwm5IeYSWALfjcq0pjmY_GSHOC3SgSHmVNBeOI10/https%3A%2F%2Fvimusa.cat%2Flagencia-de-lhabitatge-de-catalunya-sorteja-34-habitatges-de-lincasol-a-sabadell%2F"
+   },
+   {
+    "nom": "Llegir més",
+    "url": "https://www.registresolicitants.cat/files/File/AcordRondaEuropa299.pdf"
+   }
+  ],
+  "cos": "Anunci: https://vimusa.cat/en-que-tajudem/habitatge-protegit/habitatge-protegit-public/informacio-de-convocatories-i-processos-dadjudicacio-dhabitatges-hpo/ Notícia: https://vimusa.cat/lagencia-de-lhabitatge-de-catalunya-sorteja-34-habitatges-de-lincasol-a-sabadell/ Llegir més",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8302",
+  "detectat": "2026-12-08T09:16:14Z",
+  "tipus": "altres",
+  "regim": "lloguer",
+  "habitatges": null,
+  "municipi": "Sabadell"
+ },
+ {
+  "id": 8282,
+  "data": "2024-12-11",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per INMOBILIARIA MAR S.L.U al municipi de Badalona. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8282",
+  "detectat": "2026-12-08T09:16:16Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Badalona"
+ },
+ {
+  "id": 8262,
+  "data": "2024-12-07",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per AZDIN INVESTMENTS SL al municipi de Barcelona. En el termini de 30 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8262",
+  "detectat": "2026-12-08T09:16:19Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 8242,
+  "data": "2024-12-04",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per NISAN INVESTMENTS 5782 SL al municipi de Barcelona.En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8242",
+  "detectat": "2026-12-08T09:16:21Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 8222,
+  "data": "2024-12-03",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 5 habitatges d'HPO del parc públic d'habitatges de Mataró en règim de lloguer.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/20241115_Basesconvocatoriasignat_matar%C3%83%C2%B3.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8222",
+  "detectat": "2026-12-08T09:16:23Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 5,
+  "municipi": "Mataró"
+ },
+ {
+  "id": 8202,
+  "data": "2024-11-26",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 45 habitatges d'HPO de venda promoguts per CAN MERCADER PARC S.L. al municipi de Cornellà de Llobregat.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/ANUNCI%20BASES%20VPO.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8202",
+  "detectat": "2026-12-08T09:16:25Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 45,
+  "municipi": "Cornellà de Llobregat"
+ },
+ {
+  "id": 8182,
+  "data": "2024-11-18",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 53 habitatges d'HPO en règim de lloguer al municipi de Cornellà de Llobregat.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/DECRETiniciSOLERiCORTADA.PDF"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8182",
+  "detectat": "2026-12-08T09:16:27Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 53,
+  "municipi": "Cornellà de Llobregat"
+ },
+ {
+  "id": 8162,
+  "data": "2024-11-14",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per PROCERCASA LAAN S.L a Mataró. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8162",
+  "detectat": "2026-12-08T09:16:29Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Mataró"
+ },
+ {
+  "id": 8143,
+  "data": "2024-11-04",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 31 habitatges amb protecció oficial en règim de lloguer promoguts per l'IMPSOL al municipi de El Masnou.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_MASNOU_LLOGUER.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8143",
+  "detectat": "2026-12-08T09:16:31Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 31,
+  "municipi": "El Masnou"
+ },
+ {
+  "id": 8142,
+  "data": "2024-11-04",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 36 habitatges amb protecció oficial de venda promoguts per l'IMPSOL al municipi de El Masnou.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_masnou_venda.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8142",
+  "detectat": "2026-12-08T09:16:34Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 36,
+  "municipi": "El Masnou"
+ },
+ {
+  "id": 8122,
+  "data": "2024-10-10",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 8 habitatges d'HPO de lloguer al municipi de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_PUERTO_PRINCIPE_10-10-2024.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8122",
+  "detectat": "2026-12-08T09:16:36Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 8,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 8102,
+  "data": "2024-10-08",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 5 habitatges d'HPO de venda promoguts per ANTEA ACTIVOS INMOBILIARIOS SLU al municipi de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/model_ANUNCI%20ANOTACIONS_MARCELONAmodif_anotacions_vfinal_%20per%20publicar%2008-10-2024.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8102",
+  "detectat": "2026-12-08T09:16:38Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 5,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 8082,
+  "data": "2024-10-03",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 3 habitatges d'HPO de venda promoguts per FICTION STUDIO S.L. al municipi de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/ANUNCI_VPO_MURCIA_def.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8082",
+  "detectat": "2026-12-08T09:16:40Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 3,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 8062,
+  "data": "2024-10-01",
+  "titol": "Inici Procediment d'Adjudicació de 24 habitatges d'HPO en règim de lloguer al municipi de Rubí.",
+  "documents": [
+   {
+    "nom": "www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1024",
+    "url": "http://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1024"
+   }
+  ],
+  "cos": "Url: www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1024",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8062",
+  "detectat": "2026-12-08T09:16:42Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 24,
+  "municipi": "Rubí"
+ },
+ {
+  "id": 8042,
+  "data": "2024-09-26",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per CAN MERCADER PARC S.L a Cornellà de Llobregat. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8042",
+  "detectat": "2026-12-08T09:16:44Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Cornellà de Llobregat"
+ },
+ {
+  "id": 8022,
+  "data": "2024-09-16",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 63 habitatges d'HPO de venda promoguts per PROHABIT MONTCAU, S.L. al municipi de Pallejà.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Anunci_procediment_Palleja.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8022",
+  "detectat": "2026-12-08T09:16:46Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 63,
+  "municipi": "Pallejà"
+ },
+ {
+  "id": 8002,
+  "data": "2024-09-05",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 70 habitatges amb protecció oficial en règim de lloguer promoguts per l'IMPSOL al municipi de Castelldefels.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Bases_pietat.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8002",
+  "detectat": "2026-12-08T09:16:49Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 70,
+  "municipi": "Castelldefels"
+ },
+ {
+  "id": 7982,
+  "data": "2024-09-02",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 13 habitatges d'HPO de venda promoguts per RESI MARIS, S.L. al municipi d'Arenys de Mar.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/NORMES%20RESI%20MARIS.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=7982",
+  "detectat": "2026-12-08T09:16:51Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 13,
+  "municipi": "Arenys de Mar"
+ },
+ {
+  "id": 7962,
+  "data": "2024-09-02",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 12 habitatges d'HPO de venda promoguts per PREMIER ESPAÑA. S.A.U. al municipi de Badalona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BAD4_2024_08_28_Normes%20Procediment%20Adjudicacio_RG_DEF.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=7962",
+  "detectat": "2026-12-08T09:16:53Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 12,
+  "municipi": "Badalona"
+ },
+ {
+  "id": 7943,
+  "data": "2024-07-31",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 10 habitatges d'HPO de venda promoguts per GRAU-SANT HIPÒLIT, S.L. al carrer Quevedo del municipi de Granollers.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Grau%20Sant%20Hipolit%20Normes%20Procediment%20Adjudicacio%20Quevedo.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=7943",
+  "detectat": "2026-12-08T09:16:57Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 10,
+  "municipi": "Granollers"
+ },
+ {
+  "id": 7942,
+  "data": "2024-07-31",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 4 habitatges d'HPO de venda promoguts per GRAU-SANT HIPÒLIT, S.L. al carrer Orient del municipi de Granollers.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Grau%20Sant%20Hipolit%20Normes%20Procediment%20Adjudicacio%20orient.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=7942",
+  "detectat": "2026-12-08T09:17:04Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 4,
+  "municipi": "Granollers"
+ },
+ {
+  "id": 7922,
+  "data": "2024-07-31",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 5 habitatges d'HPO de venda promoguts per ES VEDRA BAIX LLOBREGAT CAPITAL MANAGEMENT, SL al municipi de Cornellà de Llobregat.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES%20PRIORAT%20_%20OK.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=7922",
+  "detectat": "2026-12-08T09:16:55Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 5,
+  "municipi": "Cornellà de Llobregat"
+ },
+ {
+  "id": 7902,
+  "data": "2024-07-31",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per AZDIN INVESTMENTS S.L a Barcelona. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=7902",
+  "detectat": "2026-12-08T09:16:59Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 7882,
+  "data": "2024-07-31",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per ANTEA ACTIVOS INMOBILIARIOS, S.L.U. a Barcelona. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=7882",
+  "detectat": "2026-12-08T09:17:01Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 7862,
+  "data": "2024-07-16",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per PROHABIT MONTCAU SL al municipi de Pallejà. En el termini de de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=7862",
+  "detectat": "2026-12-08T09:17:06Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Pallejà"
+ },
+ {
+  "id": 7842,
+  "data": "2024-07-15",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 4 habitatges d'HPO en règim de lloguer al municipi de Barcelona.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/BASES_RAMON_TURRO_272_278.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=7842",
+  "detectat": "2026-12-08T09:17:08Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 4,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 7822,
+  "data": "2024-07-08",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 36 habitatges d'HPO de venda promoguts per PROHABIT FORUM SL al municipi de Sabadell.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/240424_Anunci_procediment_europa.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=7822",
+  "detectat": "2026-12-08T09:17:12Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 36,
+  "municipi": "Sabadell"
+ },
+ {
+  "id": 7802,
+  "data": "2024-07-08",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per FICTION STUDIO SL al municipi de Barcelona. En el termini de de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=7802",
+  "detectat": "2026-12-08T09:17:10Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Barcelona"
+ },
+ {
+  "id": 7782,
+  "data": "2024-07-02",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per PREMIER ESPAÑA, SA al municipi de Badalona. En el termini de de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=7782",
+  "detectat": "2026-12-08T09:17:15Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Badalona"
+ }
+]

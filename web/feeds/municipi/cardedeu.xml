@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
+<title>RSHPO Monitor · Cardedeu</title>
+<id>urn:rshpo:municipi:cardedeu</id>
+<link rel="alternate" href="https://example.org/rshpo"/>
+<link rel="self" href="https://example.org/rshpo/feeds/municipi/cardedeu.xml"/>
+<updated>2026-12-08T09:08:37Z</updated>
+<author><name>RSHPO Monitor (no oficial)</name></author>
+<entry><title>Cardedeu · DOCTOR FLEMING I RAMON I CAJAL</title><id>urn:rshpo:procediment_nou:42586bed3d12</id><link href="https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=887"/><updated>2026-12-08T09:08:37Z</updated><published>2026-12-08T09:08:37Z</published><category term="Cardedeu"/><category term="procediment_nou"/><summary>Límit d'inscripció: 2026-09-28</summary></entry>
+</feed>

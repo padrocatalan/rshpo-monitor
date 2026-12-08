@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RSHPO Monitor · Habitatge protegit a Catalunya</title>
+<meta name="description" content="Eina ciutadana i no oficial per seguir els procediments d'adjudicació d'habitatge amb protecció oficial a Catalunya.">
+<meta name="theme-color" content="#14532d">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/atom+xml" title="Tots els avisos" href="feeds/tot.xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Salta al contingut</a>
+<header class="top">
+  <div class="brand">
+    <img src="icon.svg" alt="" width="32" height="32">
+    <div>
+      <h1>RSHPO Monitor</h1>
+      <p class="sub">Habitatge protegit a Catalunya, en un sol lloc</p>
+    </div>
+  </div>
+  <p class="unofficial" role="note"><strong>Eina no oficial.</strong> No té cap relació amb la Generalitat ni amb l'Agència de l'Habitatge. La informació vàlida és sempre la de <a href="https://www.registresolicitants.cat/registre/" rel="noopener">registresolicitants.cat</a>.</p>
+</header>
+
+<nav class="tabs" aria-label="Seccions">
+  <button data-tab="inici" aria-current="page">Inici</button>
+  <button data-tab="anuncis">Anuncis</button>
+  <button data-tab="procediments">Procediments</button>
+  <button data-tab="avisos">Avisos</button>
+  <button data-tab="guia">Guia</button>
+</nav>
+
+<main id="main" tabindex="-1">
+  <section id="inici" class="tab">
+    <div class="status" id="status">Carregant dades…</div>
+    <div id="mine-box"></div>
+    <h2>Darreres novetats</h2>
+    <ol class="cards" id="latest"></ol>
+  </section>
+
+  <section id="anuncis" class="tab" hidden>
+    <h2>Notificacions i anuncis del Registre</h2>
+    <form class="filters" id="f-anuncis" onsubmit="return false">
+      <label>Cerca <input type="search" name="q" placeholder="Municipi, promotora, carrer…"></label>
+      <label>Municipi <select name="mun"><option value="">Tots</option></select></label>
+      <label>Tipus <select name="tipus"><option value="">Tots</option></select></label>
+      <label>Règim <select name="regim"><option value="">Tots</option></select></label>
+      <label class="check"><input type="checkbox" name="mine"> Només els meus municipis</label>
+    </form>
+    <p class="count" id="c-anuncis" aria-live="polite"></p>
+    <ol class="cards" id="l-anuncis"></ol>
+    <button class="more" id="more-anuncis" hidden>Mostra'n més</button>
+  </section>
+
+  <section id="procediments" class="tab" hidden>
+    <h2>Procediments d'adjudicació</h2>
+    <p class="hint">Per participar-hi cal estar inscrit al Registre <strong>abans de la data límit d'inscripció</strong> i complir els requisits de les bases de cada procediment.</p>
+    <form class="filters" id="f-procs" onsubmit="return false">
+      <label>Municipi <select name="mun"><option value="">Tots</option></select></label>
+      <label class="check"><input type="checkbox" name="tancats"> Mostra també els tancats</label>
+    </form>
+    <p class="count" id="c-procs" aria-live="polite"></p>
+    <ol class="cards" id="l-procs"></ol>
+  </section>
+
+  <section id="avisos" class="tab" hidden>
+    <h2>Rep avisos</h2>
+    <div class="panel">
+      <h3>1. Tria els teus municipis</h3>
+      <p>Els anuncis d'aquests municipis apareixeran destacats a l'inici. Es desa només en aquest dispositiu.</p>
+      <div class="picker">
+        <input type="search" id="mun-search" list="mun-list" placeholder="Escriu un municipi…" aria-label="Afegeix un municipi">
+        <datalist id="mun-list"></datalist>
+        <button id="mun-add">Afegeix</button>
+      </div>
+      <ul class="chips" id="mine-list" aria-live="polite"></ul>
+    </div>
+    <div class="panel">
+      <h3>2. Telegram</h3>
+      <p>El canal publica cada novetat amb etiquetes del municipi (p. ex. <code>#badalona</code>) i del règim (<code>#lloguer</code>, <code>#venda</code>), perquè puguis cercar-les dins del canal.</p>
+      <p id="tg-box"></p>
+    </div>
+    <div class="panel">
+      <h3>3. RSS / Atom</h3>
+      <p>Subscriu-t'hi des de qualsevol lector de notícies (Feedly, Inoreader, NetNewsWire…).</p>
+      <ul class="feeds" id="feed-list"></ul>
+    </div>
+    <div class="panel">
+      <h3>4. Notificacions en aquest dispositiu</h3>
+      <p>Si instal·les l'app (menú del navegador → «Afegeix a la pantalla d'inici») i hi dones permís, t'avisarà de les novetats dels teus municipis cada vegada que l'obris. Les notificacions push amb l'app tancada arribaran en una propera versió.</p>
+      <button id="notif-btn">Activa les notificacions</button>
+      <p class="small" id="notif-state"></p>
+    </div>
+  </section>
+
+  <section id="guia" class="tab" hidden>
+    <h2>Guia per buscar habitatge protegit</h2>
+    <ol class="steps">
+      <li><h3>Inscriu-te al Registre</h3>
+        <p>Sense inscripció no pots participar en cap adjudicació d'habitatge amb protecció oficial gestionada pel Registre. Consulta els requisits i la documentació abans de començar.</p>
+        <p><a href="https://www.registresolicitants.cat/registre/solicitud/index.jsp" rel="noopener">Sol·licitud d'inscripció (web oficial)</a></p></li>
+      <li><h3>Mantén la inscripció vigent</h3>
+        <p>La inscripció té una vigència limitada i s'ha de renovar. Apunta't la data de caducitat i comunica qualsevol canvi en la teva unitat de convivència o en els ingressos.</p>
+        <p><a href="https://www.registresolicitants.cat/registre/solicitud/renovacion.jsp" rel="noopener">Renovació de la inscripció (web oficial)</a></p></li>
+      <li><h3>Comprova si compleixes els límits d'ingressos</h3>
+        <p>Depenen del règim de l'habitatge (general, especial, preu concertat…), dels membres de la unitat de convivència i de la zona.</p>
+        <p id="g-ingressos"></p></li>
+      <li><h3>Vigila les alertes</h3>
+        <p>Una <strong>alerta</strong> avisa que, en un termini que normalment és de 30 o 60 dies, es publicarà un procediment d'adjudicació. És el moment de revisar que la teva inscripció inclogui aquell municipi i règim.</p></li>
+      <li><h3>Llegeix les bases i respecta els terminis</h3>
+        <p>Cada procediment té llistes provisionals, un termini d'al·legacions i llistes definitives. Si no surts a les provisionals i creus que hi hauries de ser, presenta al·legacions dins del termini.</p></li>
+      <li><h3>Consulta la teva participació</h3>
+        <p>Amb idCAT Mòbil o certificat digital, a l'àrea privada oficial. Aquesta eina no et demanarà mai les teves credencials.</p>
+        <p><a href="https://www.registresolicitants.cat/registre/paginas/consultaTuParticipacion.jsp" rel="noopener">Consulta la teva participació (web oficial)</a></p></li>
+    </ol>
+
+    <h2>Pàgines de referència de la Generalitat</h2>
+    <p class="hint">Les revisem automàticament i t'avisem quan canvien.</p>
+    <ul class="cards" id="g-pages"></ul>
+
+    <h2>Notícies d'habitatge</h2>
+    <ul class="cards" id="g-news"></ul>
+
+    <h2>Sobre aquesta eina</h2>
+    <p>Projecte ciutadà de codi obert que llegeix periòdicament la informació pública de <a href="https://www.registresolicitants.cat/registre/" rel="noopener">registresolicitants.cat</a> i <a href="https://habitatge.gencat.cat/ca/inici/" rel="noopener">habitatge.gencat.cat</a> per facilitar-ne el seguiment. No recull dades personals: els teus municipis preferits es desen només al teu dispositiu. Tampoc no reprodueix els llistats de persones admeses ni els resultats dels sorteigs; només hi enllaça.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>Dades: <span id="updated">—</span>. Fonts: Registre de Sol·licitants d'HPO i habitatge.gencat.cat.</p>
+</footer>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

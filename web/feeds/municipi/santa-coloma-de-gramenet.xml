@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
+<title>RSHPO Monitor · Santa Coloma de Gramenet</title>
+<id>urn:rshpo:municipi:santa-coloma-de-gramenet</id>
+<link rel="alternate" href="https://example.org/rshpo"/>
+<link rel="self" href="https://example.org/rshpo/feeds/municipi/santa-coloma-de-gramenet.xml"/>
+<updated>2026-12-08T09:14:36Z</updated>
+<author><name>RSHPO Monitor (no oficial)</name></author>
+<entry><title>ALERTA: Propera adjudicació de 1 habitatge d'HPO de venda promogut per JOSE MARIA CAMPOS GARCIA a Santa Coloma de Gramenet. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d’adjudicació</title><id>urn:rshpo:anunci_nou:9126</id><link href="https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9126"/><updated>2026-12-08T09:14:36Z</updated><published>2025-07-14T00:00:00Z</published><category term="Santa Coloma de Gramenet"/><category term="venda"/><category term="anunci_nou"/><summary>ALERTA: Propera adjudicació de 1 habitatge d'HPO de venda promogut per JOSE MARIA CAMPOS GARCIA a Santa Coloma de Gramenet. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d’adjudicació</summary></entry>
+<entry><title>Anunci Inici Procediment d'Adjudicació d'1 habitatge d'HPO de venda promogut per JOSE MARIA CAMPOS GARCIA al municipi de Santa Coloma de Gramenet.</title><id>urn:rshpo:anunci_nou:9242</id><link href="https://www.registresolicitants.cat/files/File/Anuncio%20piso%20Jose%20Maria.pdf"/><updated>2026-12-08T09:14:21Z</updated><published>2025-09-15T00:00:00Z</published><category term="Santa Coloma de Gramenet"/><category term="venda"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació d'1 habitatge d'HPO de venda promogut per JOSE MARIA CAMPOS GARCIA al municipi de Santa Coloma de Gramenet.</summary></entry>
+<entry><title>Santa Coloma de Gramenet · PLAÇA ALFONS COMIN</title><id>urn:rshpo:procediment_nou:9f4b1507eb7f</id><link href="https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=1084"/><updated>2026-12-08T09:08:14Z</updated><published>2026-12-08T09:08:14Z</published><category term="Santa Coloma de Gramenet"/><category term="procediment_nou"/><summary>Límit d'inscripció: 2024-03-18 · Sorteig: 2024-06-12</summary></entry>
+</feed>

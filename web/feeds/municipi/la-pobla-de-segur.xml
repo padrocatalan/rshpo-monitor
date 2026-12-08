@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
+<title>RSHPO Monitor · La Pobla de Segur</title>
+<id>urn:rshpo:municipi:la-pobla-de-segur</id>
+<link rel="alternate" href="https://example.org/rshpo"/>
+<link rel="self" href="https://example.org/rshpo/feeds/municipi/la-pobla-de-segur.xml"/>
+<updated>2026-12-08T09:08:09Z</updated>
+<author><name>RSHPO Monitor (no oficial)</name></author>
+<entry><title>La Pobla de Segur · C/ JOSEP BORREL I FONTELLES</title><id>urn:rshpo:procediment_nou:488aafdebaf4</id><link href="https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=1522"/><updated>2026-12-08T09:08:09Z</updated><published>2026-12-08T09:08:09Z</published><category term="La Pobla de Segur"/><category term="procediment_nou"/><summary>Límit d'inscripció: 2024-05-06</summary></entry>
+</feed>

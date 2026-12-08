@@ -1,0 +1,14 @@
+{
+  "name": "RSHPO Monitor · Habitatge protegit",
+  "short_name": "RSHPO",
+  "description": "Segueix els procediments d'adjudicació d'habitatge amb protecció oficial a Catalunya (eina no oficial).",
+  "lang": "ca",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5f1",
+  "theme_color": "#14532d",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

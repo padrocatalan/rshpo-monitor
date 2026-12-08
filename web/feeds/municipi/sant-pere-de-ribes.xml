@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
+<title>RSHPO Monitor · Sant Pere de Ribes</title>
+<id>urn:rshpo:municipi:sant-pere-de-ribes</id>
+<link rel="alternate" href="https://example.org/rshpo"/>
+<link rel="self" href="https://example.org/rshpo/feeds/municipi/sant-pere-de-ribes.xml"/>
+<updated>2026-12-08T09:11:51Z</updated>
+<author><name>RSHPO Monitor (no oficial)</name></author>
+<entry><title>Anunci Inici Procediment d'Adjudicació de 24 habitatges amb protecció oficial en règim de lloguer ubicats a la Ronda Masia Nova, 66-68 de Sant Pere de Ribes.</title><id>urn:rshpo:anunci_nou:10404</id><link href="https://www.registresolicitants.cat/files/File/BASES%20ADJUDICACIO%20RIBES%2024%20HAB.pdf"/><updated>2026-12-08T09:11:51Z</updated><published>2026-07-02T00:00:00Z</published><category term="Sant Pere de Ribes"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 24 habitatges amb protecció oficial en règim de lloguer ubicats a la Ronda Masia Nova, 66-68 de Sant Pere de Ribes.</summary></entry>
+<entry><title>Anunci Inici Procediment d'Adjudicació de 42 habitatges amb protecció oficial en règim de lloguer ubicats a la Ronda Masia Nova, 70-76 de Sant Pere de Ribes.</title><id>urn:rshpo:anunci_nou:10402</id><link href="https://www.registresolicitants.cat/files/File/BASES%20ADJUDICACIO%20RIBES%2042%20HAB.pdf"/><updated>2026-12-08T09:11:49Z</updated><published>2026-07-02T00:00:00Z</published><category term="Sant Pere de Ribes"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 42 habitatges amb protecció oficial en règim de lloguer ubicats a la Ronda Masia Nova, 70-76 de Sant Pere de Ribes.</summary></entry>
+</feed>

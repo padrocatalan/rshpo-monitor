@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
+<title>RSHPO Monitor · Granollers</title>
+<id>urn:rshpo:municipi:granollers</id>
+<link rel="alternate" href="https://example.org/rshpo"/>
+<link rel="self" href="https://example.org/rshpo/feeds/municipi/granollers.xml"/>
+<updated>2026-12-08T09:17:04Z</updated>
+<author><name>RSHPO Monitor (no oficial)</name></author>
+<entry><title>Anunci Inici Procediment d'Adjudicació de 4 habitatges d'HPO de venda promoguts per GRAU-SANT HIPÒLIT, S.L. al carrer Orient del municipi de Granollers.</title><id>urn:rshpo:anunci_nou:7942</id><link href="https://www.registresolicitants.cat/files/File/Grau%20Sant%20Hipolit%20Normes%20Procediment%20Adjudicacio%20orient.pdf"/><updated>2026-12-08T09:17:04Z</updated><published>2024-07-31T00:00:00Z</published><category term="Granollers"/><category term="venda"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 4 habitatges d'HPO de venda promoguts per GRAU-SANT HIPÒLIT, S.L. al carrer Orient del municipi de Granollers.</summary></entry>
+<entry><title>Anunci Inici Procediment d'Adjudicació de 10 habitatges d'HPO de venda promoguts per GRAU-SANT HIPÒLIT, S.L. al carrer Quevedo del municipi de Granollers.</title><id>urn:rshpo:anunci_nou:7943</id><link href="https://www.registresolicitants.cat/files/File/Grau%20Sant%20Hipolit%20Normes%20Procediment%20Adjudicacio%20Quevedo.pdf"/><updated>2026-12-08T09:16:57Z</updated><published>2024-07-31T00:00:00Z</published><category term="Granollers"/><category term="venda"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 10 habitatges d'HPO de venda promoguts per GRAU-SANT HIPÒLIT, S.L. al carrer Quevedo del municipi de Granollers.</summary></entry>
+<entry><title>Anunci Inici Procediment d'Adjudicació de 17 habitatges d'HPO en règim de lloguer al municipi de Granollers.</title><id>urn:rshpo:anunci_nou:9602</id><link href="https://www.registresolicitants.cat/files/File/Bases_definitives_04.11.25_.pdf"/><updated>2026-12-08T09:13:47Z</updated><published>2025-11-24T00:00:00Z</published><category term="Granollers"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 17 habitatges d'HPO en règim de lloguer al municipi de Granollers.</summary></entry>
+</feed>

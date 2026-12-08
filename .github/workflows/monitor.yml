@@ -1,0 +1,69 @@
+name: Monitor RSHPO
+
+on:
+  schedule:
+    - cron: "17 */3 * * *"   # cada 3 hores (UTC)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scraper/**", "web/**", ".github/workflows/monitor.yml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tests
+        working-directory: scraper
+        run: |
+          pip install -q pytest
+          python -m pytest -q
+      - name: Rastreig
+        if: github.event_name != 'push'
+        working-directory: scraper
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RSHPO_SITE_URL: ${{ vars.RSHPO_SITE_URL }}
+        run: python -m rshpo.main --data ../web/data --feeds ../web/feeds
+      - name: Desa les dades
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "rshpo-monitor[bot]"
+          git config user.email "rshpo-monitor@users.noreply.github.com"
+          git add web/data web/feeds
+          if git diff --cached --quiet; then
+            echo "Sense canvis."
+          else
+            git commit -q -m "Dades: actualització automàtica"
+            git push
+          fi
+      - name: Prepara la web
+        if: vars.DEPLOY_PAGES == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+
+  deploy:
+    needs: scrape
+    if: vars.DEPLOY_PAGES == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

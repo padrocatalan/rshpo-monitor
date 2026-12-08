@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
+<title>RSHPO Monitor · Manlleu</title>
+<id>urn:rshpo:municipi:manlleu</id>
+<link rel="alternate" href="https://example.org/rshpo"/>
+<link rel="self" href="https://example.org/rshpo/feeds/municipi/manlleu.xml"/>
+<updated>2026-12-08T09:15:40Z</updated>
+<author><name>RSHPO Monitor (no oficial)</name></author>
+<entry><title>Inici Procediment d'Adjudicació de 5 habitatges d'HPO en règim de lloguer al municipi de Manlleu</title><id>urn:rshpo:anunci_nou:8582</id><link href="http:///www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=953"/><updated>2026-12-08T09:15:40Z</updated><published>2025-03-10T00:00:00Z</published><category term="Manlleu"/><category term="lloguer"/><category term="anunci_nou"/><summary>Url: /www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=953</summary></entry>
+<entry><title>Manlleu · PASSEIG SANT JOAN</title><id>urn:rshpo:procediment_nou:41816add28c2</id><link href="https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=953"/><updated>2026-12-08T09:08:32Z</updated><published>2026-12-08T09:08:32Z</published><category term="Manlleu"/><category term="procediment_nou"/><summary>Límit d'inscripció: 2025-03-10 · Sorteig: 2025-05-29</summary></entry>
+</feed>

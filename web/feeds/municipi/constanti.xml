@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
+<title>RSHPO Monitor · Constantí</title>
+<id>urn:rshpo:municipi:constanti</id>
+<link rel="alternate" href="https://example.org/rshpo"/>
+<link rel="self" href="https://example.org/rshpo/feeds/municipi/constanti.xml"/>
+<updated>2026-12-08T09:08:19Z</updated>
+<author><name>RSHPO Monitor (no oficial)</name></author>
+<entry><title>Constantí · CARRER JAUME I</title><id>urn:rshpo:procediment_nou:9d7ba8550000</id><link href="https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=1650"/><updated>2026-12-08T09:08:19Z</updated><published>2026-12-08T09:08:19Z</published><category term="Constantí"/><category term="procediment_nou"/><summary>Límit d'inscripció: 2024-06-03</summary></entry>
+</feed>

@@ -1,0 +1,3786 @@
+[
+ {
+  "codi": 1374,
+  "nom": "Abella de la Conca"
+ },
+ {
+  "codi": 842,
+  "nom": "Abrera"
+ },
+ {
+  "codi": 1375,
+  "nom": "Ager (Àger)"
+ },
+ {
+  "codi": 1376,
+  "nom": "Agramunt"
+ },
+ {
+  "codi": 843,
+  "nom": "Aguilar de Segarra"
+ },
+ {
+  "codi": 1152,
+  "nom": "Agullana"
+ },
+ {
+  "codi": 855,
+  "nom": "Aiguafreda"
+ },
+ {
+  "codi": 1604,
+  "nom": "Aiguamúrcia"
+ },
+ {
+  "codi": 1153,
+  "nom": "Aiguaviva"
+ },
+ {
+  "codi": 1408,
+  "nom": "Aitona"
+ },
+ {
+  "codi": 1378,
+  "nom": "Alàs I Cerc"
+ },
+ {
+  "codi": 1154,
+  "nom": "Albanyà"
+ },
+ {
+  "codi": 1380,
+  "nom": "Albatàrrec"
+ },
+ {
+  "codi": 1381,
+  "nom": "Albesa"
+ },
+ {
+  "codi": 1605,
+  "nom": "Albinyana"
+ },
+ {
+  "codi": 1155,
+  "nom": "Albons"
+ },
+ {
+  "codi": 1607,
+  "nom": "Alcanar"
+ },
+ {
+  "codi": 1383,
+  "nom": "Alcanó"
+ },
+ {
+  "codi": 1384,
+  "nom": "Alcarràs"
+ },
+ {
+  "codi": 1385,
+  "nom": "Alcoletge"
+ },
+ {
+  "codi": 1608,
+  "nom": "Alcover"
+ },
+ {
+  "codi": 1609,
+  "nom": "Aldover"
+ },
+ {
+  "codi": 844,
+  "nom": "Alella"
+ },
+ {
+  "codi": 1611,
+  "nom": "Alfara de Carles"
+ },
+ {
+  "codi": 1386,
+  "nom": "Alfarràs"
+ },
+ {
+  "codi": 1387,
+  "nom": "Alfés"
+ },
+ {
+  "codi": 1612,
+  "nom": "Alforja"
+ },
+ {
+  "codi": 1388,
+  "nom": "Algerri"
+ },
+ {
+  "codi": 1389,
+  "nom": "Alguaire"
+ },
+ {
+  "codi": 1390,
+  "nom": "Alins"
+ },
+ {
+  "codi": 1613,
+  "nom": "Alió"
+ },
+ {
+  "codi": 1391,
+  "nom": "Almacelles"
+ },
+ {
+  "codi": 1392,
+  "nom": "Almatret"
+ },
+ {
+  "codi": 1393,
+  "nom": "Almenar"
+ },
+ {
+  "codi": 1614,
+  "nom": "Almoster"
+ },
+ {
+  "codi": 1394,
+  "nom": "Alòs de Balaguer"
+ },
+ {
+  "codi": 1157,
+  "nom": "Alp"
+ },
+ {
+  "codi": 845,
+  "nom": "Alpens"
+ },
+ {
+  "codi": 1395,
+  "nom": "Alpicat"
+ },
+ {
+  "codi": 1396,
+  "nom": "Alt Àneu"
+ },
+ {
+  "codi": 1615,
+  "nom": "Altafulla"
+ },
+ {
+  "codi": 1158,
+  "nom": "Amer"
+ },
+ {
+  "codi": 1617,
+  "nom": "Amposta"
+ },
+ {
+  "codi": 1159,
+  "nom": "Anglès"
+ },
+ {
+  "codi": 1398,
+  "nom": "Anglesola"
+ },
+ {
+  "codi": 1399,
+  "nom": "Arbeca"
+ },
+ {
+  "codi": 1618,
+  "nom": "Arbolí"
+ },
+ {
+  "codi": 1160,
+  "nom": "Arbúcies"
+ },
+ {
+  "codi": 847,
+  "nom": "Arenys de Mar"
+ },
+ {
+  "codi": 848,
+  "nom": "Arenys de Munt"
+ },
+ {
+  "codi": 1161,
+  "nom": "Argelaguer"
+ },
+ {
+  "codi": 849,
+  "nom": "Argençola"
+ },
+ {
+  "codi": 850,
+  "nom": "Argentona"
+ },
+ {
+  "codi": 1621,
+  "nom": "Arnes"
+ },
+ {
+  "codi": 1401,
+  "nom": "Arres"
+ },
+ {
+  "codi": 1402,
+  "nom": "Arsèguel"
+ },
+ {
+  "codi": 851,
+  "nom": "Artés"
+ },
+ {
+  "codi": 1403,
+  "nom": "Artesa de Lleida"
+ },
+ {
+  "codi": 1404,
+  "nom": "Artesa de Segre"
+ },
+ {
+  "codi": 1622,
+  "nom": "Ascó"
+ },
+ {
+  "codi": 1406,
+  "nom": "Aspa"
+ },
+ {
+  "codi": 852,
+  "nom": "Avià"
+ },
+ {
+  "codi": 853,
+  "nom": "Avinyó"
+ },
+ {
+  "codi": 1163,
+  "nom": "Avinyonet de Puigventós"
+ },
+ {
+  "codi": 854,
+  "nom": "Avinyonet del Penedès"
+ },
+ {
+  "codi": 856,
+  "nom": "Badalona"
+ },
+ {
+  "codi": 1151,
+  "nom": "Badia del Vallès"
+ },
+ {
+  "codi": 857,
+  "nom": "Bagà"
+ },
+ {
+  "codi": 1409,
+  "nom": "Baix Pallars"
+ },
+ {
+  "codi": 1410,
+  "nom": "Balaguer"
+ },
+ {
+  "codi": 859,
+  "nom": "Balsareny"
+ },
+ {
+  "codi": 1623,
+  "nom": "Banyeres del Penedès"
+ },
+ {
+  "codi": 1166,
+  "nom": "Banyoles"
+ },
+ {
+  "codi": 1411,
+  "nom": "Barbens"
+ },
+ {
+  "codi": 1624,
+  "nom": "Barberà de la Conca"
+ },
+ {
+  "codi": 1091,
+  "nom": "Barberà del Vallès"
+ },
+ {
+  "codi": 1167,
+  "nom": "Bàscara"
+ },
+ {
+  "codi": 1414,
+  "nom": "Bassella"
+ },
+ {
+  "codi": 1625,
+  "nom": "Batea"
+ },
+ {
+  "codi": 1415,
+  "nom": "Bausen"
+ },
+ {
+  "codi": 861,
+  "nom": "Begues"
+ },
+ {
+  "codi": 1164,
+  "nom": "Begur"
+ },
+ {
+  "codi": 1416,
+  "nom": "Belianes"
+ },
+ {
+  "codi": 1521,
+  "nom": "Bellaguarda"
+ },
+ {
+  "codi": 1168,
+  "nom": "Bellcaire d'Empordà"
+ },
+ {
+  "codi": 1417,
+  "nom": "Bellcaire d'Urgell"
+ },
+ {
+  "codi": 1418,
+  "nom": "Bell·lloc d'Urgell"
+ },
+ {
+  "codi": 1626,
+  "nom": "Bellmunt del Priorat"
+ },
+ {
+  "codi": 1419,
+  "nom": "Bellmunt d'Urgell"
+ },
+ {
+  "codi": 862,
+  "nom": "Bellprat"
+ },
+ {
+  "codi": 1420,
+  "nom": "Bellpuig"
+ },
+ {
+  "codi": 1627,
+  "nom": "Bellvei"
+ },
+ {
+  "codi": 1421,
+  "nom": "Bellver de Cerdanya"
+ },
+ {
+  "codi": 1422,
+  "nom": "Bellvís"
+ },
+ {
+  "codi": 1423,
+  "nom": "Benavent de Segrià"
+ },
+ {
+  "codi": 1628,
+  "nom": "Benifallet"
+ },
+ {
+  "codi": 1629,
+  "nom": "Benissanet"
+ },
+ {
+  "codi": 863,
+  "nom": "Berga"
+ },
+ {
+  "codi": 1169,
+  "nom": "Besalú"
+ },
+ {
+  "codi": 1170,
+  "nom": "Bescanó"
+ },
+ {
+  "codi": 1171,
+  "nom": "Beuda"
+ },
+ {
+  "codi": 864,
+  "nom": "Bigues I Riells"
+ },
+ {
+  "codi": 1424,
+  "nom": "Biosca"
+ },
+ {
+  "codi": 1370,
+  "nom": "Biure"
+ },
+ {
+  "codi": 1632,
+  "nom": "Blancafort"
+ },
+ {
+  "codi": 1173,
+  "nom": "Blanes"
+ },
+ {
+  "codi": 1179,
+  "nom": "Boadella d'Empordà"
+ },
+ {
+  "codi": 1174,
+  "nom": "Bolvir"
+ },
+ {
+  "codi": 1633,
+  "nom": "Bonastre"
+ },
+ {
+  "codi": 1175,
+  "nom": "Bordils"
+ },
+ {
+  "codi": 1176,
+  "nom": "Borrassà"
+ },
+ {
+  "codi": 865,
+  "nom": "Borredà"
+ },
+ {
+  "codi": 1428,
+  "nom": "Bossòst"
+ },
+ {
+  "codi": 1635,
+  "nom": "Bot"
+ },
+ {
+  "codi": 1636,
+  "nom": "Botarell"
+ },
+ {
+  "codi": 1425,
+  "nom": "Bovera"
+ },
+ {
+  "codi": 1637,
+  "nom": "Bràfim"
+ },
+ {
+  "codi": 1177,
+  "nom": "Breda"
+ },
+ {
+  "codi": 1178,
+  "nom": "Brunyola"
+ },
+ {
+  "codi": 1638,
+  "nom": "Cabacés"
+ },
+ {
+  "codi": 1429,
+  "nom": "Cabanabona"
+ },
+ {
+  "codi": 1181,
+  "nom": "Cabanelles"
+ },
+ {
+  "codi": 1180,
+  "nom": "Cabanes"
+ },
+ {
+  "codi": 1430,
+  "nom": "Cabó"
+ },
+ {
+  "codi": 1639,
+  "nom": "Cabra del Camp"
+ },
+ {
+  "codi": 870,
+  "nom": "Cabrera de Mar"
+ },
+ {
+  "codi": 869,
+  "nom": "Cabrera d'Igualada"
+ },
+ {
+  "codi": 871,
+  "nom": "Cabrils"
+ },
+ {
+  "codi": 1182,
+  "nom": "Cadaqués"
+ },
+ {
+  "codi": 872,
+  "nom": "Calaf"
+ },
+ {
+  "codi": 1640,
+  "nom": "Calafell"
+ },
+ {
+  "codi": 875,
+  "nom": "Calders"
+ },
+ {
+  "codi": 1183,
+  "nom": "Caldes de Malavella"
+ },
+ {
+  "codi": 874,
+  "nom": "Caldes de Montbui"
+ },
+ {
+  "codi": 873,
+  "nom": "Caldes d'Estrac"
+ },
+ {
+  "codi": 876,
+  "nom": "Calella"
+ },
+ {
+  "codi": 878,
+  "nom": "Calldetenes"
+ },
+ {
+  "codi": 879,
+  "nom": "Callús"
+ },
+ {
+  "codi": 1184,
+  "nom": "Calonge"
+ },
+ {
+  "codi": 877,
+  "nom": "Calonge de Segarra"
+ },
+ {
+  "codi": 1431,
+  "nom": "Camarasa"
+ },
+ {
+  "codi": 1783,
+  "nom": "Camarles"
+ },
+ {
+  "codi": 1641,
+  "nom": "Cambrils"
+ },
+ {
+  "codi": 1185,
+  "nom": "Camós"
+ },
+ {
+  "codi": 1186,
+  "nom": "Campdevànol"
+ },
+ {
+  "codi": 1187,
+  "nom": "Campelles"
+ },
+ {
+  "codi": 880,
+  "nom": "Campins"
+ },
+ {
+  "codi": 1188,
+  "nom": "Campllong"
+ },
+ {
+  "codi": 1189,
+  "nom": "Camprodon"
+ },
+ {
+  "codi": 1432,
+  "nom": "Canejan"
+ },
+ {
+  "codi": 1190,
+  "nom": "Canet d'Adri"
+ },
+ {
+  "codi": 881,
+  "nom": "Canet de Mar"
+ },
+ {
+  "codi": 882,
+  "nom": "Canovelles"
+ },
+ {
+  "codi": 883,
+  "nom": "Cànoves I Samalús"
+ },
+ {
+  "codi": 1191,
+  "nom": "Cantallops"
+ },
+ {
+  "codi": 884,
+  "nom": "Canyelles"
+ },
+ {
+  "codi": 1642,
+  "nom": "Capafonts"
+ },
+ {
+  "codi": 1643,
+  "nom": "Capçanes"
+ },
+ {
+  "codi": 885,
+  "nom": "Capellades"
+ },
+ {
+  "codi": 1192,
+  "nom": "Capmany"
+ },
+ {
+  "codi": 886,
+  "nom": "Capolat"
+ },
+ {
+  "codi": 887,
+  "nom": "Cardedeu"
+ },
+ {
+  "codi": 888,
+  "nom": "Cardona"
+ },
+ {
+  "codi": 889,
+  "nom": "Carme"
+ },
+ {
+  "codi": 1644,
+  "nom": "Caseres"
+ },
+ {
+  "codi": 1194,
+  "nom": "Cassà de la Selva"
+ },
+ {
+  "codi": 890,
+  "nom": "Casserres"
+ },
+ {
+  "codi": 898,
+  "nom": "Castell de L'Areny"
+ },
+ {
+  "codi": 1595,
+  "nom": "Castell de Mur"
+ },
+ {
+  "codi": 1433,
+  "nom": "Castellar de La Ribera"
+ },
+ {
+  "codi": 893,
+  "nom": "Castellar de N'Hug"
+ },
+ {
+  "codi": 891,
+  "nom": "Castellar del Riu"
+ },
+ {
+  "codi": 892,
+  "nom": "Castellar del Vallès"
+ },
+ {
+  "codi": 894,
+  "nom": "Castellbell I El Vilar"
+ },
+ {
+  "codi": 895,
+  "nom": "Castellbisbal"
+ },
+ {
+  "codi": 896,
+  "nom": "Castellcir"
+ },
+ {
+  "codi": 1434,
+  "nom": "Castelldans"
+ },
+ {
+  "codi": 897,
+  "nom": "Castelldefels"
+ },
+ {
+  "codi": 899,
+  "nom": "Castellet i La Gornal"
+ },
+ {
+  "codi": 1195,
+  "nom": "Castellfollit de La Roca"
+ },
+ {
+  "codi": 901,
+  "nom": "Castellfollit de Riubregós"
+ },
+ {
+  "codi": 900,
+  "nom": "Castellfollit del Boix"
+ },
+ {
+  "codi": 902,
+  "nom": "Castellgalí"
+ },
+ {
+  "codi": 903,
+  "nom": "Castellnou de Bages"
+ },
+ {
+  "codi": 1435,
+  "nom": "Castellnou de Seana"
+ },
+ {
+  "codi": 1436,
+  "nom": "Castelló de Farfanya"
+ },
+ {
+  "codi": 1196,
+  "nom": "Castelló d'Empúries"
+ },
+ {
+  "codi": 904,
+  "nom": "Castellolí"
+ },
+ {
+  "codi": 1197,
+  "nom": "Castell-Platja d'Aro"
+ },
+ {
+  "codi": 1437,
+  "nom": "Castellserà"
+ },
+ {
+  "codi": 905,
+  "nom": "Castellterçol"
+ },
+ {
+  "codi": 1645,
+  "nom": "Castellvell del Camp"
+ },
+ {
+  "codi": 906,
+  "nom": "Castellví de La Marca"
+ },
+ {
+  "codi": 907,
+  "nom": "Castellví de Rosanes"
+ },
+ {
+  "codi": 1438,
+  "nom": "Cava"
+ },
+ {
+  "codi": 1198,
+  "nom": "Celrà"
+ },
+ {
+  "codi": 908,
+  "nom": "Centelles"
+ },
+ {
+  "codi": 1107,
+  "nom": "Cercs"
+ },
+ {
+  "codi": 1105,
+  "nom": "Cerdanyola del Vallès"
+ },
+ {
+  "codi": 909,
+  "nom": "Cervelló"
+ },
+ {
+  "codi": 1439,
+  "nom": "Cervera"
+ },
+ {
+  "codi": 1440,
+  "nom": "Cervià de Les Garrigues"
+ },
+ {
+  "codi": 1199,
+  "nom": "Cervià de Ter"
+ },
+ {
+  "codi": 1200,
+  "nom": "Cistella"
+ },
+ {
+  "codi": 1441,
+  "nom": "Ciutadilla"
+ },
+ {
+  "codi": 1442,
+  "nom": "Clariana de Cardener"
+ },
+ {
+  "codi": 1202,
+  "nom": "Colera"
+ },
+ {
+  "codi": 1444,
+  "nom": "Coll de Nargó"
+ },
+ {
+  "codi": 910,
+  "nom": "Collbató"
+ },
+ {
+  "codi": 1648,
+  "nom": "Colldejou"
+ },
+ {
+  "codi": 911,
+  "nom": "Collsuspina"
+ },
+ {
+  "codi": 1203,
+  "nom": "Colomers"
+ },
+ {
+  "codi": 1513,
+  "nom": "Conca de Dalt"
+ },
+ {
+  "codi": 1649,
+  "nom": "Conesa"
+ },
+ {
+  "codi": 1650,
+  "nom": "Constantí"
+ },
+ {
+  "codi": 912,
+  "nom": "Copons"
+ },
+ {
+  "codi": 913,
+  "nom": "Corbera de Llobregat"
+ },
+ {
+  "codi": 1651,
+  "nom": "Corbera d'Ebre"
+ },
+ {
+  "codi": 1445,
+  "nom": "Corbins"
+ },
+ {
+  "codi": 1205,
+  "nom": "Corçà"
+ },
+ {
+  "codi": 914,
+  "nom": "Cornellà de Llobregat"
+ },
+ {
+  "codi": 1204,
+  "nom": "Cornellà del Terri"
+ },
+ {
+  "codi": 1652,
+  "nom": "Cornudella de Montsant"
+ },
+ {
+  "codi": 1653,
+  "nom": "Creixell"
+ },
+ {
+  "codi": 1206,
+  "nom": "Crespià"
+ },
+ {
+  "codi": 915,
+  "nom": "Cubelles"
+ },
+ {
+  "codi": 1446,
+  "nom": "Cubells"
+ },
+ {
+  "codi": 1654,
+  "nom": "Cunit"
+ },
+ {
+  "codi": 1207,
+  "nom": "Darnius"
+ },
+ {
+  "codi": 1208,
+  "nom": "Das"
+ },
+ {
+  "codi": 1781,
+  "nom": "Deltebre"
+ },
+ {
+  "codi": 916,
+  "nom": "Dosrius"
+ },
+ {
+  "codi": 1656,
+  "nom": "Duesaigües"
+ },
+ {
+  "codi": 866,
+  "nom": "El Bruc"
+ },
+ {
+  "codi": 867,
+  "nom": "El Brull"
+ },
+ {
+  "codi": 1646,
+  "nom": "El Catllar"
+ },
+ {
+  "codi": 1443,
+  "nom": "El Cogul"
+ },
+ {
+  "codi": 1156,
+  "nom": "El Far d'Empordà"
+ },
+ {
+  "codi": 1675,
+  "nom": "El Lloar"
+ },
+ {
+  "codi": 959,
+  "nom": "El Masnou"
+ },
+ {
+  "codi": 1685,
+  "nom": "El Masroig"
+ },
+ {
+  "codi": 1686,
+  "nom": "El Milà"
+ },
+ {
+  "codi": 1688,
+  "nom": "El Molar"
+ },
+ {
+  "codi": 1692,
+  "nom": "El Montmell"
+ },
+ {
+  "codi": 1697,
+  "nom": "El Morell"
+ },
+ {
+  "codi": 1512,
+  "nom": "El Palau d'Anglesola"
+ },
+ {
+  "codi": 999,
+  "nom": "El Papiol"
+ },
+ {
+  "codi": 1706,
+  "nom": "El Perelló"
+ },
+ {
+  "codi": 1708,
+  "nom": "El Pinell de Brai"
+ },
+ {
+  "codi": 1710,
+  "nom": "El Pla de Santa Maria"
+ },
+ {
+  "codi": 1005,
+  "nom": "El Pla del Penedès"
+ },
+ {
+  "codi": 1519,
+  "nom": "El Poal"
+ },
+ {
+  "codi": 1715,
+  "nom": "El Pont d'Armentera"
+ },
+ {
+  "codi": 1400,
+  "nom": "El Pont de Bar"
+ },
+ {
+  "codi": 1524,
+  "nom": "El Pont de Suert"
+ },
+ {
+  "codi": 1022,
+  "nom": "El Pont de Vilomara i Rocafort"
+ },
+ {
+  "codi": 1281,
+  "nom": "El Port de la Selva"
+ },
+ {
+  "codi": 1010,
+  "nom": "El Prat de Llobregat"
+ },
+ {
+  "codi": 1736,
+  "nom": "El Rourell"
+ },
+ {
+  "codi": 1550,
+  "nom": "El Soleràs"
+ },
+ {
+  "codi": 1765,
+  "nom": "El Vendrell"
+ },
+ {
+  "codi": 1589,
+  "nom": "El Vilosell"
+ },
+ {
+  "codi": 1377,
+  "nom": "Els Alamús"
+ },
+ {
+  "codi": 1669,
+  "nom": "Els Garidells"
+ },
+ {
+  "codi": 1673,
+  "nom": "Els Guiamets"
+ },
+ {
+  "codi": 1003,
+  "nom": "Els Hostalets de Pierola"
+ },
+ {
+  "codi": 1507,
+  "nom": "Els Omellons"
+ },
+ {
+  "codi": 1508,
+  "nom": "Els Omells de Na Gaia"
+ },
+ {
+  "codi": 1702,
+  "nom": "Els Pallaresos"
+ },
+ {
+  "codi": 1602,
+  "nom": "Els Plans de Sió"
+ },
+ {
+  "codi": 1011,
+  "nom": "Els Prats de Rei"
+ },
+ {
+  "codi": 1566,
+  "nom": "Els Torms"
+ },
+ {
+  "codi": 1426,
+  "nom": "Es Bòrdes"
+ },
+ {
+  "codi": 917,
+  "nom": "Esparreguera"
+ },
+ {
+  "codi": 1210,
+  "nom": "Espinelves"
+ },
+ {
+  "codi": 918,
+  "nom": "Esplugues de Llobregat"
+ },
+ {
+  "codi": 1211,
+  "nom": "Espolla"
+ },
+ {
+  "codi": 1212,
+  "nom": "Esponellà"
+ },
+ {
+  "codi": 1448,
+  "nom": "Espot"
+ },
+ {
+  "codi": 1452,
+  "nom": "Estamariu"
+ },
+ {
+  "codi": 1449,
+  "nom": "Estaràs"
+ },
+ {
+  "codi": 1450,
+  "nom": "Esterri d'Àneu"
+ },
+ {
+  "codi": 1451,
+  "nom": "Esterri de Cardós"
+ },
+ {
+  "codi": 1658,
+  "nom": "Falset"
+ },
+ {
+  "codi": 1453,
+  "nom": "Farrera"
+ },
+ {
+  "codi": 975,
+  "nom": "Figaró-Montmany"
+ },
+ {
+  "codi": 921,
+  "nom": "Fígols"
+ },
+ {
+  "codi": 1599,
+  "nom": "Fígols I Alinyà"
+ },
+ {
+  "codi": 1213,
+  "nom": "Figueres"
+ },
+ {
+  "codi": 1662,
+  "nom": "Figuerola del Camp"
+ },
+ {
+  "codi": 1214,
+  "nom": "Flaçà"
+ },
+ {
+  "codi": 1663,
+  "nom": "Flix"
+ },
+ {
+  "codi": 923,
+  "nom": "Fogars de la Selva"
+ },
+ {
+  "codi": 922,
+  "nom": "Fogars de Montclús"
+ },
+ {
+  "codi": 1215,
+  "nom": "Foixà"
+ },
+ {
+  "codi": 924,
+  "nom": "Folgueroles"
+ },
+ {
+  "codi": 1455,
+  "nom": "Fondarella"
+ },
+ {
+  "codi": 925,
+  "nom": "Fonollosa"
+ },
+ {
+  "codi": 1216,
+  "nom": "Fontanals de Cerdanya"
+ },
+ {
+  "codi": 1217,
+  "nom": "Fontanilles"
+ },
+ {
+  "codi": 1218,
+  "nom": "Fontcoberta"
+ },
+ {
+  "codi": 926,
+  "nom": "Font-Rubí"
+ },
+ {
+  "codi": 1456,
+  "nom": "Foradada"
+ },
+ {
+  "codi": 1372,
+  "nom": "Forallac"
+ },
+ {
+  "codi": 1664,
+  "nom": "Forès"
+ },
+ {
+  "codi": 1219,
+  "nom": "Fornells de la Selva"
+ },
+ {
+  "codi": 1220,
+  "nom": "Fortià"
+ },
+ {
+  "codi": 1665,
+  "nom": "Freginals"
+ },
+ {
+  "codi": 1458,
+  "nom": "Fulleda"
+ },
+ {
+  "codi": 931,
+  "nom": "Gaià"
+ },
+ {
+  "codi": 928,
+  "nom": "Gallifa"
+ },
+ {
+  "codi": 1667,
+  "nom": "Gandesa"
+ },
+ {
+  "codi": 1668,
+  "nom": "Garcia"
+ },
+ {
+  "codi": 1221,
+  "nom": "Garrigàs"
+ },
+ {
+  "codi": 1222,
+  "nom": "Garrigoles"
+ },
+ {
+  "codi": 1223,
+  "nom": "Garriguella"
+ },
+ {
+  "codi": 930,
+  "nom": "Gavà"
+ },
+ {
+  "codi": 1459,
+  "nom": "Gavet de La Conca"
+ },
+ {
+  "codi": 932,
+  "nom": "Gelida"
+ },
+ {
+  "codi": 1224,
+  "nom": "Ger"
+ },
+ {
+  "codi": 1603,
+  "nom": "Gimenells I El Pla de La Font"
+ },
+ {
+  "codi": 1670,
+  "nom": "Ginestar"
+ },
+ {
+  "codi": 1225,
+  "nom": "Girona"
+ },
+ {
+  "codi": 933,
+  "nom": "Gironella"
+ },
+ {
+  "codi": 934,
+  "nom": "Gisclareny"
+ },
+ {
+  "codi": 1671,
+  "nom": "Godall"
+ },
+ {
+  "codi": 1460,
+  "nom": "Golmés"
+ },
+ {
+  "codi": 1226,
+  "nom": "Gombrèn"
+ },
+ {
+  "codi": 1461,
+  "nom": "Gósol"
+ },
+ {
+  "codi": 936,
+  "nom": "Granera"
+ },
+ {
+  "codi": 937,
+  "nom": "Granollers"
+ },
+ {
+  "codi": 1464,
+  "nom": "Granyanella"
+ },
+ {
+  "codi": 1466,
+  "nom": "Granyena de Les Garrigues"
+ },
+ {
+  "codi": 1465,
+  "nom": "Granyena de Segarra"
+ },
+ {
+  "codi": 1672,
+  "nom": "Gratallops"
+ },
+ {
+  "codi": 938,
+  "nom": "Gualba"
+ },
+ {
+  "codi": 1227,
+  "nom": "Gualta"
+ },
+ {
+  "codi": 940,
+  "nom": "Guardiola de Berguedà"
+ },
+ {
+  "codi": 1228,
+  "nom": "Guils de Cerdanya"
+ },
+ {
+  "codi": 1467,
+  "nom": "Guimerà"
+ },
+ {
+  "codi": 1468,
+  "nom": "Guissona"
+ },
+ {
+  "codi": 1469,
+  "nom": "Guixers"
+ },
+ {
+  "codi": 941,
+  "nom": "Gurb"
+ },
+ {
+  "codi": 1674,
+  "nom": "Horta de Sant Joan"
+ },
+ {
+  "codi": 858,
+  "nom": "Hostalets de Balenyà"
+ },
+ {
+  "codi": 1229,
+  "nom": "Hostalric"
+ },
+ {
+  "codi": 943,
+  "nom": "Igualada"
+ },
+ {
+  "codi": 1473,
+  "nom": "Isona I Conca Dellà"
+ },
+ {
+  "codi": 1230,
+  "nom": "Isòvol"
+ },
+ {
+  "codi": 1470,
+  "nom": "Ivars de Noguera"
+ },
+ {
+  "codi": 1471,
+  "nom": "Ivars d'Urgell"
+ },
+ {
+  "codi": 1472,
+  "nom": "Ivorra"
+ },
+ {
+  "codi": 1231,
+  "nom": "Jafre"
+ },
+ {
+  "codi": 944,
+  "nom": "Jorba"
+ },
+ {
+  "codi": 1601,
+  "nom": "Josa I Tuixén"
+ },
+ {
+  "codi": 1233,
+  "nom": "Juià"
+ },
+ {
+  "codi": 1474,
+  "nom": "Juncosa"
+ },
+ {
+  "codi": 1475,
+  "nom": "Juneda"
+ },
+ {
+  "codi": 1412,
+  "nom": "La Baronia de Rialb"
+ },
+ {
+  "codi": 1630,
+  "nom": "La Bisbal de Falset"
+ },
+ {
+  "codi": 1631,
+  "nom": "La Bisbal del Penedès"
+ },
+ {
+  "codi": 1172,
+  "nom": "La Bisbal d'Empordà"
+ },
+ {
+  "codi": 10859,
+  "nom": "La Canonja"
+ },
+ {
+  "codi": 1328,
+  "nom": "La Cellera de Ter"
+ },
+ {
+  "codi": 1514,
+  "nom": "La Coma I La Pedra"
+ },
+ {
+  "codi": 1659,
+  "nom": "La Fatarella"
+ },
+ {
+  "codi": 1660,
+  "nom": "La Febró"
+ },
+ {
+  "codi": 1661,
+  "nom": "La Figuera"
+ },
+ {
+  "codi": 1454,
+  "nom": "La Floresta"
+ },
+ {
+  "codi": 1457,
+  "nom": "La Fuliola"
+ },
+ {
+  "codi": 1666,
+  "nom": "La Galera"
+ },
+ {
+  "codi": 929,
+  "nom": "La Garriga"
+ },
+ {
+  "codi": 935,
+  "nom": "La Granada"
+ },
+ {
+  "codi": 1462,
+  "nom": "La Granadella"
+ },
+ {
+  "codi": 1463,
+  "nom": "La Granja d'Escarp"
+ },
+ {
+  "codi": 1594,
+  "nom": "La Guingueta d'Àneu"
+ },
+ {
+  "codi": 1232,
+  "nom": "La Jonquera"
+ },
+ {
+  "codi": 945,
+  "nom": "La Llacuna"
+ },
+ {
+  "codi": 946,
+  "nom": "La Llagosta"
+ },
+ {
+  "codi": 1683,
+  "nom": "La Masó"
+ },
+ {
+  "codi": 1492,
+  "nom": "La Molsosa"
+ },
+ {
+  "codi": 1698,
+  "nom": "La Morera de Montsant"
+ },
+ {
+  "codi": 983,
+  "nom": "La Nou de Berguedà"
+ },
+ {
+  "codi": 1699,
+  "nom": "La Nou de Gaià"
+ },
+ {
+  "codi": 10779,
+  "nom": "La Palma de Cervelló"
+ },
+ {
+  "codi": 1701,
+  "nom": "La Palma d'Ebre"
+ },
+ {
+  "codi": 1272,
+  "nom": "La Pera"
+ },
+ {
+  "codi": 1520,
+  "nom": "La Pobla de Cérvoles"
+ },
+ {
+  "codi": 1006,
+  "nom": "La Pobla de Claramunt"
+ },
+ {
+  "codi": 1007,
+  "nom": "La Pobla de Lillet"
+ },
+ {
+  "codi": 1711,
+  "nom": "La Pobla de Mafumet"
+ },
+ {
+  "codi": 1712,
+  "nom": "La Pobla de Massaluca"
+ },
+ {
+  "codi": 1713,
+  "nom": "La Pobla de Montornès"
+ },
+ {
+  "codi": 1522,
+  "nom": "La Pobla de Segur"
+ },
+ {
+  "codi": 1525,
+  "nom": "La Portella"
+ },
+ {
+  "codi": 1017,
+  "nom": "La Quar"
+ },
+ {
+  "codi": 1726,
+  "nom": "La Riba"
+ },
+ {
+  "codi": 1728,
+  "nom": "La Riera de Gaià"
+ },
+ {
+  "codi": 1021,
+  "nom": "La Roca del Vallès"
+ },
+ {
+  "codi": 1746,
+  "nom": "La Secuita"
+ },
+ {
+  "codi": 1327,
+  "nom": "La Selva de Mar"
+ },
+ {
+  "codi": 1747,
+  "nom": "La Selva del Camp"
+ },
+ {
+  "codi": 1647,
+  "nom": "La Sénia"
+ },
+ {
+  "codi": 1405,
+  "nom": "La Sentiu de Sió"
+ },
+ {
+  "codi": 1547,
+  "nom": "La Seu d'Urgell"
+ },
+ {
+  "codi": 1334,
+  "nom": "La Tallada d'Empordà"
+ },
+ {
+  "codi": 1569,
+  "nom": "La Torre de Cabdella"
+ },
+ {
+  "codi": 1125,
+  "nom": "La Torre de Claramunt"
+ },
+ {
+  "codi": 1753,
+  "nom": "La Torre de Fontaubella"
+ },
+ {
+  "codi": 1754,
+  "nom": "La Torre de L'Espanyol"
+ },
+ {
+  "codi": 1165,
+  "nom": "La Vajol"
+ },
+ {
+  "codi": 1347,
+  "nom": "La Vall de Bianya"
+ },
+ {
+  "codi": 1346,
+  "nom": "La Vall d'En Bas"
+ },
+ {
+  "codi": 1600,
+  "nom": "La Vansa I Fórnols"
+ },
+ {
+  "codi": 1775,
+  "nom": "La Vilella Alta"
+ },
+ {
+  "codi": 1776,
+  "nom": "La Vilella Baixa"
+ },
+ {
+  "codi": 1379,
+  "nom": "L'Albagés"
+ },
+ {
+  "codi": 1382,
+  "nom": "L'Albi"
+ },
+ {
+  "codi": 1606,
+  "nom": "L'Albiol"
+ },
+ {
+  "codi": 1784,
+  "nom": "L'Aldea"
+ },
+ {
+  "codi": 1610,
+  "nom": "L'Aleixar"
+ },
+ {
+  "codi": 1616,
+  "nom": "L'Ametlla de Mar"
+ },
+ {
+  "codi": 846,
+  "nom": "L'Ametlla del Vallès"
+ },
+ {
+  "codi": 1786,
+  "nom": "L'Ampolla"
+ },
+ {
+  "codi": 1619,
+  "nom": "L'Arboç"
+ },
+ {
+  "codi": 1620,
+  "nom": "L'Argentera"
+ },
+ {
+  "codi": 1162,
+  "nom": "L'Armentera"
+ },
+ {
+  "codi": 1477,
+  "nom": "Les"
+ },
+ {
+  "codi": 1407,
+  "nom": "Les Avellanes I Santa Linya"
+ },
+ {
+  "codi": 1427,
+  "nom": "Les Borges Blanques"
+ },
+ {
+  "codi": 1634,
+  "nom": "Les Borges del Camp"
+ },
+ {
+  "codi": 868,
+  "nom": "Les Cabanyes"
+ },
+ {
+  "codi": 927,
+  "nom": "Les Franqueses del Vallès"
+ },
+ {
+  "codi": 1242,
+  "nom": "Les Llosses"
+ },
+ {
+  "codi": 957,
+  "nom": "Les Masies de Roda"
+ },
+ {
+  "codi": 958,
+  "nom": "Les Masies de Voltregà"
+ },
+ {
+  "codi": 1506,
+  "nom": "Les Oluges"
+ },
+ {
+  "codi": 1707,
+  "nom": "Les Piles"
+ },
+ {
+  "codi": 1274,
+  "nom": "Les Planes d'Hostoles"
+ },
+ {
+  "codi": 1280,
+  "nom": "Les Preses"
+ },
+ {
+  "codi": 1597,
+  "nom": "Les Valls d'Aguilar"
+ },
+ {
+  "codi": 1577,
+  "nom": "Les Valls de Valira"
+ },
+ {
+  "codi": 1209,
+  "nom": "L'Escala"
+ },
+ {
+  "codi": 1447,
+  "nom": "L'Espluga Calba"
+ },
+ {
+  "codi": 1657,
+  "nom": "L'Espluga de Francolí"
+ },
+ {
+  "codi": 919,
+  "nom": "L'Espunyola"
+ },
+ {
+  "codi": 1093,
+  "nom": "L'Esquirol"
+ },
+ {
+  "codi": 920,
+  "nom": "L'Estany"
+ },
+ {
+  "codi": 942,
+  "nom": "L'Hospitalet de Llobregat"
+ },
+ {
+  "codi": 1478,
+  "nom": "Linyola"
+ },
+ {
+  "codi": 1234,
+  "nom": "Lladó"
+ },
+ {
+  "codi": 1479,
+  "nom": "Lladorre"
+ },
+ {
+  "codi": 1480,
+  "nom": "Lladurs"
+ },
+ {
+  "codi": 1235,
+  "nom": "Llagostera"
+ },
+ {
+  "codi": 1236,
+  "nom": "Llambilles"
+ },
+ {
+  "codi": 1237,
+  "nom": "Llanars"
+ },
+ {
+  "codi": 1238,
+  "nom": "Llançà"
+ },
+ {
+  "codi": 1481,
+  "nom": "Llardecans"
+ },
+ {
+  "codi": 1482,
+  "nom": "Llavorsí"
+ },
+ {
+  "codi": 1476,
+  "nom": "Lleida"
+ },
+ {
+  "codi": 1239,
+  "nom": "Llers"
+ },
+ {
+  "codi": 1483,
+  "nom": "Lles de Cerdanya"
+ },
+ {
+  "codi": 948,
+  "nom": "Lliçà d'Amunt"
+ },
+ {
+  "codi": 949,
+  "nom": "Lliçà de Vall"
+ },
+ {
+  "codi": 1484,
+  "nom": "Llimiana"
+ },
+ {
+  "codi": 947,
+  "nom": "Llinars del Vallès"
+ },
+ {
+  "codi": 1240,
+  "nom": "Llívia"
+ },
+ {
+  "codi": 1485,
+  "nom": "Llobera"
+ },
+ {
+  "codi": 1676,
+  "nom": "Llorac"
+ },
+ {
+  "codi": 1677,
+  "nom": "Llorenç del Penedès"
+ },
+ {
+  "codi": 1241,
+  "nom": "Lloret de Mar"
+ },
+ {
+  "codi": 950,
+  "nom": "Lluçà"
+ },
+ {
+  "codi": 1248,
+  "nom": "Maçanet de Cabrenys"
+ },
+ {
+  "codi": 1249,
+  "nom": "Maçanet de la Selva"
+ },
+ {
+  "codi": 1243,
+  "nom": "Madremanya"
+ },
+ {
+  "codi": 1244,
+  "nom": "Maià de Montcal"
+ },
+ {
+  "codi": 1489,
+  "nom": "Maials"
+ },
+ {
+  "codi": 1486,
+  "nom": "Maldà"
+ },
+ {
+  "codi": 951,
+  "nom": "Malgrat de Mar"
+ },
+ {
+  "codi": 952,
+  "nom": "Malla"
+ },
+ {
+  "codi": 953,
+  "nom": "Manlleu"
+ },
+ {
+  "codi": 954,
+  "nom": "Manresa"
+ },
+ {
+  "codi": 1679,
+  "nom": "Marçà"
+ },
+ {
+  "codi": 1678,
+  "nom": "Margalef"
+ },
+ {
+  "codi": 1081,
+  "nom": "Marganell"
+ },
+ {
+  "codi": 955,
+  "nom": "Martorell"
+ },
+ {
+  "codi": 956,
+  "nom": "Martorelles"
+ },
+ {
+  "codi": 1680,
+  "nom": "Mas de Barberans"
+ },
+ {
+  "codi": 1246,
+  "nom": "Masarac"
+ },
+ {
+  "codi": 1681,
+  "nom": "Masdenverge"
+ },
+ {
+  "codi": 1682,
+  "nom": "Masllorenç"
+ },
+ {
+  "codi": 1684,
+  "nom": "Maspujols"
+ },
+ {
+  "codi": 960,
+  "nom": "Masquefa"
+ },
+ {
+  "codi": 1487,
+  "nom": "Massalcoreig"
+ },
+ {
+  "codi": 1247,
+  "nom": "Massanes"
+ },
+ {
+  "codi": 1488,
+  "nom": "Massoteres"
+ },
+ {
+  "codi": 961,
+  "nom": "Matadepera"
+ },
+ {
+  "codi": 962,
+  "nom": "Mataró"
+ },
+ {
+  "codi": 963,
+  "nom": "Mediona"
+ },
+ {
+  "codi": 1490,
+  "nom": "Menàrguens"
+ },
+ {
+  "codi": 1245,
+  "nom": "Meranges"
+ },
+ {
+  "codi": 1250,
+  "nom": "Mieres"
+ },
+ {
+  "codi": 1491,
+  "nom": "Miralcamp"
+ },
+ {
+  "codi": 1687,
+  "nom": "Miravet"
+ },
+ {
+  "codi": 979,
+  "nom": "Moià"
+ },
+ {
+  "codi": 964,
+  "nom": "Molins de Rei"
+ },
+ {
+  "codi": 1493,
+  "nom": "Mollerussa"
+ },
+ {
+  "codi": 1251,
+  "nom": "Mollet de Peralada"
+ },
+ {
+  "codi": 965,
+  "nom": "Mollet del Vallès"
+ },
+ {
+  "codi": 1252,
+  "nom": "Molló"
+ },
+ {
+  "codi": 1371,
+  "nom": "Monells Cruilles"
+ },
+ {
+  "codi": 969,
+  "nom": "Monistrol de Calders"
+ },
+ {
+  "codi": 968,
+  "nom": "Monistrol de Montserrat"
+ },
+ {
+  "codi": 1253,
+  "nom": "Montagut"
+ },
+ {
+  "codi": 1689,
+  "nom": "Montblanc"
+ },
+ {
+  "codi": 1690,
+  "nom": "Montbrió del Camp"
+ },
+ {
+  "codi": 966,
+  "nom": "Montcada I Reixac"
+ },
+ {
+  "codi": 971,
+  "nom": "Montclar"
+ },
+ {
+  "codi": 1495,
+  "nom": "Montellà i Martinet"
+ },
+ {
+  "codi": 972,
+  "nom": "Montesquiu"
+ },
+ {
+  "codi": 1496,
+  "nom": "Montferrer I Castellbò"
+ },
+ {
+  "codi": 1691,
+  "nom": "Montferri"
+ },
+ {
+  "codi": 1494,
+  "nom": "Montgai"
+ },
+ {
+  "codi": 967,
+  "nom": "Montgat"
+ },
+ {
+  "codi": 973,
+  "nom": "Montmajor"
+ },
+ {
+  "codi": 974,
+  "nom": "Montmaneu"
+ },
+ {
+  "codi": 976,
+  "nom": "Montmeló"
+ },
+ {
+  "codi": 1498,
+  "nom": "Montoliu de Lleida"
+ },
+ {
+  "codi": 1497,
+  "nom": "Montoliu de Segarra"
+ },
+ {
+  "codi": 1499,
+  "nom": "Montornès de Segarra"
+ },
+ {
+  "codi": 977,
+  "nom": "Montornès del Vallès"
+ },
+ {
+  "codi": 1693,
+  "nom": "Mont-Ral"
+ },
+ {
+  "codi": 1254,
+  "nom": "Mont-Ras"
+ },
+ {
+  "codi": 1694,
+  "nom": "Mont-Roig del Camp"
+ },
+ {
+  "codi": 978,
+  "nom": "Montseny"
+ },
+ {
+  "codi": 1695,
+  "nom": "Móra d'Ebre"
+ },
+ {
+  "codi": 1696,
+  "nom": "Móra La Nova"
+ },
+ {
+  "codi": 970,
+  "nom": "Muntanyola"
+ },
+ {
+  "codi": 980,
+  "nom": "Mura"
+ },
+ {
+  "codi": 1500,
+  "nom": "Nalec"
+ },
+ {
+  "codi": 1397,
+  "nom": "Naut Aran"
+ },
+ {
+  "codi": 981,
+  "nom": "Navarcles"
+ },
+ {
+  "codi": 982,
+  "nom": "Navàs"
+ },
+ {
+  "codi": 1255,
+  "nom": "Navata"
+ },
+ {
+  "codi": 1501,
+  "nom": "Navès"
+ },
+ {
+  "codi": 1700,
+  "nom": "Nulles"
+ },
+ {
+  "codi": 1502,
+  "nom": "Odèn"
+ },
+ {
+  "codi": 984,
+  "nom": "Òdena"
+ },
+ {
+  "codi": 1256,
+  "nom": "Ogassa"
+ },
+ {
+  "codi": 986,
+  "nom": "Olèrdola"
+ },
+ {
+  "codi": 987,
+  "nom": "Olesa de Bonesvalls"
+ },
+ {
+  "codi": 988,
+  "nom": "Olesa de Montserrat"
+ },
+ {
+  "codi": 1503,
+  "nom": "Oliana"
+ },
+ {
+  "codi": 1504,
+  "nom": "Oliola"
+ },
+ {
+  "codi": 1505,
+  "nom": "Olius"
+ },
+ {
+  "codi": 989,
+  "nom": "Olivella"
+ },
+ {
+  "codi": 990,
+  "nom": "Olost"
+ },
+ {
+  "codi": 1257,
+  "nom": "Olot"
+ },
+ {
+  "codi": 985,
+  "nom": "Olvan"
+ },
+ {
+  "codi": 1258,
+  "nom": "Ordis"
+ },
+ {
+  "codi": 1509,
+  "nom": "Organyà"
+ },
+ {
+  "codi": 991,
+  "nom": "Orís"
+ },
+ {
+  "codi": 992,
+  "nom": "Oristà"
+ },
+ {
+  "codi": 993,
+  "nom": "Orpí"
+ },
+ {
+  "codi": 994,
+  "nom": "Orrius (Òrrius)"
+ },
+ {
+  "codi": 1510,
+  "nom": "Os de Balaguer"
+ },
+ {
+  "codi": 1259,
+  "nom": "Osor"
+ },
+ {
+  "codi": 1511,
+  "nom": "Ossó de Sió"
+ },
+ {
+  "codi": 995,
+  "nom": "Pacs del Penedès"
+ },
+ {
+  "codi": 996,
+  "nom": "Palafolls"
+ },
+ {
+  "codi": 1260,
+  "nom": "Palafrugell"
+ },
+ {
+  "codi": 1261,
+  "nom": "Palamós"
+ },
+ {
+  "codi": 1262,
+  "nom": "Palau de Santa Eulàlia"
+ },
+ {
+  "codi": 1264,
+  "nom": "Palau-Sator"
+ },
+ {
+  "codi": 1263,
+  "nom": "Palau-Saverdera"
+ },
+ {
+  "codi": 997,
+  "nom": "Palau-solità i Plegamans"
+ },
+ {
+  "codi": 998,
+  "nom": "Pallejà"
+ },
+ {
+  "codi": 1266,
+  "nom": "Palol de Revardit"
+ },
+ {
+  "codi": 1267,
+  "nom": "Pals"
+ },
+ {
+  "codi": 1268,
+  "nom": "Pardines"
+ },
+ {
+  "codi": 1000,
+  "nom": "Parets del Vallès"
+ },
+ {
+  "codi": 1269,
+  "nom": "Parlavà"
+ },
+ {
+  "codi": 1703,
+  "nom": "Passanant"
+ },
+ {
+  "codi": 1270,
+  "nom": "Pau"
+ },
+ {
+  "codi": 1704,
+  "nom": "Paüls"
+ },
+ {
+  "codi": 1271,
+  "nom": "Pedret I Marzà"
+ },
+ {
+  "codi": 1515,
+  "nom": "Penelles"
+ },
+ {
+  "codi": 1001,
+  "nom": "Perafita"
+ },
+ {
+  "codi": 1705,
+  "nom": "Perafort"
+ },
+ {
+  "codi": 1273,
+  "nom": "Peralada"
+ },
+ {
+  "codi": 1516,
+  "nom": "Peramola"
+ },
+ {
+  "codi": 1002,
+  "nom": "Piera"
+ },
+ {
+  "codi": 1004,
+  "nom": "Pineda de Mar"
+ },
+ {
+  "codi": 1517,
+  "nom": "Pinell de Solsonès"
+ },
+ {
+  "codi": 1518,
+  "nom": "Pinós"
+ },
+ {
+  "codi": 1709,
+  "nom": "Pira"
+ },
+ {
+  "codi": 1275,
+  "nom": "Planoles"
+ },
+ {
+  "codi": 1714,
+  "nom": "Poboleda"
+ },
+ {
+  "codi": 1008,
+  "nom": "Polinyà"
+ },
+ {
+  "codi": 1276,
+  "nom": "Pont de Molins"
+ },
+ {
+  "codi": 1743,
+  "nom": "Pontils"
+ },
+ {
+  "codi": 1009,
+  "nom": "Pontons"
+ },
+ {
+  "codi": 1277,
+  "nom": "Pontós"
+ },
+ {
+  "codi": 1523,
+  "nom": "Ponts"
+ },
+ {
+  "codi": 1278,
+  "nom": "Porqueres"
+ },
+ {
+  "codi": 1716,
+  "nom": "Porrera"
+ },
+ {
+  "codi": 1279,
+  "nom": "Portbou"
+ },
+ {
+  "codi": 1717,
+  "nom": "Pradell de La Teixeta"
+ },
+ {
+  "codi": 1718,
+  "nom": "Prades"
+ },
+ {
+  "codi": 1719,
+  "nom": "Prat de Comte"
+ },
+ {
+  "codi": 1720,
+  "nom": "Pratdip"
+ },
+ {
+  "codi": 1012,
+  "nom": "Prats de Lluçanès"
+ },
+ {
+  "codi": 1526,
+  "nom": "Prats I Sansor"
+ },
+ {
+  "codi": 1527,
+  "nom": "Preixana"
+ },
+ {
+  "codi": 1528,
+  "nom": "Preixens"
+ },
+ {
+  "codi": 1069,
+  "nom": "Premià de Dalt"
+ },
+ {
+  "codi": 1013,
+  "nom": "Premià de Mar"
+ },
+ {
+  "codi": 1529,
+  "nom": "Prullans"
+ },
+ {
+  "codi": 1282,
+  "nom": "Puigcerdà"
+ },
+ {
+  "codi": 1014,
+  "nom": "Puigdàlber"
+ },
+ {
+  "codi": 1530,
+  "nom": "Puiggròs"
+ },
+ {
+  "codi": 1721,
+  "nom": "Puigpelat"
+ },
+ {
+  "codi": 1015,
+  "nom": "Puig-Reig"
+ },
+ {
+  "codi": 1531,
+  "nom": "Puigverd d'Agramunt"
+ },
+ {
+  "codi": 1532,
+  "nom": "Puigverd de Lleida"
+ },
+ {
+  "codi": 1016,
+  "nom": "Pujalt"
+ },
+ {
+  "codi": 1283,
+  "nom": "Quart"
+ },
+ {
+  "codi": 1193,
+  "nom": "Queralbs"
+ },
+ {
+  "codi": 1722,
+  "nom": "Querol"
+ },
+ {
+  "codi": 1284,
+  "nom": "Rabós"
+ },
+ {
+  "codi": 1018,
+  "nom": "Rajadell"
+ },
+ {
+  "codi": 1723,
+  "nom": "Rasquera"
+ },
+ {
+  "codi": 1285,
+  "nom": "Regencós"
+ },
+ {
+  "codi": 1019,
+  "nom": "Rellinars"
+ },
+ {
+  "codi": 1724,
+  "nom": "Renau"
+ },
+ {
+  "codi": 1725,
+  "nom": "Reus"
+ },
+ {
+  "codi": 1533,
+  "nom": "Rialp"
+ },
+ {
+  "codi": 1727,
+  "nom": "Riba-Roja d'Ebre"
+ },
+ {
+  "codi": 1596,
+  "nom": "Ribera d'Ondara"
+ },
+ {
+  "codi": 1534,
+  "nom": "Ribera d'Urgellet"
+ },
+ {
+  "codi": 1286,
+  "nom": "Ribes de Freser"
+ },
+ {
+  "codi": 1287,
+  "nom": "Riells I Viabrea"
+ },
+ {
+  "codi": 1535,
+  "nom": "Riner"
+ },
+ {
+  "codi": 1288,
+  "nom": "Ripoll"
+ },
+ {
+  "codi": 1020,
+  "nom": "Ripollet"
+ },
+ {
+  "codi": 10839,
+  "nom": "Riu de Cerdanya"
+ },
+ {
+  "codi": 1289,
+  "nom": "Riudarenes"
+ },
+ {
+  "codi": 1290,
+  "nom": "Riudaura"
+ },
+ {
+  "codi": 1729,
+  "nom": "Riudecanyes"
+ },
+ {
+  "codi": 1730,
+  "nom": "Riudecols"
+ },
+ {
+  "codi": 1291,
+  "nom": "Riudellots de la Selva"
+ },
+ {
+  "codi": 1731,
+  "nom": "Riudoms"
+ },
+ {
+  "codi": 1292,
+  "nom": "Riumors"
+ },
+ {
+  "codi": 1732,
+  "nom": "Rocafort de Queralt"
+ },
+ {
+  "codi": 1733,
+  "nom": "Roda de Barà"
+ },
+ {
+  "codi": 1023,
+  "nom": "Roda de Ter"
+ },
+ {
+  "codi": 1734,
+  "nom": "Rodonyà"
+ },
+ {
+  "codi": 1735,
+  "nom": "Roquetes"
+ },
+ {
+  "codi": 1293,
+  "nom": "Roses"
+ },
+ {
+  "codi": 1536,
+  "nom": "Rosselló"
+ },
+ {
+  "codi": 1024,
+  "nom": "Rubí"
+ },
+ {
+  "codi": 1025,
+  "nom": "Rubió"
+ },
+ {
+  "codi": 1294,
+  "nom": "Rupià"
+ },
+ {
+  "codi": 1148,
+  "nom": "Rupit I Pruit"
+ },
+ {
+  "codi": 1026,
+  "nom": "Sabadell"
+ },
+ {
+  "codi": 1027,
+  "nom": "Sagàs"
+ },
+ {
+  "codi": 1537,
+  "nom": "Salàs de Pallars"
+ },
+ {
+  "codi": 1029,
+  "nom": "Saldes"
+ },
+ {
+  "codi": 1295,
+  "nom": "Sales de Llierca"
+ },
+ {
+  "codi": 1030,
+  "nom": "Sallent"
+ },
+ {
+  "codi": 1737,
+  "nom": "Salomó"
+ },
+ {
+  "codi": 1785,
+  "nom": "Salou"
+ },
+ {
+  "codi": 1296,
+  "nom": "Salt"
+ },
+ {
+  "codi": 1538,
+  "nom": "Sanaüja"
+ },
+ {
+  "codi": 1033,
+  "nom": "Sant Adrià de Besòs"
+ },
+ {
+  "codi": 1034,
+  "nom": "Sant Agustí de Lluçanès"
+ },
+ {
+  "codi": 1035,
+  "nom": "Sant Andreu de la Barca"
+ },
+ {
+  "codi": 1036,
+  "nom": "Sant Andreu de Llavaneres"
+ },
+ {
+  "codi": 1297,
+  "nom": "Sant Andreu Salou"
+ },
+ {
+  "codi": 1322,
+  "nom": "Sant Aniol de Finestres"
+ },
+ {
+  "codi": 1037,
+  "nom": "Sant Antoni de Vilamajor"
+ },
+ {
+  "codi": 1038,
+  "nom": "Sant Bartomeu del Grau"
+ },
+ {
+  "codi": 1039,
+  "nom": "Sant Boi de Llobregat"
+ },
+ {
+  "codi": 1040,
+  "nom": "Sant Boi de Lluçanès"
+ },
+ {
+  "codi": 1738,
+  "nom": "Sant Carles de La Ràpita"
+ },
+ {
+  "codi": 1042,
+  "nom": "Sant Cebrià de Vallalta"
+ },
+ {
+  "codi": 1041,
+  "nom": "Sant Celoni"
+ },
+ {
+  "codi": 1043,
+  "nom": "Sant Climent de Llobregat"
+ },
+ {
+  "codi": 1298,
+  "nom": "Sant Climent Sescebes"
+ },
+ {
+  "codi": 1044,
+  "nom": "Sant Cugat del Vallès"
+ },
+ {
+  "codi": 1045,
+  "nom": "Sant Cugat Sesgarrigues"
+ },
+ {
+  "codi": 1542,
+  "nom": "Sant Esteve de La Sarga"
+ },
+ {
+  "codi": 1046,
+  "nom": "Sant Esteve de Palautordera"
+ },
+ {
+  "codi": 1047,
+  "nom": "Sant Esteve Sesrovires"
+ },
+ {
+  "codi": 1299,
+  "nom": "Sant Feliu de Buixalleu"
+ },
+ {
+  "codi": 1049,
+  "nom": "Sant Feliu de Codines"
+ },
+ {
+  "codi": 1300,
+  "nom": "Sant Feliu de Guíxols"
+ },
+ {
+  "codi": 1050,
+  "nom": "Sant Feliu de Llobregat"
+ },
+ {
+  "codi": 1301,
+  "nom": "Sant Feliu de Pallerols"
+ },
+ {
+  "codi": 1051,
+  "nom": "Sant Feliu Sasserra"
+ },
+ {
+  "codi": 1302,
+  "nom": "Sant Ferriol"
+ },
+ {
+  "codi": 1048,
+  "nom": "Sant Fost de Campsentelles"
+ },
+ {
+  "codi": 1052,
+  "nom": "Sant Fruitós de Bages"
+ },
+ {
+  "codi": 1303,
+  "nom": "Sant Gregori"
+ },
+ {
+  "codi": 1539,
+  "nom": "Sant Guim de Freixenet"
+ },
+ {
+  "codi": 1543,
+  "nom": "Sant Guim de La Plana"
+ },
+ {
+  "codi": 1304,
+  "nom": "Sant Hilari Sacalm"
+ },
+ {
+  "codi": 1054,
+  "nom": "Sant Hipòlit de Voltregà"
+ },
+ {
+  "codi": 1032,
+  "nom": "Sant Iscle de Vallalta"
+ },
+ {
+  "codi": 1055,
+  "nom": "Sant Jaume de Frontanyà"
+ },
+ {
+  "codi": 1305,
+  "nom": "Sant Jaume de Llierca"
+ },
+ {
+  "codi": 1739,
+  "nom": "Sant Jaume Dels Domenys"
+ },
+ {
+  "codi": 1782,
+  "nom": "Sant Jaume d'Enveja"
+ },
+ {
+  "codi": 1307,
+  "nom": "Sant Joan de les Abadesses"
+ },
+ {
+  "codi": 1308,
+  "nom": "Sant Joan de Mollet"
+ },
+ {
+  "codi": 1057,
+  "nom": "Sant Joan de Vilatorrada"
+ },
+ {
+  "codi": 1056,
+  "nom": "Sant Joan Despí"
+ },
+ {
+  "codi": 1324,
+  "nom": "Sant Joan Les Fonts"
+ },
+ {
+  "codi": 1306,
+  "nom": "Sant Jordi Desvalls"
+ },
+ {
+  "codi": 1150,
+  "nom": "Sant Julià de Cerdanyola"
+ },
+ {
+  "codi": 1309,
+  "nom": "Sant Julià de Ramis"
+ },
+ {
+  "codi": 1059,
+  "nom": "Sant Julià de Vilatorta"
+ },
+ {
+  "codi": 1373,
+  "nom": "Sant Julià del Llor I Bonmatí"
+ },
+ {
+  "codi": 1060,
+  "nom": "Sant Just Desvern"
+ },
+ {
+  "codi": 1311,
+  "nom": "Sant Llorenç de La Muga"
+ },
+ {
+  "codi": 1540,
+  "nom": "Sant Llorenç de Morunys"
+ },
+ {
+  "codi": 1061,
+  "nom": "Sant Llorenç d'Hortons"
+ },
+ {
+  "codi": 1062,
+  "nom": "Sant Llorenç Savall"
+ },
+ {
+  "codi": 1064,
+  "nom": "Sant Martí d'Albars"
+ },
+ {
+  "codi": 1063,
+  "nom": "Sant Martí de Centelles"
+ },
+ {
+  "codi": 1312,
+  "nom": "Sant Martí de Llémena"
+ },
+ {
+  "codi": 1593,
+  "nom": "Sant Martí de Riucorb"
+ },
+ {
+  "codi": 1065,
+  "nom": "Sant Martí de Tous"
+ },
+ {
+  "codi": 1066,
+  "nom": "Sant Martí Sarroca"
+ },
+ {
+  "codi": 1067,
+  "nom": "Sant Martí Sesgueioles"
+ },
+ {
+  "codi": 1313,
+  "nom": "Sant Martí Vell"
+ },
+ {
+  "codi": 1068,
+  "nom": "Sant Mateu de Bages"
+ },
+ {
+  "codi": 1314,
+  "nom": "Sant Miquel de Campmajor"
+ },
+ {
+  "codi": 1315,
+  "nom": "Sant Miquel de Fluvià"
+ },
+ {
+  "codi": 1316,
+  "nom": "Sant Mori"
+ },
+ {
+  "codi": 1317,
+  "nom": "Sant Pau de Segúries"
+ },
+ {
+  "codi": 1070,
+  "nom": "Sant Pere de Ribes"
+ },
+ {
+  "codi": 1071,
+  "nom": "Sant Pere de Riudebitlles"
+ },
+ {
+  "codi": 1072,
+  "nom": "Sant Pere de Torelló"
+ },
+ {
+  "codi": 1073,
+  "nom": "Sant Pere de Vilamajor"
+ },
+ {
+  "codi": 1318,
+  "nom": "Sant Pere Pescador"
+ },
+ {
+  "codi": 1028,
+  "nom": "Sant Pere Sallavinera"
+ },
+ {
+  "codi": 1074,
+  "nom": "Sant Pol de Mar"
+ },
+ {
+  "codi": 1075,
+  "nom": "Sant Quintí de Mediona"
+ },
+ {
+  "codi": 1076,
+  "nom": "Sant Quirze de Besora"
+ },
+ {
+  "codi": 1077,
+  "nom": "Sant Quirze del Vallès"
+ },
+ {
+  "codi": 1078,
+  "nom": "Sant Quirze Safaja"
+ },
+ {
+  "codi": 1541,
+  "nom": "Sant Ramon"
+ },
+ {
+  "codi": 1079,
+  "nom": "Sant Sadurní d'Anoia"
+ },
+ {
+  "codi": 1080,
+  "nom": "Sant Sadurní d'Osormort"
+ },
+ {
+  "codi": 939,
+  "nom": "Sant Salvador de Guardiola"
+ },
+ {
+  "codi": 1101,
+  "nom": "Sant Vicenç de Castellet"
+ },
+ {
+  "codi": 1103,
+  "nom": "Sant Vicenç de Montalt"
+ },
+ {
+  "codi": 1104,
+  "nom": "Sant Vicenç de Torelló"
+ },
+ {
+  "codi": 1102,
+  "nom": "Sant Vicenç dels Horts"
+ },
+ {
+  "codi": 1740,
+  "nom": "Santa Bàrbara"
+ },
+ {
+  "codi": 1082,
+  "nom": "Santa Cecília de Voltregà"
+ },
+ {
+  "codi": 1083,
+  "nom": "Santa Coloma de Cervelló"
+ },
+ {
+  "codi": 1319,
+  "nom": "Santa Coloma de Farners"
+ },
+ {
+  "codi": 1084,
+  "nom": "Santa Coloma de Gramenet"
+ },
+ {
+  "codi": 1741,
+  "nom": "Santa Coloma de Queralt"
+ },
+ {
+  "codi": 1320,
+  "nom": "Santa Cristina d'Aro"
+ },
+ {
+  "codi": 1085,
+  "nom": "Santa Eugènia de Berga"
+ },
+ {
+  "codi": 1086,
+  "nom": "Santa Eulàlia de Riuprimer"
+ },
+ {
+  "codi": 1087,
+  "nom": "Santa Eulàlia de Ronçana"
+ },
+ {
+  "codi": 1088,
+  "nom": "Santa Fe del Penedès"
+ },
+ {
+  "codi": 1321,
+  "nom": "Santa Llogaia d'Àlguema"
+ },
+ {
+  "codi": 1089,
+  "nom": "Santa Margarida de Montbui"
+ },
+ {
+  "codi": 1090,
+  "nom": "Santa Margarida i Els Monjos"
+ },
+ {
+  "codi": 1092,
+  "nom": "Santa Maria de Besora"
+ },
+ {
+  "codi": 1095,
+  "nom": "Santa Maria de Martorelles"
+ },
+ {
+  "codi": 1094,
+  "nom": "Santa Maria de Merlès"
+ },
+ {
+  "codi": 1096,
+  "nom": "Santa Maria de Miralles"
+ },
+ {
+  "codi": 1098,
+  "nom": "Santa Maria de Palautordera"
+ },
+ {
+  "codi": 1097,
+  "nom": "Santa Maria d'Oló"
+ },
+ {
+  "codi": 1742,
+  "nom": "Santa Oliva"
+ },
+ {
+  "codi": 1323,
+  "nom": "Santa Pau"
+ },
+ {
+  "codi": 1099,
+  "nom": "Santa Perpètua de Mogoda"
+ },
+ {
+  "codi": 1100,
+  "nom": "Santa Susanna"
+ },
+ {
+  "codi": 1031,
+  "nom": "Santpedor"
+ },
+ {
+  "codi": 1744,
+  "nom": "Sarral"
+ },
+ {
+  "codi": 1325,
+  "nom": "Sarrià de Ter"
+ },
+ {
+  "codi": 1545,
+  "nom": "Sarroca de Bellera"
+ },
+ {
+  "codi": 1544,
+  "nom": "Sarroca de Lleida"
+ },
+ {
+  "codi": 1326,
+  "nom": "Saus"
+ },
+ {
+  "codi": 1745,
+  "nom": "Savallà del Comtat"
+ },
+ {
+  "codi": 1748,
+  "nom": "Senan"
+ },
+ {
+  "codi": 1546,
+  "nom": "Senterada"
+ },
+ {
+  "codi": 1106,
+  "nom": "Sentmenat"
+ },
+ {
+  "codi": 1329,
+  "nom": "Serinyà"
+ },
+ {
+  "codi": 1548,
+  "nom": "Seròs"
+ },
+ {
+  "codi": 1330,
+  "nom": "Serra de Daró"
+ },
+ {
+  "codi": 1331,
+  "nom": "Setcases"
+ },
+ {
+  "codi": 1108,
+  "nom": "Seva"
+ },
+ {
+  "codi": 1549,
+  "nom": "Sidamon"
+ },
+ {
+  "codi": 1332,
+  "nom": "Sils"
+ },
+ {
+  "codi": 1109,
+  "nom": "Sitges"
+ },
+ {
+  "codi": 1201,
+  "nom": "Siurana"
+ },
+ {
+  "codi": 1110,
+  "nom": "Sobremunt"
+ },
+ {
+  "codi": 1749,
+  "nom": "Solivella"
+ },
+ {
+  "codi": 1551,
+  "nom": "Solsona"
+ },
+ {
+  "codi": 1111,
+  "nom": "Sora"
+ },
+ {
+  "codi": 1552,
+  "nom": "Soriguera"
+ },
+ {
+  "codi": 1553,
+  "nom": "Sort"
+ },
+ {
+  "codi": 1554,
+  "nom": "Soses"
+ },
+ {
+  "codi": 1112,
+  "nom": "Subirats"
+ },
+ {
+  "codi": 1555,
+  "nom": "Sudanell"
+ },
+ {
+  "codi": 1556,
+  "nom": "Sunyer"
+ },
+ {
+  "codi": 1113,
+  "nom": "Súria"
+ },
+ {
+  "codi": 1333,
+  "nom": "Susqueda"
+ },
+ {
+  "codi": 1115,
+  "nom": "Tagamanent"
+ },
+ {
+  "codi": 1116,
+  "nom": "Talamanca"
+ },
+ {
+  "codi": 1557,
+  "nom": "Talarn"
+ },
+ {
+  "codi": 1558,
+  "nom": "Talavera"
+ },
+ {
+  "codi": 1117,
+  "nom": "Taradell"
+ },
+ {
+  "codi": 1750,
+  "nom": "Tarragona"
+ },
+ {
+  "codi": 1559,
+  "nom": "Tàrrega"
+ },
+ {
+  "codi": 1560,
+  "nom": "Tarrés"
+ },
+ {
+  "codi": 1561,
+  "nom": "Tarroja de Segarra"
+ },
+ {
+  "codi": 1114,
+  "nom": "Tavèrnoles"
+ },
+ {
+  "codi": 1119,
+  "nom": "Tavertet"
+ },
+ {
+  "codi": 1120,
+  "nom": "Teià"
+ },
+ {
+  "codi": 1562,
+  "nom": "Térmens"
+ },
+ {
+  "codi": 1335,
+  "nom": "Terrades"
+ },
+ {
+  "codi": 1118,
+  "nom": "Terrassa"
+ },
+ {
+  "codi": 1121,
+  "nom": "Tiana"
+ },
+ {
+  "codi": 1563,
+  "nom": "Tírvia"
+ },
+ {
+  "codi": 1564,
+  "nom": "Tiurana"
+ },
+ {
+  "codi": 1751,
+  "nom": "Tivenys"
+ },
+ {
+  "codi": 1752,
+  "nom": "Tivissa"
+ },
+ {
+  "codi": 1122,
+  "nom": "Tona"
+ },
+ {
+  "codi": 1565,
+  "nom": "Torà"
+ },
+ {
+  "codi": 1123,
+  "nom": "Tordera"
+ },
+ {
+  "codi": 1124,
+  "nom": "Torelló"
+ },
+ {
+  "codi": 1567,
+  "nom": "Tornabous"
+ },
+ {
+  "codi": 1568,
+  "nom": "Torrebesses"
+ },
+ {
+  "codi": 1755,
+  "nom": "Torredembarra"
+ },
+ {
+  "codi": 1570,
+  "nom": "Torrefarrera"
+ },
+ {
+  "codi": 1598,
+  "nom": "Torrefeta I Florejacs"
+ },
+ {
+  "codi": 1571,
+  "nom": "Torregrossa"
+ },
+ {
+  "codi": 1572,
+  "nom": "Torrelameu"
+ },
+ {
+  "codi": 1126,
+  "nom": "Torrelavit"
+ },
+ {
+  "codi": 1127,
+  "nom": "Torrelles de Foix"
+ },
+ {
+  "codi": 1128,
+  "nom": "Torrelles de Llobregat"
+ },
+ {
+  "codi": 1336,
+  "nom": "Torrent"
+ },
+ {
+  "codi": 1573,
+  "nom": "Torres de Segre"
+ },
+ {
+  "codi": 1574,
+  "nom": "Torre-Serona"
+ },
+ {
+  "codi": 1337,
+  "nom": "Torroella de Fluvià"
+ },
+ {
+  "codi": 1338,
+  "nom": "Torroella de Montgrí"
+ },
+ {
+  "codi": 1756,
+  "nom": "Torroja del Priorat"
+ },
+ {
+  "codi": 1339,
+  "nom": "Tortellà"
+ },
+ {
+  "codi": 1757,
+  "nom": "Tortosa"
+ },
+ {
+  "codi": 1340,
+  "nom": "Toses"
+ },
+ {
+  "codi": 1341,
+  "nom": "Tossa de Mar"
+ },
+ {
+  "codi": 1575,
+  "nom": "Tremp"
+ },
+ {
+  "codi": 1343,
+  "nom": "Ullà"
+ },
+ {
+  "codi": 1129,
+  "nom": "Ullastrell"
+ },
+ {
+  "codi": 1344,
+  "nom": "Ullastret"
+ },
+ {
+  "codi": 1758,
+  "nom": "Ulldecona"
+ },
+ {
+  "codi": 1759,
+  "nom": "Ulldemolins"
+ },
+ {
+  "codi": 1342,
+  "nom": "Ultramort"
+ },
+ {
+  "codi": 1345,
+  "nom": "Urús"
+ },
+ {
+  "codi": 1130,
+  "nom": "Vacarisses"
+ },
+ {
+  "codi": 1413,
+  "nom": "Vall de Boí"
+ },
+ {
+  "codi": 1592,
+  "nom": "Vall de Cardós"
+ },
+ {
+  "codi": 1131,
+  "nom": "Vallbona d'Anoia"
+ },
+ {
+  "codi": 1576,
+  "nom": "Vallbona de Les Monges"
+ },
+ {
+  "codi": 1132,
+  "nom": "Vallcebre"
+ },
+ {
+  "codi": 1760,
+  "nom": "Vallclara"
+ },
+ {
+  "codi": 1578,
+  "nom": "Vallfogona de Balaguer"
+ },
+ {
+  "codi": 1310,
+  "nom": "Vallfogona de Ripollès"
+ },
+ {
+  "codi": 1761,
+  "nom": "Vallfogona de Riucorb"
+ },
+ {
+  "codi": 1133,
+  "nom": "Vallgorguina"
+ },
+ {
+  "codi": 1134,
+  "nom": "Vallirana"
+ },
+ {
+  "codi": 1348,
+  "nom": "Vall-Llobrega"
+ },
+ {
+  "codi": 1762,
+  "nom": "Vallmoll"
+ },
+ {
+  "codi": 1135,
+  "nom": "Vallromanes"
+ },
+ {
+  "codi": 1763,
+  "nom": "Valls"
+ },
+ {
+  "codi": 1764,
+  "nom": "Vandellòs i L'Hospitalet de L'"
+ },
+ {
+  "codi": 1136,
+  "nom": "Veciana"
+ },
+ {
+  "codi": 1349,
+  "nom": "Ventalló"
+ },
+ {
+  "codi": 1579,
+  "nom": "Verdú"
+ },
+ {
+  "codi": 1350,
+  "nom": "Verges"
+ },
+ {
+  "codi": 1766,
+  "nom": "Vespella de Gaià"
+ },
+ {
+  "codi": 1137,
+  "nom": "Vic"
+ },
+ {
+  "codi": 1351,
+  "nom": "Vidrà"
+ },
+ {
+  "codi": 1352,
+  "nom": "Vidreres"
+ },
+ {
+  "codi": 1580,
+  "nom": "Vielha E Mijaran"
+ },
+ {
+  "codi": 1767,
+  "nom": "Vilabella"
+ },
+ {
+  "codi": 1353,
+  "nom": "Vilabertran"
+ },
+ {
+  "codi": 1354,
+  "nom": "Vilablareix"
+ },
+ {
+  "codi": 1138,
+  "nom": "Vilada"
+ },
+ {
+  "codi": 1356,
+  "nom": "Viladamat"
+ },
+ {
+  "codi": 1355,
+  "nom": "Viladasens"
+ },
+ {
+  "codi": 1140,
+  "nom": "Viladecans"
+ },
+ {
+  "codi": 1139,
+  "nom": "Viladecavalls"
+ },
+ {
+  "codi": 1357,
+  "nom": "Vilademuls"
+ },
+ {
+  "codi": 1358,
+  "nom": "Viladrau"
+ },
+ {
+  "codi": 1359,
+  "nom": "Vilafant"
+ },
+ {
+  "codi": 1144,
+  "nom": "Vilafranca del Penedès"
+ },
+ {
+  "codi": 1581,
+  "nom": "Vilagrassa"
+ },
+ {
+  "codi": 1361,
+  "nom": "Vilajuïga"
+ },
+ {
+  "codi": 1777,
+  "nom": "Vilalba Dels Arcs"
+ },
+ {
+  "codi": 1145,
+  "nom": "Vilalba Sasserra"
+ },
+ {
+  "codi": 1582,
+  "nom": "Vilaller"
+ },
+ {
+  "codi": 1362,
+  "nom": "Vilallonga de Ter"
+ },
+ {
+  "codi": 1768,
+  "nom": "Vilallonga del Camp"
+ },
+ {
+  "codi": 1363,
+  "nom": "Vilamacolum"
+ },
+ {
+  "codi": 1364,
+  "nom": "Vilamalla"
+ },
+ {
+  "codi": 1365,
+  "nom": "Vilamaniscle"
+ },
+ {
+  "codi": 1583,
+  "nom": "Vilamòs"
+ },
+ {
+  "codi": 1366,
+  "nom": "Vilanant"
+ },
+ {
+  "codi": 1584,
+  "nom": "Vilanova de Bellpuig"
+ },
+ {
+  "codi": 1590,
+  "nom": "Vilanova de la Barca"
+ },
+ {
+  "codi": 1585,
+  "nom": "Vilanova de L'Aguda"
+ },
+ {
+  "codi": 1586,
+  "nom": "Vilanova de Meià"
+ },
+ {
+  "codi": 1770,
+  "nom": "Vilanova de Prades"
+ },
+ {
+  "codi": 1142,
+  "nom": "Vilanova de Sau"
+ },
+ {
+  "codi": 1587,
+  "nom": "Vilanova de Segrià"
+ },
+ {
+  "codi": 1141,
+  "nom": "Vilanova del Camí"
+ },
+ {
+  "codi": 1149,
+  "nom": "Vilanova del Vallès"
+ },
+ {
+  "codi": 1769,
+  "nom": "Vilanova d'Escornalbou"
+ },
+ {
+  "codi": 1146,
+  "nom": "Vilanova i la Geltrú"
+ },
+ {
+  "codi": 1771,
+  "nom": "Vilaplana"
+ },
+ {
+  "codi": 1772,
+  "nom": "Vila-Rodona"
+ },
+ {
+  "codi": 1367,
+  "nom": "Vila-Sacra"
+ },
+ {
+  "codi": 1588,
+  "nom": "Vila-Sana"
+ },
+ {
+  "codi": 1773,
+  "nom": "Vila-Seca"
+ },
+ {
+  "codi": 1053,
+  "nom": "Vilassar de Dalt"
+ },
+ {
+  "codi": 1058,
+  "nom": "Vilassar de Mar"
+ },
+ {
+  "codi": 1360,
+  "nom": "Vilaür"
+ },
+ {
+  "codi": 1774,
+  "nom": "Vilaverd"
+ },
+ {
+  "codi": 1143,
+  "nom": "Vilobí del Penedès"
+ },
+ {
+  "codi": 1369,
+  "nom": "Vilobí d'Onyar"
+ },
+ {
+  "codi": 1368,
+  "nom": "Vilopriu"
+ },
+ {
+  "codi": 1778,
+  "nom": "Vimbodí"
+ },
+ {
+  "codi": 1591,
+  "nom": "Vinaixa"
+ },
+ {
+  "codi": 1779,
+  "nom": "Vinebre"
+ },
+ {
+  "codi": 1780,
+  "nom": "Vinyols I Els Arcs"
+ },
+ {
+  "codi": 1147,
+  "nom": "Viver I Serrateix"
+ },
+ {
+  "codi": 1655,
+  "nom": "Xerta"
+ }
+]

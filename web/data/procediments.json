@@ -1,0 +1,822 @@
+[
+ {
+  "estat": "actiu",
+  "titol": "CARRER ABADESSA EMMA",
+  "municipi": "Aiguafreda",
+  "limit_inscripcio": "2025-12-03",
+  "llistats_provisionals": "2025-12-09",
+  "fi_allegacions": "2025-12-23",
+  "llistats_definitius": "2026-01-09",
+  "data_sorteig": "2026-01-26",
+  "documents": [
+   {
+    "nom": "LLISTES PROVISIONALS",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20PROVISIONALS6400352978824252937.pdf"
+   },
+   {
+    "nom": "LLISTES DEFINITIVES",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20DEFINITIVES5626151004050756037.pdf"
+   }
+  ],
+  "tipologia": [],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/RESOLUCI%C3%93%20INICI%20I%20BASES%20PROCEDIMENT%20AIGUAFREDA8440667350597084045.pdf",
+     "tipus": "pdf"
+    }
+   ]
+  },
+  "ambit": 855,
+  "id": "b95c40c635f3",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=855",
+  "detectat": "2026-12-08T09:08:29Z"
+ },
+ {
+  "estat": "actiu",
+  "titol": "PLAÇA DE LA VILA",
+  "municipi": "Camprodon",
+  "limit_inscripcio": "2024-04-22",
+  "llistats_provisionals": "2024-04-30",
+  "fi_allegacions": "2024-05-15",
+  "llistats_definitius": "2024-05-27",
+  "documents": [
+   {
+    "nom": "LLISTES PROVISIONALS",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20PROVISIONALS2836665715634201623.pdf"
+   },
+   {
+    "nom": "LLISTATS AL·LEGACIONS",
+    "url": "https://www.registresolicitants.cat/files/AL.LEGACIONS%20CAMPRODON9027997585714703972.pdf"
+   },
+   {
+    "nom": "LLISTES DEFINITIVES",
+    "url": "https://www.registresolicitants.cat/files/LLISTATS%20DEFINITIUS7001130593632838768.pdf"
+   }
+  ],
+  "tipologia": [],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/RESOL_BASES_CAMPRODON188482155446378818.pdf",
+     "tipus": "pdf"
+    }
+   ]
+  },
+  "ambit": 1189,
+  "id": "22651db8b771",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1189",
+  "detectat": "2026-12-08T09:08:21Z"
+ },
+ {
+  "estat": "actiu",
+  "titol": "DOCTOR FLEMING I RAMON I CAJAL",
+  "municipi": "Cardedeu",
+  "limit_inscripcio": "2026-09-28",
+  "llistats_provisionals": "2026-10-23",
+  "fi_allegacions": "2026-11-06",
+  "llistats_definitius": "2026-11-23",
+  "documents": [
+   {
+    "nom": "RESOLUCIÓ D'ESMENA A LES BASES D’ADJUDICACIÓ",
+    "url": "https://www.registresolicitants.cat/files/RESOLUCI%C3%93%20D'ESMENA%20CARDEDEU2577707027979360011.pdf"
+   },
+   {
+    "nom": "LLISTES PROVISIONALS",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20PROVISIONALS1954843084810988091.pdf"
+   },
+   {
+    "nom": "LLISTAT AL·LEGACIONS",
+    "url": "https://www.registresolicitants.cat/files/AL%C2%B7LEGACIONS718205055542842062.pdf"
+   },
+   {
+    "nom": "LLISTES DEFINITIVES",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20DEFINITIVES%20CARDEDEU8417260017842519528.pdf"
+   }
+  ],
+  "tipologia": [],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/RESOLUCI%C3%93%20INICI%20I%20BASES%20CARDEDEU5657377419735137179.pdf",
+     "tipus": "pdf"
+    }
+   ]
+  },
+  "ambit": 887,
+  "id": "42586bed3d12",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=887",
+  "detectat": "2026-12-08T09:08:37Z"
+ },
+ {
+  "estat": "actiu",
+  "titol": "CARRER JAUME I",
+  "municipi": "Constantí",
+  "limit_inscripcio": "2024-06-03",
+  "llistats_provisionals": "2024-06-11",
+  "fi_allegacions": "2024-06-27",
+  "llistats_definitius": "2024-07-04",
+  "documents": [
+   {
+    "nom": "LLISTES PROVISIONALS",
+    "url": "https://www.registresolicitants.cat/files/LLISTATS%20PROVISIONALS4286378350037207018.pdf"
+   },
+   {
+    "nom": "LLISTATS AL·LEGACIONS",
+    "url": "https://www.registresolicitants.cat/files/LLISTAT%20AL.LEGACIONS6460114825609817035.pdf"
+   },
+   {
+    "nom": "LLISTES DEFINITIVES",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20DEFINITIVES6864477710049249690.pdf"
+   },
+   {
+    "nom": "RESULTAT SORTEIG",
+    "url": "https://www.registresolicitants.cat/files/ADJUDICATARISIESPERACONSTANTI6045774555419951362.pdf"
+   }
+  ],
+  "tipologia": [],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/RESOL_BASES_CONSTANTI3305635251569563739.pdf",
+     "tipus": "pdf"
+    }
+   ]
+  },
+  "ambit": 1650,
+  "id": "9d7ba8550000",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1650",
+  "detectat": "2026-12-08T09:08:19Z"
+ },
+ {
+  "estat": "actiu",
+  "titol": "CARRER JOAN SERRA I CONSTANÇÓ",
+  "municipi": "Igualada",
+  "limit_inscripcio": "2025-07-08",
+  "llistats_provisionals": "2025-07-14",
+  "fi_allegacions": "2025-07-25",
+  "data_sorteig": "2025-10-21",
+  "documents": [
+   {
+    "nom": "LLISTES PROVISIONALS",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20PROVISONALS9073455926212780247.pdf"
+   },
+   {
+    "nom": "LLISTAT AL·LEGACIONS",
+    "url": "https://www.registresolicitants.cat/files/Al.legacions216762032441165988.pdf"
+   },
+   {
+    "nom": "LLISTES DEFINITIVES",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20DEFINITIVES3013361167729506835.pdf"
+   },
+   {
+    "nom": "RESULTAT SORTEIG",
+    "url": "https://www.registresolicitants.cat/files/RESULTAT%20SORTEIG%20IGUALADA5424984516676440333.pdf"
+   }
+  ],
+  "tipologia": [],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/RESOLUCIO%20I%20BASES2255700676942376620.pdf",
+     "tipus": "pdf"
+    }
+   ]
+  },
+  "ambit": 943,
+  "id": "fc30de636a98",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=943",
+  "detectat": "2026-12-08T09:08:26Z"
+ },
+ {
+  "estat": "actiu",
+  "titol": "CAMÍ XALOC",
+  "municipi": "L'Ampolla",
+  "limit_inscripcio": "2024-04-15",
+  "llistats_provisionals": "2024-04-26",
+  "fi_allegacions": "2024-05-13",
+  "llistats_definitius": "2024-05-27",
+  "documents": [
+   {
+    "nom": "LLISTES PROVISIONALS",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20PROVISIONALS%20L'AMPOLLA2075830031846848785.pdf"
+   },
+   {
+    "nom": "LLISTATS AL·LEGACIONS",
+    "url": "https://www.registresolicitants.cat/files/Allegacions_L'Ampolla7064364364106633698.pdf"
+   },
+   {
+    "nom": "LLISTES DEFINITIVES",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20DEFINITIVES%20L'AMPOLLA5161752748803362639.pdf"
+   },
+   {
+    "nom": "RESULTAT SORTEIG",
+    "url": "https://www.registresolicitants.cat/files/Llistat_annexos_sorteig_L'Ampolla488495956407471949.pdf"
+   }
+  ],
+  "tipologia": [],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/RESOL_BASES_L'AMPOLLA5394880617888400547.pdf",
+     "tipus": "pdf"
+    }
+   ]
+  },
+  "ambit": 1786,
+  "id": "2647d73aebfa",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1786",
+  "detectat": "2026-12-08T09:08:01Z"
+ },
+ {
+  "estat": "actiu",
+  "titol": "C/ JOSEP BORREL I FONTELLES",
+  "municipi": "La Pobla de Segur",
+  "limit_inscripcio": "2024-05-06",
+  "llistats_provisionals": "2024-05-10",
+  "fi_allegacions": "2024-05-24",
+  "llistats_definitius": "2024-05-28",
+  "documents": [
+   {
+    "nom": "LLISTES PROVISIONALS",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20PROVISIONALS9094567822788245493.pdf"
+   },
+   {
+    "nom": "LLISTATS AL·LEGACIONS",
+    "url": "https://www.registresolicitants.cat/files/AL.LEGACIONS2169449761756133361.pdf"
+   },
+   {
+    "nom": "LLISTES DEFINITIVES",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20DEFINITIVES7773253661075245945.pdf"
+   }
+  ],
+  "tipologia": [],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/RESOL%20I%20BASES%20LA%20POBLA%20DE%20SEGUR2920895244280604541.pdf",
+     "tipus": "pdf"
+    }
+   ]
+  },
+  "ambit": 1522,
+  "id": "488aafdebaf4",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1522",
+  "detectat": "2026-12-08T09:08:09Z"
+ },
+ {
+  "estat": "actiu",
+  "titol": "PASSEIG SANT JOAN",
+  "municipi": "Manlleu",
+  "limit_inscripcio": "2025-03-10",
+  "llistats_provisionals": "2025-03-14",
+  "fi_allegacions": "2025-03-28",
+  "llistats_definitius": "2025-05-22",
+  "data_sorteig": "2025-05-29",
+  "documents": [
+   {
+    "nom": "LLISTES PROVISIONALS",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20PROVISIONALS7549339172370254772.pdf"
+   }
+  ],
+  "tipologia": [],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/RESOL_INICI_PROCEDIMENT5500136070579301844.pdf",
+     "tipus": "pdf"
+    }
+   ],
+   "resolucio_llistats_definitius": [
+    {
+     "url": "https://www.registresolicitants.cat/files/RESOLUCI%C3%93%20APROVACI%C3%93%20LLISTES%20DEFINITIVES%20MANLLEU_BGQ_rev.pdf_signat_CA5633724832097178535.pdf",
+     "tipus": "pdf"
+    }
+   ]
+  },
+  "ambit": 953,
+  "id": "41816add28c2",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=953",
+  "detectat": "2026-12-08T09:08:32Z"
+ },
+ {
+  "estat": "actiu",
+  "titol": "CARRER DEL POETA JOAN MARAGALL",
+  "municipi": "Montmeló",
+  "limit_inscripcio": "2025-09-08",
+  "llistats_provisionals": "2025-09-19",
+  "fi_allegacions": "2025-10-03",
+  "llistats_definitius": "2025-10-20",
+  "data_sorteig": "2025-11-27",
+  "documents": [
+   {
+    "nom": "LLISTES PROVISIONALS",
+    "url": "https://www.registresolicitants.cat/files/LLISTES1803643732475550910.pdf"
+   },
+   {
+    "nom": "LLISTAT AL·LEGACIONS",
+    "url": "https://www.registresolicitants.cat/files/AL.LEGACIONS3943478871270684775.pdf"
+   },
+   {
+    "nom": "LLISTES DEFINITIVES",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20DEFINITIVES2359216549708249986.pdf"
+   },
+   {
+    "nom": "RESULTAT SORTEIG",
+    "url": "https://www.registresolicitants.cat/files/RESULTAT%20SORTEIG%20MONTMELO2422113144187454447.pdf"
+   }
+  ],
+  "tipologia": [],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/RESOLUCIO%20I%20BASES8058320684147298516.pdf",
+     "tipus": "pdf"
+    }
+   ]
+  },
+  "ambit": 976,
+  "id": "ec01bbcb7e7e",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=976",
+  "detectat": "2026-12-08T09:08:16Z"
+ },
+ {
+  "estat": "actiu",
+  "titol": "CARRER BERNAT TORROJA",
+  "municipi": "Reus",
+  "limit_inscripcio": "2024-03-18",
+  "llistats_provisionals": "2024-03-22",
+  "fi_allegacions": "2024-04-09",
+  "llistats_definitius": "2024-04-22",
+  "documents": [
+   {
+    "nom": "LLISTES PROVISIONALS",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20PROVISIONALS_REUS2222366593637278679.pdf"
+   },
+   {
+    "nom": "LLISTES DEFINITIVES",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20DEFINITIVES6773544753322268656.pdf"
+   },
+   {
+    "nom": "RESULTAT SORTEIG",
+    "url": "https://www.registresolicitants.cat/files/LLISTESADJIESPERAREUS8262046738818108631.pdf"
+   }
+  ],
+  "tipologia": [],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/RESOLUCIO%20I%20BASES%20REUS1517452593808986852.pdf",
+     "tipus": "pdf"
+    }
+   ]
+  },
+  "ambit": 1725,
+  "id": "435cec8e861b",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1725",
+  "detectat": "2026-12-08T09:08:06Z"
+ },
+ {
+  "estat": "actiu",
+  "titol": "CARRER MARCONI",
+  "municipi": "Rubí",
+  "limit_inscripcio": "2024-10-02",
+  "llistats_provisionals": "2024-10-07",
+  "fi_allegacions": "2024-10-18",
+  "llistats_definitius": "2024-10-31",
+  "data_sorteig": "2024-11-28",
+  "documents": [
+   {
+    "nom": "LLISTES PROVISIONALS",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20PROVISIONALS%20RUBI603639782632012228.pdf"
+   },
+   {
+    "nom": "LLISTATS AL·LEGACIONS",
+    "url": "https://www.registresolicitants.cat/files/AL.LEGACIONS260920032662443232.pdf"
+   },
+   {
+    "nom": "LLISTES DEFINITIVES",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20DEFINITIVES3390355774522322339.pdf"
+   },
+   {
+    "nom": "RESULTAT SORTEIG",
+    "url": "https://www.registresolicitants.cat/files/RESULTAT%20SORTEIG%20RUBI2531737024341952499.pdf"
+   }
+  ],
+  "tipologia": [],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/RESOLUCIO%20I%20BASES%20RUBI3736412690858083163.pdf",
+     "tipus": "pdf"
+    }
+   ],
+   "convocatoria_sorteig": [
+    {
+     "url": "https://www.registresolicitants.cat/files/sorteig%20rubi3272857855515588357.pdf",
+     "tipus": "pdf"
+    }
+   ]
+  },
+  "ambit": 1024,
+  "id": "969ed35043ee",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1024",
+  "detectat": "2026-12-08T09:08:24Z"
+ },
+ {
+  "estat": "actiu",
+  "titol": "CARRER BALDIRI NET I FIGUERES",
+  "municipi": "Sant Boi de Llobregat",
+  "limit_inscripcio": "2025-10-13",
+  "llistats_provisionals": "2025-10-21",
+  "fi_allegacions": "2025-11-04",
+  "llistats_definitius": "2025-11-20",
+  "data_sorteig": "2025-12-11",
+  "documents": [
+   {
+    "nom": "LLISTES PROVISIONALS",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20PROVISIONALS6278120773397955743.pdf"
+   },
+   {
+    "nom": "LLISTAT AL·LEGACIONS",
+    "url": "https://www.registresolicitants.cat/files/ALEGACIONS%20ESTIMADES%20-%20DESESTIMADES5578872987817247719.pdf"
+   },
+   {
+    "nom": "LLISTES DEFINITIVES",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20DEFINITIVES488931381469191097.pdf"
+   },
+   {
+    "nom": "RESULTAT SORTEIG",
+    "url": "https://www.registresolicitants.cat/files/RESULTAT%20SORTEIG%20SANT%20BOI1391712981220150082.pdf"
+   },
+   {
+    "nom": "RESOLUCIÓ LLISTA ADJUDICATARIS I D'ESPERA",
+    "url": "https://www.registresolicitants.cat/files/RESOLUCI%C3%93%20LLISTA%20ADJUDICATARIS%20I%20D'ESPERA2007829787477057080.pdf"
+   }
+  ],
+  "tipologia": [],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/RESOLUCIO%20I%20BASES6422307636853225189.pdf",
+     "tipus": "pdf"
+    }
+   ]
+  },
+  "ambit": 1039,
+  "id": "e91d61629f1a",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1039",
+  "detectat": "2026-12-08T09:08:04Z"
+ },
+ {
+  "estat": "actiu",
+  "titol": "CARRER PAÏSOS CATALANS",
+  "municipi": "Sant Feliu de Llobregat",
+  "limit_inscripcio": "2025-10-15",
+  "llistats_provisionals": "2025-10-23",
+  "fi_allegacions": "2025-11-06",
+  "llistats_definitius": "2025-11-20",
+  "data_sorteig": "2025-12-04",
+  "documents": [
+   {
+    "nom": "LLISTES PROVISIONALS",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20PROVISIONALS5591246791790651932.pdf"
+   },
+   {
+    "nom": "LLISTAT AL·LEGACIONS",
+    "url": "https://www.registresolicitants.cat/files/AL.LEGACIONS%20SANT%20FELIU%20DE%20LLOBREGAT1125993696082625436.pdf"
+   },
+   {
+    "nom": "LLISTES DEFINITIVES",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20DEFINITIVES%20SANT%20FELIU%20DE%20LLOBREGAT5910080650275671682.pdf"
+   },
+   {
+    "nom": "RESULTAT SORTEIG",
+    "url": "https://www.registresolicitants.cat/files/LLISTA%20RESULTAT%20DEL%20SORTEIG%20SANT%20FELIU2412325835324977678.pdf"
+   }
+  ],
+  "tipologia": [],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/RESOLUCIO%20I%20BASES%20SANT%20FELIU%20DE%20LLOBREGAT7167103880864879717.pdf",
+     "tipus": "pdf"
+    }
+   ]
+  },
+  "ambit": 1050,
+  "id": "698132e181bb",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1050",
+  "detectat": "2026-12-08T09:08:34Z"
+ },
+ {
+  "estat": "actiu",
+  "titol": "PLAÇA ALFONS COMIN",
+  "municipi": "Santa Coloma de Gramenet",
+  "limit_inscripcio": "2024-03-18",
+  "llistats_provisionals": "2024-03-22",
+  "fi_allegacions": "2024-04-09",
+  "llistats_definitius": "2024-04-22",
+  "data_sorteig": "2024-06-12",
+  "documents": [
+   {
+    "nom": "LLISTES PROVISIONALS",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20PROVISIONALS4562852880196880579.pdf"
+   },
+   {
+    "nom": "LLISTAT AL.LEGACIONS",
+    "url": "https://www.registresolicitants.cat/files/Al.legacions2326178259145034807.pdf"
+   },
+   {
+    "nom": "LLISTES DEFINITIVES",
+    "url": "https://www.registresolicitants.cat/files/LLISTES%20DEFINITIVES7212346198222165201.pdf"
+   },
+   {
+    "nom": "RESULTAT SORTEIG",
+    "url": "https://www.registresolicitants.cat/files/LLISTA%20ADJUDICATARIS%20PROVISIONALS2365542951806445849.pdf"
+   }
+  ],
+  "tipologia": [],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/RESOLUCIO%20I%20BASES%20SANTA%20COLOMA%20DE%20GRAMENET3994574307221539385.pdf",
+     "tipus": "pdf"
+    }
+   ],
+   "convocatoria_sorteig": [
+    {
+     "url": "https://www.registresolicitants.cat/files/SORTEIG_stacoloma3858720754309808453.pdf",
+     "tipus": "pdf"
+    }
+   ]
+  },
+  "ambit": 1084,
+  "id": "9f4b1507eb7f",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1084",
+  "detectat": "2026-12-08T09:08:14Z"
+ },
+ {
+  "estat": "actiu",
+  "titol": "GLÒRIA LASSO",
+  "municipi": "Vilafranca del Penedès",
+  "limit_inscripcio": "2026-06-26",
+  "llistats_provisionals": "2026-07-07",
+  "fi_allegacions": "2026-07-21",
+  "llistats_definitius": "2026-09-14",
+  "data_sorteig": "2026-10-06",
+  "documents": [
+   {
+    "nom": "LLISTES PROVISIONALS",
+    "url": "https://www.registresolicitants.cat/files/LLISTATS%20PROVISIONALS%20VILAFRANCA%20DEL%20PENEDES1547668051230961683.pdf"
+   },
+   {
+    "nom": "LLISTAT AL·LEGACIONS",
+    "url": "https://www.registresolicitants.cat/files/Al.legacions%20Vilafranca%20del%20Pened%C3%A8s-Gl%C3%B2ria%20Lasso7428190332193969101.pdf"
+   },
+   {
+    "nom": "LLISTES DEFINITIVES",
+    "url": "https://www.registresolicitants.cat/files/LLISTA%20DEFINITIVA7434445566355076998.pdf"
+   },
+   {
+    "nom": "LLISTES DEFINITIVES ESMENADES",
+    "url": "https://www.registresolicitants.cat/files/LLISTA%20DEFINITIVA7394305665238295871.pdf"
+   },
+   {
+    "nom": "RESULTAT SORTEIG",
+    "url": "https://www.registresolicitants.cat/files/RESULTAT%20SORTEIG3198995917306068739.pdf"
+   },
+   {
+    "nom": "RESOLUCIÓ LLISTA ADJUDICATARIS I D'ESPERA",
+    "url": "https://www.registresolicitants.cat/files/RESOLUCIO_APROVACIO_LLISTA_ADJUDICATARIS_I_ESPERA_VILAFRANCA_PENEDES_CA.pdf"
+   }
+  ],
+  "tipologia": [],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/RESOLUCI%C3%93%20INICI%20I%20BASES1095661850340343582.pdf",
+     "tipus": "pdf"
+    }
+   ],
+   "convocatoria_sorteig": [
+    {
+     "url": "https://www.registresolicitants.cat/files/SORTEIG%20GLORIA%20LASSO2071507677644158967.pdf",
+     "tipus": "pdf"
+    }
+   ]
+  },
+  "ambit": 1144,
+  "id": "eab406184195",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1144",
+  "detectat": "2026-12-08T09:08:11Z"
+ },
+ {
+  "estat": "tancat",
+  "titol": "AVINGUDA GAUDI, 55",
+  "municipi": "Igualada",
+  "limit_inscripcio": "2011-08-22",
+  "llistats_provisionals": "2011-08-23",
+  "fi_allegacions": "2011-09-03",
+  "llistats_definitius": "2011-09-13",
+  "data_sorteig": "2011-10-14",
+  "documents": [],
+  "tipologia": [
+   "Lloguer"
+  ],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/Resolucio%20inici%20IGUALADA13636.pdf",
+     "tipus": "pdf"
+    }
+   ],
+   "llistats_provisionals_admesos": [
+    {
+     "url": "https://www.registresolicitants.cat/registre/apuntate/listadoCupos.jsp?idExpAdjudicacion=52&idTipologia=8&idTipoList=2&rango=0",
+     "tipus": "llistat_web"
+    }
+   ],
+   "llistats_definitius_admesos": [
+    {
+     "url": "https://www.registresolicitants.cat/registre/apuntate/listadoCupos.jsp?idExpAdjudicacion=52&idTipologia=8&idTipoList=3&rango=0",
+     "tipus": "llistat_web"
+    }
+   ],
+   "resultat_sorteig": [
+    {
+     "url": "https://www.registresolicitants.cat/registre/apuntate/listadoCupos.jsp?idExpAdjudicacion=52&idTipologia=8&idTipoList=4&rango=0",
+     "tipus": "llistat_web"
+    }
+   ]
+  },
+  "ambit": 943,
+  "id": "c2d885ac3ecd",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=943",
+  "detectat": "2026-12-08T09:08:26Z"
+ },
+ {
+  "estat": "tancat",
+  "titol": "LA PATACADA - ALT DEL CARME 53-55",
+  "municipi": "Reus",
+  "limit_inscripcio": "2010-12-21",
+  "llistats_provisionals": "2010-12-27",
+  "fi_allegacions": "2011-01-10",
+  "llistats_definitius": "2011-02-02",
+  "data_sorteig": "2011-03-02",
+  "documents": [],
+  "tipologia": [
+   "PROPIETAT DE PREU CONCERTAT"
+  ],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/LA%20PATACADA%20-ALT%20DEL%20CARME%2053-5532771.pdf",
+     "tipus": "pdf"
+    }
+   ],
+   "llistats_provisionals_admesos": [
+    {
+     "url": "https://www.registresolicitants.cat/registre/apuntate/listadoCupos.jsp?idExpAdjudicacion=23&idTipologia=3&idTipoList=2&rango=0",
+     "tipus": "llistat_web"
+    }
+   ],
+   "llistats_definitius_admesos": [
+    {
+     "url": "https://www.registresolicitants.cat/registre/apuntate/listadoCupos.jsp?idExpAdjudicacion=23&idTipologia=3&idTipoList=3&rango=0",
+     "tipus": "llistat_web"
+    }
+   ],
+   "convocatoria_sorteig": [
+    {
+     "url": "https://www.registresolicitants.cat/files/Anunci%20Sorteig%20HPO%20Reus%20La%20Patacada-%20Gupsa40290.pdf",
+     "tipus": "pdf"
+    }
+   ],
+   "resultat_sorteig": [
+    {
+     "url": "https://www.registresolicitants.cat/registre/apuntate/listadoCupos.jsp?idExpAdjudicacion=23&idTipologia=3&idTipoList=4&rango=0",
+     "tipus": "llistat_web"
+    }
+   ]
+  },
+  "ambit": 1725,
+  "id": "78bbe175b88b",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1725",
+  "detectat": "2026-12-08T09:08:06Z"
+ },
+ {
+  "estat": "tancat",
+  "titol": "MAS IGLESIAS, MERCÈ RODOREDA 1-3",
+  "municipi": "Reus",
+  "limit_inscripcio": "2011-08-29",
+  "llistats_provisionals": "2011-08-30",
+  "fi_allegacions": "2011-09-10",
+  "llistats_definitius": "2011-09-15",
+  "data_sorteig": "2011-09-22",
+  "documents": [],
+  "tipologia": [
+   "PROPIETAT DE RÈGIM GENERAL"
+  ],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/Resolucio%20inici%20REUS13643.pdf",
+     "tipus": "pdf"
+    }
+   ],
+   "llistats_provisionals_admesos": [
+    {
+     "url": "https://www.registresolicitants.cat/registre/apuntate/listadoCupos.jsp?idExpAdjudicacion=53&idTipologia=2&idTipoList=2&rango=0",
+     "tipus": "llistat_web"
+    }
+   ],
+   "llistats_definitius_admesos": [
+    {
+     "url": "https://www.registresolicitants.cat/registre/apuntate/listadoCupos.jsp?idExpAdjudicacion=53&idTipologia=2&idTipoList=3&rango=0",
+     "tipus": "llistat_web"
+    }
+   ],
+   "convocatoria_sorteig": [
+    {
+     "url": "https://www.registresolicitants.cat/files/Sorteig%20Merce%20Rodoreda22160.pdf",
+     "tipus": "pdf"
+    }
+   ],
+   "resultat_sorteig": [
+    {
+     "url": "https://www.registresolicitants.cat/registre/apuntate/listadoCupos.jsp?idExpAdjudicacion=53&idTipologia=2&idTipoList=4&rango=0",
+     "tipus": "llistat_web"
+    }
+   ]
+  },
+  "ambit": 1725,
+  "id": "43e4c051d44d",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1725",
+  "detectat": "2026-12-08T09:08:06Z"
+ },
+ {
+  "estat": "tancat",
+  "titol": "EL PLA 2D - 2G",
+  "municipi": "Sant Feliu de Llobregat",
+  "limit_inscripcio": "2019-11-06",
+  "llistats_provisionals": "2019-11-11",
+  "fi_allegacions": "2019-11-25",
+  "llistats_definitius": "2019-12-09",
+  "documents": [
+   {
+    "nom": "LLISTES PROVISIONALS",
+    "url": "https://www.registresolicitants.cat/files/LLISTATS%20PROVISIONALS%20EL%20PLA%20SANT%20FELIU%20DE%20LLOBREGAT2968834420605238362.pdf"
+   },
+   {
+    "nom": "LLISTATS DEFINITIUS",
+    "url": "https://www.registresolicitants.cat/files/LLISTATS%20DEFINITIUS%20EL%20PLA%2009.12.20193553321521330012852.pdf"
+   }
+  ],
+  "tipologia": [
+   "Lloguer"
+  ],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/RESOL%20BASES%20PROCEDIMENT%20SANT%20FELIU3364014065870379556.pdf",
+     "tipus": "pdf"
+    }
+   ],
+   "resolucio_llistats_definitius": [
+    {
+     "url": "https://www.registresolicitants.cat/files/Resol%20definitives%20IMPSOL%20Sant%20Feliu%20Llobregat%20rev8679112495780146135.pdf",
+     "tipus": "pdf"
+    }
+   ]
+  },
+  "ambit": 1050,
+  "id": "4d1d14e80198",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1050",
+  "detectat": "2026-12-08T09:08:34Z"
+ },
+ {
+  "estat": "tancat",
+  "titol": "DOCTOR FERRAN, 24",
+  "municipi": "Santa Coloma de Gramenet",
+  "limit_inscripcio": "2015-03-31",
+  "llistats_provisionals": "2015-04-09",
+  "fi_allegacions": "2015-04-21",
+  "documents": [],
+  "tipologia": [
+   "EN LLOGUER AMB OPCIÓ DE COMPRA"
+  ],
+  "columnes": {
+   "bases": [
+    {
+     "url": "https://www.registresolicitants.cat/files/Resolucio%20inici%20procediment57859.pdf",
+     "tipus": "pdf"
+    }
+   ]
+  },
+  "ambit": 1084,
+  "id": "5ed1df8b173c",
+  "url": "https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&ambito=1084",
+  "detectat": "2026-12-08T09:08:14Z"
+ }
+]
