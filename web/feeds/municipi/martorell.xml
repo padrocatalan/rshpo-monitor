@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · Martorell</title>
 <id>urn:rshpo:municipi:martorell</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/martorell.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/martorell.xml"/>
 <updated>2026-12-08T09:15:35Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>Inici Procediment d'Adjudicació de 77 habitatges d'HPO en règim de compravenda al municipi de Martorell</title><id>urn:rshpo:anunci_nou:8622</id><link href="https://www.registresolicitants.cat/files/File/20250305_Resoluci%C3%83%C2%B3_DECRET%202025-0610%20%5BResoluci%C3%83%C2%B3%20PR_2025_794%20560%20DECRET%20OLH%5D.pdf"/><updated>2026-12-08T09:15:35Z</updated><published>2025-03-14T00:00:00Z</published><category term="Martorell"/><category term="venda"/><category term="anunci_nou"/><summary>Inici Procediment d'Adjudicació de 77 habitatges d'HPO en règim de compravenda al municipi de Martorell</summary></entry>

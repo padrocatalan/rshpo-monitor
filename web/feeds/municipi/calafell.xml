@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · Calafell</title>
 <id>urn:rshpo:municipi:calafell</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/calafell.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/calafell.xml"/>
 <updated>2026-12-08T09:13:53Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>Anunci Inici Procediment d'Adjudicació de 15 habitatges d'HPO en règim de lloguer situats al Passatge Calafell, 6 de Barcelona.</title><id>urn:rshpo:anunci_nou:9502</id><link href="https://www.registresolicitants.cat/files/File/BASES_PTGE_CALAFELL_Vdef.pdf"/><updated>2026-12-08T09:13:53Z</updated><published>2025-11-04T00:00:00Z</published><category term="Calafell"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 15 habitatges d'HPO en règim de lloguer situats al Passatge Calafell, 6 de Barcelona.</summary></entry>

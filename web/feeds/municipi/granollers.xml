@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · Granollers</title>
 <id>urn:rshpo:municipi:granollers</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/granollers.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/granollers.xml"/>
 <updated>2026-12-08T09:17:04Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>Anunci Inici Procediment d'Adjudicació de 4 habitatges d'HPO de venda promoguts per GRAU-SANT HIPÒLIT, S.L. al carrer Orient del municipi de Granollers.</title><id>urn:rshpo:anunci_nou:7942</id><link href="https://www.registresolicitants.cat/files/File/Grau%20Sant%20Hipolit%20Normes%20Procediment%20Adjudicacio%20orient.pdf"/><updated>2026-12-08T09:17:04Z</updated><published>2024-07-31T00:00:00Z</published><category term="Granollers"/><category term="venda"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 4 habitatges d'HPO de venda promoguts per GRAU-SANT HIPÒLIT, S.L. al carrer Orient del municipi de Granollers.</summary></entry>

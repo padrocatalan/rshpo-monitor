@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · Cubelles</title>
 <id>urn:rshpo:municipi:cubelles</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/cubelles.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/cubelles.xml"/>
 <updated>2026-12-08T09:15:51Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>Anunci Inici Procediment d'Adjudicació de 124 habitatges d'HPO en règim de lloguer promoguts per la Fundació Privada Salas al municipi de Cubelles.</title><id>urn:rshpo:anunci_nou:8482</id><link href="https://www.registresolicitants.cat/files/File/250220_Bases%20Adjudicacio_QP_Cubelles%209.pdf"/><updated>2026-12-08T09:15:51Z</updated><published>2025-02-24T00:00:00Z</published><category term="Cubelles"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 124 habitatges d'HPO en règim de lloguer promoguts per la Fundació Privada Salas al municipi de Cubelles.</summary></entry>

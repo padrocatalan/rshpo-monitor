@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · Vilafranca del Penedès</title>
 <id>urn:rshpo:municipi:vilafranca-del-penedes</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/vilafranca-del-penedes.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/vilafranca-del-penedes.xml"/>
 <updated>2026-12-08T09:12:02Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>Inici Procediment d'Adjudicació de 36 habitatges d'HPO en règim de lloguer al municipi de Vilafranca del Penedès.</title><id>urn:rshpo:anunci_nou:10362</id><link href="https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;amp;ambito=1144"/><updated>2026-12-08T09:12:02Z</updated><published>2026-06-26T00:00:00Z</published><category term="Vilafranca del Penedès"/><category term="lloguer"/><category term="anunci_nou"/><summary>Inici Procediment d'Adjudicació de 36 habitatges d'HPO en règim de lloguer al municipi de Vilafranca del Penedès.</summary></entry>

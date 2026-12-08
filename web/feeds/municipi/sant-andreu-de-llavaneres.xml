@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · Sant Andreu de Llavaneres</title>
 <id>urn:rshpo:municipi:sant-andreu-de-llavaneres</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/sant-andreu-de-llavaneres.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/sant-andreu-de-llavaneres.xml"/>
 <updated>2026-12-08T09:15:00Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>Inici Procediment d’Adjudicació d'habitatges d'HPO en règim de lloguer al municipi de Sant Andreu de Llavaneres.</title><id>urn:rshpo:anunci_nou:8922</id><link href="https://www.registresolicitants.cat/files/File/BASESADJUDICACIODEFINITIVESdilig%C3%83%C2%A8nciades.pdf"/><updated>2026-12-08T09:15:00Z</updated><published>2025-06-05T00:00:00Z</published><category term="Sant Andreu de Llavaneres"/><category term="lloguer"/><category term="anunci_nou"/><summary>Inici Procediment d’Adjudicació d'habitatges d'HPO en règim de lloguer al municipi de Sant Andreu de Llavaneres.</summary></entry>
