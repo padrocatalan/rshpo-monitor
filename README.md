@@ -134,6 +134,9 @@ traduccions de la guia en PDF també són automàtiques: si hi trobes un error, 
 
 ## Llicència
 
+- **Tipografia**: [Atkinson Hyperlegible Next](https://www.brailleinstitute.org/freefont/), del Braille
+  Institute, pensada per a persones amb baixa visió (llicència SIL OFL, a `web/fonts/OFL.txt`).
+
 - **Codi** (rastrejador, web i workflow): [GNU AGPL v3](LICENSE). Pots reutilitzar-lo i modificar-lo;
   si en publiques una versió modificada, també en un servidor, n'has de compartir el codi amb la
   mateixa llicència.

@@ -822,6 +822,14 @@ showTab(location.hash.slice(1) || "inici");
 // El navegador salta a l'element del #fragment en acabar de carregar; volem començar a dalt de tot.
 if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 window.addEventListener("load", () => setTimeout(() => { if (window.scrollY < 400) window.scrollTo(0, 0); }, 0));
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+if ("serviceWorker" in navigator) {
+  // Si un service worker vell controlava la pàgina, recarrega un sol cop quan el nou pren el control.
+  const teniaControl = !!navigator.serviceWorker.controller;
+  let recarregat = false;
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (teniaControl && !recarregat) { recarregat = true; location.reload(); }
+  });
+  navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((r) => r.update()).catch(() => {});
+}
 init();
 }
