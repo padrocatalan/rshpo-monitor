@@ -579,3 +579,12 @@ h3 { font-size: 1.15rem; }
 .fold[open] > summary > .ic:last-child { transform: scaleY(-1); }
 .hint { display: block; position: relative; padding-inline-start: 30px; }
 .hint > .ic { position: absolute; inset-inline-start: 0; top: .2em; margin: 0; }
+
+/* capçalera: títol principal, sense placa */
+.top { padding: 28px 0 22px; }
+.placa { background: none; border: 0; box-shadow: none; padding: 0; max-width: none; gap: 20px; }
+.placa img { width: clamp(56px, 11vw, 84px); border-radius: 18px; }
+.placa h1 { font-size: clamp(1.9rem, 6.2vw, 3.1rem); line-height: 1.02; letter-spacing: -.015em; }
+.placa .sub { font-size: clamp(1rem, 2.4vw, 1.18rem); margin-top: 8px; max-width: 40ch; color: var(--tinta); }
+@media (max-width: 760px) { .top { padding-top: 70px; } .placa { gap: 14px; align-items: flex-start; } }
+.placa .sub { max-width: 52ch; text-wrap: pretty; }
