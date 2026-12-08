@@ -86,11 +86,14 @@ i `TELEGRAM_CHAT_ID`.
    *Settings → Secrets and variables → Actions → Secrets*. Posa l'enllaç del canal a `web/config.js`.
 2. **Publicar la web**. GitHub Pages no està disponible en repositoris privats amb el pla gratuït.
    Opcions:
-   - Fer el repositori públic i definir la variable `DEPLOY_PAGES=true` (*Settings → Pages →
-     Source: GitHub Actions*).
+   - Fer el repositori públic (*Settings → General → Danger Zone → Change visibility*) i triar
+     *Settings → Pages → Source: GitHub Actions*. Quan el repositori és públic, el workflow publica
+     la web sol a `https://<usuari>.github.io/rshpo-monitor/` (per desactivar-ho: variable
+     `DEPLOY_PAGES=false`).
    - O connectar el repositori a Cloudflare Pages o Netlify amb el directori de publicació `web`
      i sense ordre de compilació. Cada commit de dades hi farà un desplegament nou.
-3. Defineix la variable `RSHPO_SITE_URL` amb l'URL final, perquè els canals hi enllacin.
+3. Si fas servir un domini propi, defineix la variable `RSHPO_SITE_URL` amb l'URL final perquè els
+   canals hi enllacin (per defecte, l'adreça de GitHub Pages).
 
 ## Limitacions conegudes i properes passes
 
@@ -105,3 +108,16 @@ i `TELEGRAM_CHAT_ID`.
   detectar-ho, però el workflow fallarà si l'estructura canvia molt.
 - El servidor del Registre només accepta xifrats TLS 1.2 antics: el rastrejador els activa
   només per a aquest domini, sense desactivar la verificació del certificat.
+
+## Llicència
+
+- **Codi** (rastrejador, web i workflow): [GNU AGPL v3](LICENSE). Pots reutilitzar-lo i modificar-lo;
+  si en publiques una versió modificada, també en un servidor, n'has de compartir el codi amb la
+  mateixa llicència.
+- **Textos de les guies** i disseny: [CC BY-SA 4.0](LICENSE-CONTINGUTS). Cita «RSHPO Monitor» i
+  comparteix les obres derivades amb la mateixa llicència.
+- **Dades** de `web/data/`: provenen de webs públiques de la Generalitat (registresolicitants.cat i
+  habitatge.gencat.cat). En reutilitzar-les, cal citar-ne la font original.
+
+Les contribucions (correccions de les guies, oficines que falten, millores) són benvingudes amb
+*issues* o *pull requests*.
