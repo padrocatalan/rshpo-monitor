@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
-<title>RSHPO Monitor · Reus</title>
+<title>Pisos de Protecció Oficial · Reus</title>
 <id>urn:rshpo:municipi:reus</id>
-<link rel="alternate" href=""/>
-<link rel="self" href="/feeds/municipi/reus.xml"/>
+<link rel="alternate" href="https://padrocatalan.github.io/rshpo-monitor/"/>
+<link rel="self" href="https://padrocatalan.github.io/rshpo-monitor/feeds/municipi/reus.xml"/>
 <updated>2026-12-08T09:11:02Z</updated>
-<author><name>RSHPO Monitor (no oficial)</name></author>
+<author><name>Pisos de Protecció Oficial (eina ciutadana no oficial)</name></author>
 <entry><title>Anunci Inici Procediment d'Adjudicació de 132 habitatges d'HPO en règim de lloguer de la Promoció Mas Iglesias del Carrer Jaume Vidal i Alcover 24 de Reus.</title><id>urn:rshpo:anunci_nou:10723</id><link href="https://www.registresolicitants.cat/files/File/Bases_REUS.pdf"/><updated>2026-12-08T09:11:02Z</updated><published>2026-09-29T00:00:00Z</published><category term="Reus"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 132 habitatges d'HPO en règim de lloguer de la Promoció Mas Iglesias del Carrer Jaume Vidal i Alcover 24 de Reus.</summary></entry>
 <entry><title>Reus · CARRER BERNAT TORROJA</title><id>urn:rshpo:procediment_nou:435cec8e861b</id><link href="https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=1725"/><updated>2026-12-08T09:08:06Z</updated><published>2026-12-08T09:08:06Z</published><category term="Reus"/><category term="procediment_nou"/><summary>Límit d'inscripció: 2024-03-18</summary></entry>
 </feed>

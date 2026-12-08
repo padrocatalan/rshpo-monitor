@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
-<title>RSHPO Monitor · Rubí</title>
+<title>Pisos de Protecció Oficial · Rubí</title>
 <id>urn:rshpo:municipi:rubi</id>
-<link rel="alternate" href=""/>
-<link rel="self" href="/feeds/municipi/rubi.xml"/>
+<link rel="alternate" href="https://padrocatalan.github.io/rshpo-monitor/"/>
+<link rel="self" href="https://padrocatalan.github.io/rshpo-monitor/feeds/municipi/rubi.xml"/>
 <updated>2026-12-08T09:16:42Z</updated>
-<author><name>RSHPO Monitor (no oficial)</name></author>
+<author><name>Pisos de Protecció Oficial (eina ciutadana no oficial)</name></author>
 <entry><title>Inici Procediment d'Adjudicació de 24 habitatges d'HPO en règim de lloguer al municipi de Rubí.</title><id>urn:rshpo:anunci_nou:8062</id><link href="http://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=1024"/><updated>2026-12-08T09:16:42Z</updated><published>2024-10-01T00:00:00Z</published><category term="Rubí"/><category term="lloguer"/><category term="anunci_nou"/><summary>Url: www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=1024</summary></entry>
 <entry><title>Rubí · CARRER MARCONI</title><id>urn:rshpo:procediment_nou:969ed35043ee</id><link href="https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=1024"/><updated>2026-12-08T09:08:24Z</updated><published>2026-12-08T09:08:24Z</published><category term="Rubí"/><category term="procediment_nou"/><summary>Límit d'inscripció: 2024-10-02 · Sorteig: 2024-11-28</summary></entry>
 </feed>

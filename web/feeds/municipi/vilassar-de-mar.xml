@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
-<title>RSHPO Monitor · Vilassar de Mar</title>
+<title>Pisos de Protecció Oficial · Vilassar de Mar</title>
 <id>urn:rshpo:municipi:vilassar-de-mar</id>
-<link rel="alternate" href=""/>
-<link rel="self" href="/feeds/municipi/vilassar-de-mar.xml"/>
+<link rel="alternate" href="https://padrocatalan.github.io/rshpo-monitor/"/>
+<link rel="self" href="https://padrocatalan.github.io/rshpo-monitor/feeds/municipi/vilassar-de-mar.xml"/>
 <updated>2026-12-08T09:15:46Z</updated>
-<author><name>RSHPO Monitor (no oficial)</name></author>
+<author><name>Pisos de Protecció Oficial (eina ciutadana no oficial)</name></author>
 <entry><title>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per QUATRE CAMINS PASSIVE S.L a Vilassar de Mar. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació</title><id>urn:rshpo:anunci_nou:8522</id><link href="https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=8522"/><updated>2026-12-08T09:15:46Z</updated><published>2025-02-27T00:00:00Z</published><category term="Vilassar de Mar"/><category term="venda"/><category term="anunci_nou"/><summary>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per QUATRE CAMINS PASSIVE S.L a Vilassar de Mar. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació</summary></entry>
 <entry><title>Anunci Inici Procediment d'Adjudicació de 14 habitatges d'HPO de venda promoguts per QUATRE CAMINS PASSIVE S.L al municipi de Vilassar de Mar</title><id>urn:rshpo:anunci_nou:8802</id><link href="https://www.registresolicitants.cat/files/File/PROCEDIMENT_HPO_DEFINITIU.pdf"/><updated>2026-12-08T09:15:14Z</updated><published>2025-05-06T00:00:00Z</published><category term="Vilassar de Mar"/><category term="venda"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 14 habitatges d'HPO de venda promoguts per QUATRE CAMINS PASSIVE S.L al municipi de Vilassar de Mar</summary></entry>
 </feed>

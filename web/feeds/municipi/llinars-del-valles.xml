@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
-<title>RSHPO Monitor · Llinars del Vallès</title>
+<title>Pisos de Protecció Oficial · Llinars del Vallès</title>
 <id>urn:rshpo:municipi:llinars-del-valles</id>
-<link rel="alternate" href=""/>
-<link rel="self" href="/feeds/municipi/llinars-del-valles.xml"/>
+<link rel="alternate" href="https://padrocatalan.github.io/rshpo-monitor/"/>
+<link rel="self" href="https://padrocatalan.github.io/rshpo-monitor/feeds/municipi/llinars-del-valles.xml"/>
 <updated>2026-12-08T09:14:38Z</updated>
-<author><name>RSHPO Monitor (no oficial)</name></author>
+<author><name>Pisos de Protecció Oficial (eina ciutadana no oficial)</name></author>
 <entry><title>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per URBELAN PROYECTOS E INVERSIONES, SL a Llinars del Vallès. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.</title><id>urn:rshpo:anunci_nou:9102</id><link href="https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9102"/><updated>2026-12-08T09:14:38Z</updated><published>2025-07-10T00:00:00Z</published><category term="Llinars del Vallès"/><category term="venda"/><category term="anunci_nou"/><summary>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per URBELAN PROYECTOS E INVERSIONES, SL a Llinars del Vallès. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.</summary></entry>
 <entry><title>Anunci Inici Procediment d'Adjudicació de 75 habitatges d'HPO de venda promoguts per URBELAN PROYECTOS E INVERSIONES, S.L. al municipi de Llinars del Vallès.</title><id>urn:rshpo:anunci_nou:9262</id><link href="https://www.registresolicitants.cat/files/File/ANUNCI_URBELAN_VDEF.pdf"/><updated>2026-12-08T09:14:23Z</updated><published>2025-09-15T00:00:00Z</published><category term="Llinars del Vallès"/><category term="venda"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 75 habitatges d'HPO de venda promoguts per URBELAN PROYECTOS E INVERSIONES, S.L. al municipi de Llinars del Vallès.</summary></entry>
 <entry><title>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per URBELAN PROYECTOS E INVERSIONES, SL a Llinars del Vallès. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.</title><id>urn:rshpo:anunci_nou:11083</id><link href="https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11083"/><updated>2026-12-08T09:10:17Z</updated><published>2026-11-30T00:00:00Z</published><category term="Llinars del Vallès"/><category term="venda"/><category term="anunci_nou"/><summary>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per URBELAN PROYECTOS E INVERSIONES, SL a Llinars del Vallès. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.</summary></entry>

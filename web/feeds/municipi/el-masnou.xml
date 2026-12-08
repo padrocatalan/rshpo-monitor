@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
-<title>RSHPO Monitor · El Masnou</title>
+<title>Pisos de Protecció Oficial · El Masnou</title>
 <id>urn:rshpo:municipi:el-masnou</id>
-<link rel="alternate" href=""/>
-<link rel="self" href="/feeds/municipi/el-masnou.xml"/>
+<link rel="alternate" href="https://padrocatalan.github.io/rshpo-monitor/"/>
+<link rel="self" href="https://padrocatalan.github.io/rshpo-monitor/feeds/municipi/el-masnou.xml"/>
 <updated>2026-12-08T09:16:34Z</updated>
-<author><name>RSHPO Monitor (no oficial)</name></author>
+<author><name>Pisos de Protecció Oficial (eina ciutadana no oficial)</name></author>
 <entry><title>Anunci Inici Procediment d'Adjudicació de 36 habitatges amb protecció oficial de venda promoguts per l'IMPSOL al municipi de El Masnou.</title><id>urn:rshpo:anunci_nou:8142</id><link href="https://www.registresolicitants.cat/files/File/BASES_masnou_venda.pdf"/><updated>2026-12-08T09:16:34Z</updated><published>2024-11-04T00:00:00Z</published><category term="El Masnou"/><category term="venda"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 36 habitatges amb protecció oficial de venda promoguts per l'IMPSOL al municipi de El Masnou.</summary></entry>
 <entry><title>Anunci Inici Procediment d'Adjudicació de 31 habitatges amb protecció oficial en règim de lloguer promoguts per l'IMPSOL al municipi de El Masnou.</title><id>urn:rshpo:anunci_nou:8143</id><link href="https://www.registresolicitants.cat/files/File/BASES_MASNOU_LLOGUER.pdf"/><updated>2026-12-08T09:16:31Z</updated><published>2024-11-04T00:00:00Z</published><category term="El Masnou"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 31 habitatges amb protecció oficial en règim de lloguer promoguts per l'IMPSOL al municipi de El Masnou.</summary></entry>
 </feed>
