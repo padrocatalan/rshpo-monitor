@@ -330,3 +330,13 @@ th { background: var(--grey-bg); }
 .hi { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 12px; background: var(--ok-bg); color: var(--ok-ink); }
 .hi .ic { width: 24px; height: 24px; }
 #install-ok[hidden], #install-direct[hidden] { display: none; }
+
+/* expectatives i avisos */
+#avisos-web:empty { display: none; }
+#avisos-web .callout { margin: 4px 0 12px; }
+.expect { list-style: none; padding: 0 !important; display: grid; gap: 14px; margin: 0; }
+.expect li { display: flex; gap: 12px; align-items: flex-start; margin: 0 !important; }
+.expect li > .ic { width: 24px; height: 24px; margin-top: 1px; }
+.expect .si > .ic { color: var(--brand-2); }
+.expect .no > .ic { color: var(--accent); }
+#expectatives { margin-top: 20px; }

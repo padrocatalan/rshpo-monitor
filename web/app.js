@@ -7,6 +7,17 @@ const LS_OLD_MINE = "rshpo.municipis";
 const LS_SEEN = "rshpo.vist";
 const LS_APTE = "rshpo.apte";
 const PAGE = 30;
+// Data de la darrera revisió humana dels textos de les guies. Actualitza-la quan es revisin.
+const GUIA_REVISADA = "2026-12-08";
+const HORES_AVIS = 12;   // dades sense actualitzar: avís
+const HORES_GREU = 48;   // dades sense actualitzar: avís greu
+const MESOS_REVISIO = 6; // guies sense revisar: avís
+// Pàgines oficials de les quals depèn cada pestanya.
+const FONTS_DE = {
+  apte: ["ingressos-hpo", "zones-hpo", "registre-requisits"],
+  "vull-un-pis": ["hpo", "faqs-acces", "ingressos-hpo", "preus-maxims", "registre-que-es", "registre-requisits", "registre-adjudicacio", "registre-formalitzacio", "registre-normativa"],
+  "ja-inscrit": ["faqs-tramits", "registre-que-es", "registre-adjudicacio", "registre-reclamacions"],
+};
 const TABS = ["inici", "apte", "perfil", "procediments", "anuncis", "vull-un-pis", "ja-inscrit", "installa"];
 
 const TIPUS = {
@@ -117,6 +128,7 @@ function showTab(name, focus) {
   const hash = name === "inici" ? "" : "#" + name;
   if (location.hash !== hash) history.replaceState(null, "", location.pathname + location.search + hash);
   if (focus) { $("#main").focus({ preventScroll: true }); window.scrollTo(0, 0); }
+  if (typeof renderAvisosWeb === "function" && state.meta.actualitzat !== undefined) renderAvisosWeb();
 }
 document.querySelectorAll(".tabs button").forEach((b) => b.addEventListener("click", () => showTab(b.dataset.tab, true)));
 document.addEventListener("click", (e) => {
@@ -520,7 +532,44 @@ function initApte() {
   });
 }
 
-function renderAll() { renderInici(); renderPerfil(); renderAnuncis(); renderProcs(); renderGuies(); renderApte(); }
+// ------------------------------------------------------------ avisos de desactualització
+function renderAvisosWeb() {
+  const box = $("#avisos-web");
+  const parts = [];
+  const tab = TABS.find((t) => !document.getElementById(t)?.hidden) || "inici";
+  const act = state.meta.actualitzat;
+  const hores = act ? (Date.now() - new Date(act)) / 36e5 : null;
+  if (hores != null && hores > HORES_AVIS) {
+    const greu = hores > HORES_GREU;
+    const quan = hores < 48 ? `${Math.round(hores)} hores` : `${Math.round(hores / 24)} dies`;
+    parts.push(h("p", { class: "callout" + (greu ? " danger" : "") }, icon("alert"), h("span", {},
+      h("b", {}, `Fa ${quan} que les dades no s'actualitzen. `),
+      "Pot faltar algun anunci o sorteig recent. Consulta també ", link("https://www.registresolicitants.cat/registre/", "la web oficial del Registre"), ".")));
+  }
+  const fonts = FONTS_DE[tab];
+  if (fonts) {
+    const pg = state.gencat.pagines || {};
+    const canviades = fonts.map((k) => pg[k]).filter((p) => p?.canviat && p.canviat.slice(0, 10) > GUIA_REVISADA);
+    if (canviades.length) {
+      parts.push(h("p", { class: "callout" }, icon("refresh"), h("span", {},
+        h("b", {}, "Una font oficial ha canviat i encara no hem revisat aquest text. "),
+        "Pot ser que alguna informació d'aquesta pàgina no estigui al dia. Comprova-ho a: ",
+        canviades.flatMap((p, i) => [i ? ", " : "", link(p.url, `${p.titol} (canvi del ${fmtDate(p.canviat)})`)]), ".")));
+    } else {
+      const d = new Date(GUIA_REVISADA + "T12:00:00");
+      d.setMonth(d.getMonth() + MESOS_REVISIO);
+      if (new Date() > d) parts.push(h("p", { class: "callout" }, icon("calendar"), h("span", {},
+        h("b", {}, `Aquests textos es van revisar el ${fmtDate(GUIA_REVISADA)}. `), "Fa més de sis mesos: comprova els detalls importants a les fonts oficials que s'hi citen.")));
+    }
+  }
+  box.replaceChildren(...parts);
+  const rev = $("#revisades");
+  if (rev) rev.textContent = fmtDate(GUIA_REVISADA);
+  const exp = $("#exp-revisio");
+  if (exp) exp.textContent = `Darrera revisió: ${fmtDate(GUIA_REVISADA)}.`;
+}
+
+function renderAll() { renderInici(); renderPerfil(); renderAnuncis(); renderProcs(); renderGuies(); renderApte(); renderAvisosWeb(); }
 
 // ------------------------------------------------------------ notificacions locals
 async function notifyNew() {

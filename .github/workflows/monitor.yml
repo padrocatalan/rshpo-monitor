@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
   pages: write
   id-token: write
 
@@ -61,8 +62,30 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          RSHPO_CANVIS_FONTS: ${{ runner.temp }}/canvis_fonts.json
           RSHPO_SITE_URL: ${{ vars.RSHPO_SITE_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name || 'rshpo-monitor') }}
         run: python -m rshpo.main --data ../web/data --feeds ../web/feeds
+      - name: Obre una tasca si ha canviat una font oficial
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CANVIS: ${{ runner.temp }}/canvis_fonts.json
+        run: |
+          [ -f "$CANVIS" ] || exit 0
+          python3 - <<'PY'
+          import json, os, subprocess
+          for e in json.load(open(os.environ["CANVIS"])):
+              apartats = "\n".join(f"- [ ] {a}" for a in e.get("apartats", [])) or "- [ ] (cap apartat assignat)"
+              body = (f"La pàgina oficial **{e['titol']}** ha canviat ({e['detectat'][:10]}).\n\n"
+                      f"Font: {e['url']}\n\n"
+                      "Comprova si el canvi afecta aquests apartats de la web i, si cal, corregeix-los "
+                      "i actualitza la data de revisió (`GUIA_REVISADA` a `web/app.js`):\n\n"
+                      f"{apartats}\n\n"
+                      "Fins que s'actualitzi aquesta data, la web mostra un avís que el text pot no estar al dia.")
+              subprocess.run(["gh", "api", f"repos/{os.environ['GITHUB_REPOSITORY']}/issues",
+                              "-f", f"title=Revisar: ha canviat «{e['titol']}»", "-f", f"body={body}",
+                              "-f", "labels[]=revisar-font"], check=False)
+          PY
       - name: Desa les dades
         if: github.event_name != 'push'
         run: |

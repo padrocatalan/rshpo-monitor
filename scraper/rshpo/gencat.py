@@ -16,6 +16,7 @@ from .parse import iso_date, text
 
 GENCAT = "https://habitatge.gencat.cat"
 ACTUALITAT = GENCAT + "/ca/Actualitat/"
+REGISTRE = "https://www.registresolicitants.cat/registre"
 
 # Pàgines que es vigilen. Clau estable -> (títol, ruta).
 PAGINES_REFERENCIA = {
@@ -53,6 +54,29 @@ PAGINES_REFERENCIA = {
         "Bo de lloguer jove",
         "/ca/ajuts/ajuts-pagament-habitatge/subvencions-bo-lloguer-jove/",
     ),
+    # Pàgines del Registre d'on surten els textos de les guies.
+    "registre-que-es": ("Registre: què és el Registre", REGISTRE + "/paginas/02_Sghp.jsp"),
+    "registre-requisits": ("Registre: requisits i documentació", REGISTRE + "/paginas/pagina.jsp?idPagina=11"),
+    "registre-adjudicacio": ("Registre: procediment d'adjudicació", REGISTRE + "/paginas/04_Adjudicacion.jsp"),
+    "registre-formalitzacio": ("Registre: formalització de l'adjudicació", REGISTRE + "/paginas/06_FormalizacionAdjudicacion.jsp"),
+    "registre-reclamacions": ("Registre: Comissió de Reclamacions", REGISTRE + "/paginas/05_ComisionReclamacion.jsp"),
+    "registre-normativa": ("Registre: normativa en vigor", REGISTRE + "/apuntate/01_normativa.jsp"),
+}
+
+# Apartats de la web que depenen de cada pàgina (per saber què cal revisar si canvia).
+APARTATS = {
+    "hpo": ["Com funciona: règims, modalitats, qui construeix"],
+    "faqs-acces": ["Com funciona: tipus d'ajuda, registres propis"],
+    "faqs-tramits": ["Ja estic inscrit/a"],
+    "ingressos-hpo": ["Puc optar-hi? (calculadora)", "Com funciona: règims i límits"],
+    "preus-maxims": ["Com funciona: modalitats"],
+    "zones-hpo": ["Puc optar-hi? (zones)"],
+    "registre-que-es": ["Com funciona: què és el Registre", "Ja estic inscrit/a"],
+    "registre-requisits": ["Puc optar-hi? (requisits i documents)", "Com funciona: qui s'hi pot inscriure"],
+    "registre-adjudicacio": ["Com funciona: com es reparteixen els pisos", "Ja estic inscrit/a"],
+    "registre-formalitzacio": ["Com funciona: com es reparteixen els pisos"],
+    "registre-reclamacions": ["Ja estic inscrit/a: reclamacions"],
+    "registre-normativa": ["Com funciona: normativa"],
 }
 
 _RELLEVANT = re.compile(
@@ -92,8 +116,10 @@ def main_text(page: str) -> str:
     """Text del contingut principal (<main>), sense menús ni scripts."""
     m = re.search(r"(?is)<main\b.*?</main>", page)
     block = m.group(0) if m else page
-    block = re.sub(r"(?is)<(nav|header|footer|form)\b.*?</\1>", " ", block)
-    return text(block)
+    block = re.sub(r"(?is)<(nav|header|footer|form|script|style)\b.*?</\1>", " ", block)
+    t = text(block)
+    # La capçalera del Registre mostra la data del dia: no és un canvi de contingut.
+    return re.sub(r"(?i)\b(dilluns|dimarts|dimecres|dijous|divendres|dissabte|diumenge),?\s+\d{1,2}\s+de\s+\w+\s+\d{4}", "", t)
 
 
 def fingerprint(page: str) -> str:

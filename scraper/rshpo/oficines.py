@@ -59,6 +59,10 @@ def parse_offices(page: str) -> list[dict]:
             low = line.lower()
             if low.startswith("tel"):
                 tel = re.sub(r"(?i)^tel\.?\s*:?\s*", "", line).strip()
+                m_fax = re.search(r"(?i)\s*fax\.?\s*:?\s*(.*)$", tel)
+                if m_fax:  # "93 864 12 10 Fax: 93 867 03 36"
+                    fax = fax or m_fax.group(1).strip()
+                    tel = tel[: m_fax.start()].strip()
             elif low.startswith("fax"):
                 fax = re.sub(r"(?i)^fax\.?\s*:?\s*", "", line).strip()
             elif low.startswith("url"):

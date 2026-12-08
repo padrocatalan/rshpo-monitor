@@ -155,6 +155,9 @@ def _terminis(p: dict) -> str:
     return " · ".join(parts)
 
 
+FP_VERSIO = 2
+
+
 def update_gencat(f: Fetcher, prev: dict) -> tuple[dict, list[dict]]:
     events = []
     old_news = {n["id"] for n in prev.get("actualitat", [])}
@@ -169,7 +172,7 @@ def update_gencat(f: Fetcher, prev: dict) -> tuple[dict, list[dict]]:
 
     pagines = dict(prev.get("pagines", {}))
     for key, (titol, path) in gencat.PAGINES_REFERENCIA.items():
-        url = gencat.GENCAT + path
+        url = path if path.startswith("http") else gencat.GENCAT + path
         try:
             page = f.get(url)
         except RuntimeError as err:
@@ -177,18 +180,24 @@ def update_gencat(f: Fetcher, prev: dict) -> tuple[dict, list[dict]]:
             continue
         fp = gencat.fingerprint(page)
         info = pagines.get(key, {})
-        changed = info.get("hash") and info["hash"] != fp
+        # Si canvia la manera de calcular l'empremta (FP_VERSIO), no és un canvi de la pàgina.
+        changed = info.get("hash") and info.get("v") == FP_VERSIO and info["hash"] != fp
         pagines[key] = {
             "titol": titol,
+            "font": "registre" if key.startswith("registre-") else "generalitat",
             "url": url,
             "hash": fp,
+            "v": FP_VERSIO,
             "comprovat": now(),
             "canviat": now() if changed else info.get("canviat"),
             "resum": gencat.main_text(page)[:400],
         }
         if changed:
-            events.append(event("gencat_pagina", f"{key}:{fp}", titol, url=url,
-                                text="La Generalitat ha actualitzat aquesta pàgina. Revisa si t'afecta."))
+            apartats = gencat.APARTATS.get(key, [])
+            ev = event("gencat_pagina", f"{key}:{fp}", titol, url=url,
+                       text="Ha canviat aquesta pàgina oficial. Revisa si t'afecta.")
+            ev["apartats"] = apartats
+            events.append(ev)
     if not prev:
         events = []  # Primera lectura: tot seria "nou", però no és una novetat.
     return {"actualitat": actualitat, "pagines": pagines}, events
@@ -286,6 +295,10 @@ def run(data_dir: Path, feeds_dir: Path, max_pages: int, site_url: str, notify: 
     ):
         update_ingressos(f, data_dir)
 
+    canvis = [e for e in ev_gen if e["tipus"] == "gencat_pagina"]
+    if canvis and os.environ.get("RSHPO_CANVIS_FONTS"):
+        # El workflow n'obre una tasca (issue) perquè algú revisi els textos de la web.
+        Path(os.environ["RSHPO_CANVIS_FONTS"]).write_text(json.dumps(canvis, ensure_ascii=False, indent=1), "utf-8")
     new_events = ev_news + ev_procs + ev_gen
     if bootstrap:
         # Primera execució: no són novetats reals, només l'històric.

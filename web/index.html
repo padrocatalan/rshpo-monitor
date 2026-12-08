@@ -80,6 +80,7 @@
 </nav>
 
 <main id="main" tabindex="-1">
+  <div id="avisos-web" aria-live="polite"></div>
   <!-- ============================================================ INICI -->
   <section id="inici" class="tab">
     <h2 class="hello">Què necessites?</h2>
@@ -109,6 +110,20 @@
       <span class="fic"><svg class="ic" aria-hidden="true"><use href="#i-phone-app"/></svg></span><span><b>Tingues-la al mòbil com una app</b><small>Gratis, sense botigues, en 3 tocs</small></span><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg>
     </a>
     <p class="unofficial" role="note"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg> <span><strong>Eina no oficial.</strong> No té cap relació amb la Generalitat ni amb l'Agència de l'Habitatge. La informació vàlida és sempre la de <a href="https://www.registresolicitants.cat/registre/" rel="noopener">registresolicitants.cat</a> i <a href="https://habitatge.gencat.cat/ca/inici/" rel="noopener">habitatge.gencat.cat</a>.</span></p>
+
+    <details class="fold" id="expectatives">
+      <summary><span class="fic"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg></span><span><b>Què pots esperar d'aquesta web (i què no)</b><small>Llegeix-ho abans de confiar-hi del tot</small></span><svg class="ic" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+      <div class="fold-body">
+        <ul class="expect">
+          <li class="si"><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg><span><b>Les dades es revisen soles cada 3 hores</b> a les webs oficials. Pot haver-hi unes hores de retard: si una data és urgent, comprova-la a la web oficial. Si un dia deixen d'actualitzar-se, ho veuràs avisat a dalt de tot.</span></li>
+          <li class="si"><svg class="ic" aria-hidden="true"><use href="#i-check-circle"/></svg><span><b>Les guies les revisa una persona.</b> Si una pàgina oficial canvia, la web ho detecta i avisa en aquella guia fins que es revisa el text. <span id="exp-revisio"></span></span></li>
+          <li class="no"><svg class="ic" aria-hidden="true"><use href="#i-x-circle"/></svg><span><b>No t'inscriu al Registre ni modifica la teva inscripció.</b> Això només es pot fer amb la sol·licitud oficial o a l'oficina d'habitatge.</span></li>
+          <li class="no"><svg class="ic" aria-hidden="true"><use href="#i-x-circle"/></svg><span><b>No substitueix les notificacions oficials.</b> Les llistes, els sorteigs i els requeriments es publiquen al Registre i t'arriben pels canals oficials. Si no reps un avís d'aquesta web, no vol dir que no hi hagi res: consulta també la <a href="https://www.registresolicitants.cat/registre/paginas/consultaTuParticipacion.jsp" rel="noopener">teva participació</a>.</span></li>
+          <li class="no"><svg class="ic" aria-hidden="true"><use href="#i-x-circle"/></svg><span><b>La calculadora és orientativa.</b> Qui decideix si compleixes els requisits és l'Administració, amb les bases de cada promoció.</span></li>
+          <li class="no"><svg class="ic" aria-hidden="true"><use href="#i-x-circle"/></svg><span><b>Els avisos al mòbil, ara per ara, només arriben quan obres l'app.</b> Per no perdre't res, entra-hi sovint o fes servir el canal de Telegram o l'RSS.</span></li>
+        </ul>
+      </div>
+    </details>
     <div class="status" id="status">Carregant dades…</div>
     <div id="mine-box"></div>
     <h2><svg class="ic" aria-hidden="true"><use href="#i-refresh"/></svg> Darreres novetats a Catalunya</h2>
@@ -488,7 +503,7 @@
 </main>
 
 <footer class="foot">
-  <p>Dades actualitzades: <span id="updated">—</span>. Fonts: Registre de Sol·licitants d'HPO i habitatge.gencat.cat. Projecte ciutadà de codi obert: no reprodueix els llistats de persones ni els resultats dels sorteigs; només hi enllaça.</p>
+  <p>Dades actualitzades: <span id="updated">—</span>. Guies revisades: <span id="revisades">—</span>. Fonts: Registre de Sol·licitants d'HPO i habitatge.gencat.cat. Projecte ciutadà de codi obert: no reprodueix els llistats de persones ni els resultats dels sorteigs; només hi enllaça.</p>
   <p><a href="https://github.com/padrocatalan/rshpo-monitor" rel="noopener">Codi font</a> (AGPL v3) · Textos amb llicència <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ca" rel="noopener">CC BY-SA 4.0</a> · <a href="https://github.com/padrocatalan/rshpo-monitor/issues" rel="noopener">Avisa'ns d'un error</a> · <a href="cartell.html">Cartell per imprimir</a></p>
 </footer>
 

@@ -183,3 +183,10 @@ def test_zones():
     assert set(m) == set(noms)
     assert m["El Masnou"]["nom_oficial"] == "Masnou, el"
     assert m["Calonge"]["nom_oficial"] == "Calonge i Sant Antoni"
+
+
+def test_fingerprint_ignora_data_del_registre():
+    a = "<html><body><p>dimarts, 08 de desembre 2026</p><p>Requisits: ser major d'edat.</p></body></html>"
+    b = a.replace("dimarts, 08 de desembre", "dimecres, 09 de desembre")
+    assert gencat.fingerprint(a) == gencat.fingerprint(b)
+    assert gencat.fingerprint(a) != gencat.fingerprint(a.replace("major", "menor"))
