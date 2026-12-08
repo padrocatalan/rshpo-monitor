@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · La Garriga</title>
 <id>urn:rshpo:municipi:la-garriga</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/la-garriga.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/la-garriga.xml"/>
 <updated>2026-12-08T09:11:15Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>Anunci Inici Procediment d'adjudicació d'habitatges d'HPO en règim de lloguer per a contingents especials al municipi de La Garriga.</title><id>urn:rshpo:anunci_nou:10624</id><link href="https://www.registresolicitants.cat/files/File/5599%20ESPECIALS.pdf"/><updated>2026-12-08T09:11:15Z</updated><published>2026-09-15T00:00:00Z</published><category term="La Garriga"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'adjudicació d'habitatges d'HPO en règim de lloguer per a contingents especials al municipi de La Garriga.</summary></entry>

@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · Molins de Rei</title>
 <id>urn:rshpo:municipi:molins-de-rei</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/molins-de-rei.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/molins-de-rei.xml"/>
 <updated>2026-12-08T09:10:56Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>Anunci Inici Procediment d'Adjudicació d'habitatges d'HPO en règim de lloguer promoguts per l'IMPSOL al municipi de Molins de Rei.</title><id>urn:rshpo:anunci_nou:10762</id><link href="https://www.registresolicitants.cat/files/File/BASES%20R10%20R13%20MOLINS%20DE%20REI_OK.pdf"/><updated>2026-12-08T09:10:56Z</updated><published>2026-10-01T00:00:00Z</published><category term="Molins de Rei"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació d'habitatges d'HPO en règim de lloguer promoguts per l'IMPSOL al municipi de Molins de Rei.</summary></entry>

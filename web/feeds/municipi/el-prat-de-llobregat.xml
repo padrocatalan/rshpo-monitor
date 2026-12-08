@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · El Prat de Llobregat</title>
 <id>urn:rshpo:municipi:el-prat-de-llobregat</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/el-prat-de-llobregat.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/el-prat-de-llobregat.xml"/>
 <updated>2026-12-08T09:15:38Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>Inici Procediment d'Adjudicació de 101 habitatges d'HPO en règim de lloguer a El Prat de Llobregat</title><id>urn:rshpo:anunci_nou:8602</id><link href="https://www.registresolicitants.cat/files/File/acord%20i%20bases%20el%20prat.pdf"/><updated>2026-12-08T09:15:38Z</updated><published>2025-03-11T00:00:00Z</published><category term="El Prat de Llobregat"/><category term="lloguer"/><category term="anunci_nou"/><summary>Inici Procediment d'Adjudicació de 101 habitatges d'HPO en règim de lloguer a El Prat de Llobregat</summary></entry>

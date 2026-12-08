@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · Lleida</title>
 <id>urn:rshpo:municipi:lleida</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/lleida.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/lleida.xml"/>
 <updated>2026-12-08T09:12:53Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>Anunci Inici Procediment d'Adjudicació de 79 habitatges d'HPO en règim de lloguer al municipi de Lleida.</title><id>urn:rshpo:anunci_nou:10002</id><link href="https://www.registresolicitants.cat/files/File/BASES%20ADJUDICACI%C3%83%C2%93%20LLOGUER_LLEIDA.pdf"/><updated>2026-12-08T09:12:53Z</updated><published>2026-03-16T00:00:00Z</published><category term="Lleida"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 79 habitatges d'HPO en règim de lloguer al municipi de Lleida.</summary></entry>

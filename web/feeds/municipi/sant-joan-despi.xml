@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · Sant Joan Despí</title>
 <id>urn:rshpo:municipi:sant-joan-despi</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/sant-joan-despi.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/sant-joan-despi.xml"/>
 <updated>2026-12-08T09:14:06Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per PROMARBE INVERSIONES, S.L a Sant Joan Despí. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació</title><id>urn:rshpo:anunci_nou:9403</id><link href="https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9403"/><updated>2026-12-08T09:14:06Z</updated><published>2025-10-09T00:00:00Z</published><category term="Sant Joan Despí"/><category term="venda"/><category term="anunci_nou"/><summary>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per PROMARBE INVERSIONES, S.L a Sant Joan Despí. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació</summary></entry>

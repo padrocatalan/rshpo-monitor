@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · Parets del Vallès</title>
 <id>urn:rshpo:municipi:parets-del-valles</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/parets-del-valles.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/parets-del-valles.xml"/>
 <updated>2026-12-08T09:13:16Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per CASAS NUEVAS LOW COST, S.L. a Parets del Vallès. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.</title><id>urn:rshpo:anunci_nou:9822</id><link href="https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=9822"/><updated>2026-12-08T09:13:16Z</updated><published>2026-01-26T00:00:00Z</published><category term="Parets del Vallès"/><category term="venda"/><category term="anunci_nou"/><summary>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per CASAS NUEVAS LOW COST, S.L. a Parets del Vallès. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.</summary></entry>

@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · Vallirana</title>
 <id>urn:rshpo:municipi:vallirana</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/vallirana.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/vallirana.xml"/>
 <updated>2026-12-08T09:12:46Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>Anunci Inici Procediment d'Adjudicació de 3 habitatges d'HPO en règim de lloguer promoguts per REALTOR GESTION, S.L ubicats al carrer Vallirana 25-27 de Barcelona.</title><id>urn:rshpo:anunci_nou:10062</id><link href="https://www.registresolicitants.cat/files/File/BASES_VALLIRANA_25_27_VDEF..pdf"/><updated>2026-12-08T09:12:46Z</updated><published>2026-03-27T00:00:00Z</published><category term="Vallirana"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 3 habitatges d'HPO en règim de lloguer promoguts per REALTOR GESTION, S.L ubicats al carrer Vallirana 25-27 de Barcelona.</summary></entry>

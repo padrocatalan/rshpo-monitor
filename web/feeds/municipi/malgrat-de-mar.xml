@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · Malgrat de Mar</title>
 <id>urn:rshpo:municipi:malgrat-de-mar</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/malgrat-de-mar.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/malgrat-de-mar.xml"/>
 <updated>2026-12-08T09:13:58Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>Inici Procediment d'Adjudicació de 46 habitatges d'HPO en règim de lloguer promoguts per VISOREN, S.L. al municipi de Malgrat de Mar.</title><id>urn:rshpo:anunci_nou:9462</id><link href="https://www.registresolicitants.cat/files/File/bases_i_annex1_MALGRATDEMAR.pdf"/><updated>2026-12-08T09:13:58Z</updated><published>2025-10-20T00:00:00Z</published><category term="Malgrat de Mar"/><category term="lloguer"/><category term="anunci_nou"/><summary>Inici Procediment d'Adjudicació de 46 habitatges d'HPO en règim de lloguer promoguts per VISOREN, S.L. al municipi de Malgrat de Mar.</summary></entry>

@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · Olesa de Montserrat</title>
 <id>urn:rshpo:municipi:olesa-de-montserrat</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/olesa-de-montserrat.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/olesa-de-montserrat.xml"/>
 <updated>2026-12-08T09:11:43Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>Anunci Inici Procediment d'Adjudicació de 28 habitatges d'HPO en règim de lloguer ubicats al carrer Indústria, 4 d'Olesa de Montserrat.</title><id>urn:rshpo:anunci_nou:10443</id><link href="https://www.registresolicitants.cat/files/File/Bases%20Adjudicacio%20Olesa_v12.pdf"/><updated>2026-12-08T09:11:43Z</updated><published>2026-07-09T00:00:00Z</published><category term="Olesa de Montserrat"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 28 habitatges d'HPO en règim de lloguer ubicats al carrer Indústria, 4 d'Olesa de Montserrat.</summary></entry>

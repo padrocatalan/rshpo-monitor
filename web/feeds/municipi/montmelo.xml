@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · Montmeló</title>
 <id>urn:rshpo:municipi:montmelo</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/montmelo.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/montmelo.xml"/>
 <updated>2026-12-08T09:14:25Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>Inici Procediment d'Adjudicació de 18 habitatges d'HPO en règim de lloguer al municipi de Montmeló.</title><id>urn:rshpo:anunci_nou:9222</id><link href="http:///www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=976"/><updated>2026-12-08T09:14:25Z</updated><published>2025-09-08T00:00:00Z</published><category term="Montmeló"/><category term="lloguer"/><category term="anunci_nou"/><summary>Url: /www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=976</summary></entry>

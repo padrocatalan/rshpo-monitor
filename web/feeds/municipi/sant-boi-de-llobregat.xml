@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · Sant Boi de Llobregat</title>
 <id>urn:rshpo:municipi:sant-boi-de-llobregat</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/sant-boi-de-llobregat.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/sant-boi-de-llobregat.xml"/>
 <updated>2026-12-08T09:14:02Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>Inici Procediment d'Adjudicació de 40 habitatges d'HPO en règim de lloguer al municipi de Sant Boi de Llobregat.</title><id>urn:rshpo:anunci_nou:9422</id><link href="http:///www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=1039"/><updated>2026-12-08T09:14:02Z</updated><published>2025-10-13T00:00:00Z</published><category term="Sant Boi de Llobregat"/><category term="lloguer"/><category term="anunci_nou"/><summary>Url: /www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=1039</summary></entry>

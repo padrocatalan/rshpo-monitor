@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · L'Ampolla</title>
 <id>urn:rshpo:municipi:l-ampolla</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/l-ampolla.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/l-ampolla.xml"/>
 <updated>2026-12-08T09:08:01Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>L'Ampolla · CAMÍ XALOC</title><id>urn:rshpo:procediment_nou:2647d73aebfa</id><link href="https://www.registresolicitants.cat/registre/apuntate/01_sorteos.jsp?&amp;ambito=1786"/><updated>2026-12-08T09:08:01Z</updated><published>2026-12-08T09:08:01Z</published><category term="L'Ampolla"/><category term="procediment_nou"/><summary>Límit d'inscripció: 2024-04-15</summary></entry>

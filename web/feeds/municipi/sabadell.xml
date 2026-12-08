@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · Sabadell</title>
 <id>urn:rshpo:municipi:sabadell</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/sabadell.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/sabadell.xml"/>
 <updated>2026-12-08T09:17:12Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>Anunci Inici Procediment d'Adjudicació de 36 habitatges d'HPO de venda promoguts per PROHABIT FORUM SL al municipi de Sabadell.</title><id>urn:rshpo:anunci_nou:7822</id><link href="https://www.registresolicitants.cat/files/File/240424_Anunci_procediment_europa.pdf"/><updated>2026-12-08T09:17:12Z</updated><published>2024-07-08T00:00:00Z</published><category term="Sabadell"/><category term="venda"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 36 habitatges d'HPO de venda promoguts per PROHABIT FORUM SL al municipi de Sabadell.</summary></entry>

@@ -2,8 +2,8 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
 <title>RSHPO Monitor · Vilallonga del Camp</title>
 <id>urn:rshpo:municipi:vilallonga-del-camp</id>
-<link rel="alternate" href="https://example.org/rshpo"/>
-<link rel="self" href="https://example.org/rshpo/feeds/municipi/vilallonga-del-camp.xml"/>
+<link rel="alternate" href=""/>
+<link rel="self" href="/feeds/municipi/vilallonga-del-camp.xml"/>
 <updated>2026-12-08T09:10:37Z</updated>
 <author><name>RSHPO Monitor (no oficial)</name></author>
 <entry><title>ALERTA: Propera adjudicació d'habitatge d'HPO de venda promoguts per WHITE AND YOU SL a VILALLONGA DEL CAMP. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.</title><id>urn:rshpo:anunci_nou:10882</id><link href="https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=10882"/><updated>2026-12-08T09:10:37Z</updated><published>2026-10-19T00:00:00Z</published><category term="Vilallonga del Camp"/><category term="venda"/><category term="anunci_nou"/><summary>ALERTA: Propera adjudicació d'habitatge d'HPO de venda promoguts per WHITE AND YOU SL a VILALLONGA DEL CAMP. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.</summary></entry>
