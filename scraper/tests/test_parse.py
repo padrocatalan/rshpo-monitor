@@ -190,3 +190,20 @@ def test_fingerprint_ignora_data_del_registre():
     b = a.replace("dimarts, 08 de desembre", "dimecres, 09 de desembre")
     assert gencat.fingerprint(a) == gencat.fingerprint(b)
     assert gencat.fingerprint(a) != gencat.fingerprint(a.replace("major", "menor"))
+
+
+def test_regles_oficines():
+    from rshpo.oficines import apply_rules
+    data = {
+        "Granollers": {"oficines": [
+            {"nom": "AGÈNCIA DE L'HABITATGE DE CATALUNYA", "tipus": "agencia", "telefon": "93 228 72 00"},
+            {"nom": "Granollers Promocions SA", "tipus": "local", "telefon": "93 860 12 00"},
+            {"nom": "Consell Comarcal del Vallès Oriental", "tipus": "comarcal", "telefon": "938 600 700"}]},
+        "Aiguafreda": {"oficines": [
+            {"nom": "AGÈNCIA DE L'HABITATGE DE CATALUNYA", "tipus": "agencia", "telefon": "93 228 72 00"},
+            {"nom": "Consell Comarcal del Vallès Oriental", "tipus": "comarcal"}]},
+    }
+    out = apply_rules(data)
+    assert [o["tipus"] for o in out["Granollers"]["oficines"]] == ["local", "agencia"]
+    assert out["Granollers"]["oficines"][1]["telefon"] == "012"
+    assert [o["tipus"] for o in out["Aiguafreda"]["oficines"]] == ["comarcal", "agencia"]

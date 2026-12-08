@@ -124,3 +124,28 @@ def apply_overrides(data: dict, overrides_path: Path) -> dict:
             row = data.setdefault(mun, {"oficines": []})
             row["oficines"] = [entry] + [o for o in row["oficines"] if o.get("nom") != entry.get("nom")]
     return data
+
+
+TELEFON_AGENCIA = "012"
+ORDRE = {"local": 0, "comarcal": 1, "agencia": 2}
+
+
+def apply_rules(data: dict) -> dict:
+    """Regles d'atenció que el directori oficial no reflecteix.
+
+    - Si el municipi té oficina local d'habitatge, és la que li correspon: no s'hi mostra el
+      consell comarcal (la cita prèvia oficial els llista tots dos).
+    - L'Agència de l'Habitatge s'atén per telèfon al 012.
+    - Ordre: primer la local, després la comarcal i, al final, l'Agència.
+    """
+    for row in data.values():
+        ofs = row.get("oficines", [])
+        if any(o.get("tipus") == "local" for o in ofs):
+            ofs = [o for o in ofs if o.get("tipus") != "comarcal"]
+        for o in ofs:
+            if o.get("tipus") == "agencia":
+                o["telefon"] = TELEFON_AGENCIA
+                o["nom"] = "Agència de l'Habitatge de Catalunya"
+                o["nota"] = "Informació general per telèfon al 012 (atenció ciutadana de la Generalitat)."
+        row["oficines"] = sorted(ofs, key=lambda o: ORDRE.get(o.get("tipus"), 3))
+    return data

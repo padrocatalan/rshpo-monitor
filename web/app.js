@@ -243,7 +243,10 @@ function officeBox(mun) {
     parts.push(h("p", { class: "callout" }, h("b", {}, `${mun} té registre propi. `), info.registre_propi.nota || ""));
   }
   if (info?.oficines?.length) {
-    parts.push(h("p", { class: "small" }, `Oficines on et pots adreçar si estàs empadronat/da a ${mun}:`));
+    const teLocal = info.oficines.some((o) => o.tipus === "local");
+    parts.push(h("p", { class: "small" }, teLocal
+      ? `Si estàs empadronat/da a ${mun}, la teva oficina és la local. L'Agència de l'Habitatge t'informa per telèfon.`
+      : `On has d'anar si estàs empadronat/da a ${mun}:`));
     parts.push(h("ul", { class: "offices" }, info.oficines.map(officeCard)));
     if (info.oficines.every((o) => o.tipus !== "local"))
       parts.push(h("p", { class: "small" }, "Al teu municipi no hi ha oficina local al directori oficial: et correspon el consell comarcal o directament l'Agència de l'Habitatge. Pregunta també a l'ajuntament, perquè algunes oficines donen servei als municipis veïns."));

@@ -244,7 +244,7 @@ def update_oficines(f: Fetcher | None, data_dir: Path) -> int:
     raw = load(raw_path, {})
     if not raw:
         return 0
-    merged = oficines.apply_overrides(json.loads(json.dumps(raw)), OVERRIDES)
+    merged = oficines.apply_rules(oficines.apply_overrides(json.loads(json.dumps(raw)), OVERRIDES))
     save(data_dir / "oficines.json", merged)
     return len(merged)
 
