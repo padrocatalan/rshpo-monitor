@@ -48,6 +48,9 @@ L'app no demana mai credencials. Els municipis preferits es desen al dispositiu 
   llengües les tradueix al moment el giny de Google Translate, que només es carrega si algú en tria una
   (llavors el text de la pàgina s'envia a Google). Té errors: cal marcar amb `translate="no"` els noms
   propis que tradueix malament, com «Generalitat».
+- **Infografia d'una pàgina A4** (`web/guia/infografia-*.pdf`) en les mateixes 4 llengües: els 4 passos,
+  els papers, el que és molt important i on t'ajuden. Textos i disseny a `tools/guia/infografia.mjs`;
+  per regenerar-la: `cd tools/guia && npm install && node infografia.mjs`.
 - **Guia en PDF** en català, castellà, anglès i àrab (`web/guia/guia-*.pdf`), amb botó de descàrrega a
   «Com funciona» i «Ja estic inscrit/a». Els textos són a `tools/guia/textos.mjs`; les traduccions són
   automàtiques (fetes amb IA) i convé que les revisi una persona nativa. Per regenerar-los (cal Playwright):

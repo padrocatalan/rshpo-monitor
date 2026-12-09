@@ -588,3 +588,5 @@ h3 { font-size: 1.15rem; }
 .placa .sub { font-size: clamp(1rem, 2.4vw, 1.18rem); margin-top: 8px; max-width: 40ch; color: var(--tinta); }
 @media (max-width: 760px) { .top { padding-top: 70px; } .placa { gap: 14px; align-items: flex-start; } }
 .placa .sub { max-width: 52ch; text-wrap: pretty; }
+.pdf-box .pdf-t { margin: 14px 0 0; font-weight: 700; }
+.pdf-box .langs { margin-top: 6px; }

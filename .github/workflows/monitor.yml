@@ -95,7 +95,7 @@ jobs:
                       "Comprova si el canvi afecta aquests apartats de la web i, si cal, corregeix-los "
                       "i actualitza la data de revisió (`GUIA_REVISADA` a `web/app.js`). Si afecta la guia en PDF, "
                       "corregeix també `tools/guia/textos.mjs` (les 4 llengües) i torna-la a generar "
-                      "(`cd tools/guia && npm install && node build.mjs`):\n\n"
+                      "(`cd tools/guia && npm install && npm run build`; inclou la infografia, `infografia.mjs`):\n\n"
                       f"{apartats}\n\n"
                       "Fins que s'actualitzi aquesta data, la web mostra un avís que el text pot no estar al dia.")
               subprocess.run(["gh", "api", f"repos/{os.environ['GITHUB_REPOSITORY']}/issues",
