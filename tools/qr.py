@@ -1,6 +1,6 @@
 """Genera web/qr.svg (codi QR de l'adreça pública) per al cartell imprimible.
 
-Ús: pip install qrcode && python tools/qr.py https://pisos.paca.cat/
+Ús: pip install qrcode && python tools/qr.py https://www.paca.cat/projectes/hpo
 """
 import sys
 from pathlib import Path
