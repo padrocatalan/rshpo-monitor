@@ -24,7 +24,7 @@ const FONTS = `
 @font-face { font-family: GA; font-weight: 700; src: url(data:font/woff2;base64,${font("@fontsource/noto-sans-arabic/files/noto-sans-arabic-arabic-700-normal.woff2")}) format("woff2"); }`;
 
 // Adreça que surt al PDF (la de PACAgraf, no la de GitHub).
-const WEB_PUBLICA = "paca.cat/projectes/hpo";
+const WEB_PUBLICA = "www.paca.cat/projectes/hpo";
 const LOGO = readFileSync(join(WEB, "icon.svg"), "utf8");
 const REVISAT = readFileSync(join(WEB, "app.js"), "utf8").match(/GUIA_REVISADA\s*=\s*"([\d-]+)"/)[1];
 
