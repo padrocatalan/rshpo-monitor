@@ -23,8 +23,8 @@ const FONTS = `
 @font-face { font-family: GA; font-weight: 400; src: url(data:font/woff2;base64,${font("@fontsource/noto-sans-arabic/files/noto-sans-arabic-arabic-400-normal.woff2")}) format("woff2"); }
 @font-face { font-family: GA; font-weight: 700; src: url(data:font/woff2;base64,${font("@fontsource/noto-sans-arabic/files/noto-sans-arabic-arabic-700-normal.woff2")}) format("woff2"); }`;
 
-const SITE = readFileSync(join(WEB, "qr.txt"), "utf8").trim();
-const QR = readFileSync(join(WEB, "qr.svg"), "utf8").replace(/<\?xml[^>]*>/, "");
+// Adreça que surt al PDF (la de PACAgraf, no la de GitHub).
+const WEB_PUBLICA = "paca.cat/projectes/hpo";
 const LOGO = readFileSync(join(WEB, "icon.svg"), "utf8");
 const REVISAT = readFileSync(join(WEB, "app.js"), "utf8").match(/GUIA_REVISADA\s*=\s*"([\d-]+)"/)[1];
 
@@ -83,6 +83,8 @@ td b { color: var(--persiana); }
 .links { list-style: none; padding: 0; font-size: 9.6pt; }
 .links b { background: none; }
 .links span[dir=ltr] { color: var(--persiana); }
+.web { margin: 10px 0 0; font-size: 10.6pt; }
+.web .url { font-weight: 700; color: var(--persiana); }
 .credits { margin-top: 10px; font-size: 8.2pt; color: var(--gris); }
 </style></head><body>
 <header>${LOGO}<div><h1>${esc(T.titol)}</h1><p>${esc(T.subtitol)}</p></div></header>
@@ -99,7 +101,7 @@ ${sec(T.modalitats.t, dl(T.modalitats.items))}
 ${sec(T.adjudicacio.t, `<ol class="steps">${T.adjudicacio.items.map(([a, b]) => `<li><b>${esc(a)}.</b> ${esc(b)}</li>`).join("")}</ol>`)}
 ${sec(T.inscrit.t, ul(T.inscrit.items))}
 ${sec(T.on.t, `<ul class="links">${T.on.items.map(([a, b]) => `<li><b>${esc(a)}:</b> ${/^(https?:|[a-z]+\.gencat)/.test(b) ? ltr(b) : esc(b)}</li>`).join("")}</ul>
-<div class="peu">${QR}<div><div>${esc(T.on.web)}</div><div class="url">${ltr(SITE)}</div></div></div>`)}
+<p class="web"><b>${esc(T.on.web)}</b> <span class="url">${ltr(WEB_PUBLICA)}</span></p>`)}
 <p class="credits">${esc(T.normativa)}<br>${esc(T.credits)}</p>
 </body></html>`;
 }
