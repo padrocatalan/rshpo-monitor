@@ -48,7 +48,7 @@ const T = {
     impT: "Molt important",
     imp: [["alert", "Si renuncies a un pis sense motiu, estaràs **5 anys** sense poder-te inscriure."], ["user", "Ningú et demanarà contrasenyes ni diners per telèfon o missatge."], ["home", "Si pots perdre el pis on vius, ves de seguida als serveis socials de l'ajuntament."]],
     onT: "On t'ajuden",
-    on: [["pin", "Oficina d'habitatge o consell comarcal: busca la teva a registresolicitants.cat, apartat «Cita prèvia»"], ["phone", "Agència de l'Habitatge: telèfon **012** i habitatge.gencat.cat"], ["file", "Registre de Sol·licitants: registresolicitants.cat"]],
+    on: [["pin", "__Per inscriure't:__ l'oficina local d'habitatge o l'Oficina Comarcal d'Habitatge del teu consell comarcal"], ["phone", "__Informació:__ Agència de l'Habitatge, telèfon **012** i habitatge.gencat.cat"], ["file", "__Quina oficina et toca?__ registresolicitants.cat, apartat «Cita prèvia»"]],
     peu: (d) => `Eina ciutadana, no oficial. La informació vàlida és la de registresolicitants.cat. Revisat el ${d}. Elaborat amb intel·ligència artificial (Claude, d'Anthropic) per a PACAgraf. CC BY-SA 4.0.`,
   },
   es: {
@@ -66,7 +66,7 @@ const T = {
     impT: "Muy importante",
     imp: [["alert", "Si renuncias a un piso sin motivo, estarás **5 años** sin poder inscribirte."], ["user", "Nadie te pedirá contraseñas ni dinero por teléfono o mensaje."], ["home", "Si puedes perder el piso donde vives, ve enseguida a los servicios sociales del ayuntamiento."]],
     onT: "Dónde te ayudan",
-    on: [["pin", "Oficina de vivienda o consejo comarcal: busca la tuya en registresolicitants.cat, apartado «Cita prèvia»"], ["phone", "Agència de l'Habitatge: teléfono **012** y habitatge.gencat.cat"], ["file", "Registro de Solicitantes: registresolicitants.cat"]],
+    on: [["pin", "__Para inscribirte:__ la oficina local de vivienda o la Oficina Comarcal de Vivienda de tu consejo comarcal"], ["phone", "__Información:__ Agència de l'Habitatge, teléfono **012** y habitatge.gencat.cat"], ["file", "__¿Qué oficina te toca?__ registresolicitants.cat, apartado «Cita prèvia»"]],
     peu: (d) => `Herramienta ciudadana, no oficial. La información válida es la de registresolicitants.cat. Revisado el ${d}. Hecho con inteligencia artificial (Claude, de Anthropic) para PACAgraf. Traducción automática del original en catalán. CC BY-SA 4.0.`,
   },
   en: {
@@ -84,7 +84,7 @@ const T = {
     impT: "Very important",
     imp: [["alert", "If you turn a home down without good reason, you can't register again for **5 years**."], ["user", "Nobody will ask you for passwords or money by phone or message."], ["home", "If you may lose your home, go straight away to the town council's social services."]],
     onT: "Where to get help",
-    on: [["pin", "Housing office or county council: find yours at registresolicitants.cat, \"Cita prèvia\" section"], ["phone", "Catalan Housing Agency: phone **012** and habitatge.gencat.cat"], ["file", "Register of Applicants: registresolicitants.cat"]],
+    on: [["pin", "__To register:__ your local housing office or the County Housing Office of your county council (consell comarcal)"], ["phone", "__Information:__ Catalan Housing Agency, phone **012** and habitatge.gencat.cat"], ["file", "__Which office is yours?__ registresolicitants.cat, \"Cita prèvia\" section"]],
     peu: (d) => `Citizen-run, unofficial tool. The official information is at registresolicitants.cat. Reviewed on ${d}. Made with artificial intelligence (Claude, by Anthropic) for PACAgraf. Machine translation of the Catalan original. CC BY-SA 4.0.`,
   },
   ar: {
@@ -102,7 +102,7 @@ const T = {
     impT: "مهم جدًا",
     imp: [["alert", "إذا رفضت مسكنًا دون سبب، لن تتمكن من التسجيل لمدة **5 سنوات**."], ["user", "لن يطلب منك أحد كلمات مرور أو مالًا عبر الهاتف أو الرسائل."], ["home", "إذا كنت معرّضًا لفقدان مسكنك، توجّه فورًا إلى الخدمات الاجتماعية في البلدية."]],
     onT: "أين تجد المساعدة",
-    on: [["pin", "مكتب السكن أو المجلس المحلي للمنطقة: ابحث عن مكتبك على registresolicitants.cat، قسم «Cita prèvia»"], ["phone", "وكالة الإسكان في كتالونيا: الهاتف **012** وhabitatge.gencat.cat"], ["file", "سجل الطالبين: registresolicitants.cat"]],
+    on: [["pin", "__للتسجيل:__ مكتب السكن المحلي أو مكتب السكن التابع للمجلس المحلي للمنطقة (consell comarcal)"], ["phone", "__للمعلومات:__ وكالة الإسكان في كتالونيا، الهاتف **012** وhabitatge.gencat.cat"], ["file", "__ما هو مكتبك؟__ registresolicitants.cat، قسم «Cita prèvia»"]],
     peu: (d) => `أداة مدنية غير رسمية. المعلومات الرسمية على registresolicitants.cat. تمت المراجعة في ${d}. أُعدّت بالذكاء الاصطناعي (Claude من Anthropic) لصالح PACAgraf. ترجمة آلية للنص الأصلي بالكتالانية. CC BY-SA 4.0.`,
   },
 };
@@ -111,6 +111,7 @@ const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;");
 // Marca les xifres i els noms de domini perquè l'àrab no les desordeni.
 const txt = (s) => esc(s)
   .replace(/\*\*(.+?)\*\*/g, "<mark>$1</mark>")
+  .replace(/__(.+?)__/g, "<b>$1</b>")
   .replace(/(www\.[a-z0-9./-]+|registresolicitants\.cat|habitatge\.gencat\.cat)/g, '<span dir="ltr">$1</span>');
 
 function html(lang) {
@@ -154,7 +155,7 @@ h1 { margin: 0; font-size: 28pt; line-height: 1.02; color: var(--persiana); lett
 .on ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr 1.25fr; gap: 4mm; }
 .on li { display: flex; gap: 2.5mm; align-items: flex-start; font-size: 10.2pt; line-height: 1.3; }
 .on li .ic { width: 6.5mm; height: 6.5mm; color: var(--persiana); }
-.on li:last-child { font-weight: 700; color: var(--persiana); }
+.on li b { color: var(--persiana); }
 footer { margin-top: 4mm; font-size: 7.8pt; color: var(--gris); line-height: 1.35; }
 </style></head><body>
 <header>${LOGO}<div><h1>${esc(L.titol)}</h1><p class="sub">${esc(L.sub)}</p></div></header>
