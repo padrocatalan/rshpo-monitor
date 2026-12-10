@@ -23,8 +23,6 @@ const FONTS = `
 @font-face { font-family: GA; font-weight: 400; src: url(data:font/woff2;base64,${font("@fontsource/noto-sans-arabic/files/noto-sans-arabic-arabic-400-normal.woff2")}) format("woff2"); }
 @font-face { font-family: GA; font-weight: 700; src: url(data:font/woff2;base64,${font("@fontsource/noto-sans-arabic/files/noto-sans-arabic-arabic-700-normal.woff2")}) format("woff2"); }`;
 
-// Adreça que surt al PDF (la de PACAgraf, no la de GitHub).
-const WEB_PUBLICA = "www.paca.cat/projectes/hpo";
 const LOGO = readFileSync(join(WEB, "icon.svg"), "utf8");
 const REVISAT = readFileSync(join(WEB, "app.js"), "utf8").match(/GUIA_REVISADA\s*=\s*"([\d-]+)"/)[1];
 
@@ -100,8 +98,7 @@ ${sec(T.regims.t, `<table><thead><tr>${T.regims.cap.map((c) => `<th>${esc(c)}</t
 ${sec(T.modalitats.t, dl(T.modalitats.items))}
 ${sec(T.adjudicacio.t, `<ol class="steps">${T.adjudicacio.items.map(([a, b]) => `<li><b>${esc(a)}.</b> ${esc(b)}</li>`).join("")}</ol>`)}
 ${sec(T.inscrit.t, ul(T.inscrit.items))}
-${sec(T.on.t, `<ul class="links">${T.on.items.map(([a, b]) => `<li><b>${esc(a)}:</b> ${/^(https?:|[a-z]+\.gencat)/.test(b) ? ltr(b) : esc(b)}</li>`).join("")}</ul>
-<p class="web"><b>${esc(T.on.web)}</b> <span class="url">${ltr(WEB_PUBLICA)}</span></p>`)}
+${sec(T.on.t, `<ul class="links">${T.on.items.map(([a, b]) => `<li><b>${esc(a)}:</b> ${/^(https?:|[a-z]+\.gencat)/.test(b) ? ltr(b) : esc(b)}</li>`).join("")}</ul>`)}
 <p class="credits">${esc(T.normativa)}<br>${esc(T.credits)}</p>
 </body></html>`;
 }

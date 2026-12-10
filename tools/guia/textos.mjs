@@ -16,9 +16,9 @@ export const LLENGUES = {
     passos: {
       t: "En 3 passos",
       items: [
-        ["Mira si hi pots optar", "Ingressos, requisits i documents (pàgines 2 i 3). Calculadora a la web."],
+        ["Mira si hi pots optar", "Ingressos, requisits i documents (pàgines 2 i 3)."],
         ["Inscriu-te al Registre", "És gratuït i ho pots fer en qualsevol moment, en línia o a l'oficina d'habitatge."],
-        ["Espera els sorteigs dels teus municipis", "Activa els avisos a la web per saber quan en surt un."],
+        ["Espera els sorteigs dels teus municipis", "Els anuncis surten a la web del Registre (registresolicitants.cat)."],
       ],
     },
     tipus: {
@@ -72,7 +72,7 @@ export const LLENGUES = {
         ["Règim general", "5 vegades l'IRSC en àrees de demanda residencial forta i acreditada; 5,5 vegades a la resta"],
         ["Preu concertat", "6,5 vegades l'IRSC"],
       ],
-      nota: "L'IRSC és l'Indicador de Renda de Suficiència de Catalunya. El límit en euros depèn del règim, del nombre de persones i, en els pisos més antics, de la zona del municipi. Calcula el teu cas a la web («Puc optar-hi?»).",
+      nota: "L'IRSC és l'Indicador de Renda de Suficiència de Catalunya. El límit en euros depèn del règim, del nombre de persones i, en els pisos més antics, de la zona del municipi. Les taules oficials són a habitatge.gencat.cat.",
     },
     modalitats: {
       t: "Compra, lloguer o opció de compra",
@@ -114,9 +114,8 @@ export const LLENGUES = {
         ["Registre de Sol·licitants", `${R}/registre/`],
         ["Sol·licitud d'inscripció", `${R}/registre/solicitud/index.jsp`],
         ["Habitatge (Generalitat)", "habitatge.gencat.cat"],
-        ["La teva oficina d'habitatge", "a la web, pestanya «El meu perfil»"],
+        ["La teva oficina d'habitatge o consell comarcal (cita prèvia)", "https://www.registresolicitants.cat/registre/apuntate/citaprevia01.jsp"],
       ],
-      web: "Pàgina web i app (eina ciutadana, no oficial):",
     },
     normativa: "Normativa: Llei 18/2007 del dret a l'habitatge; Decret 106/2009 (Registre i adjudicació); Decret 75/2014; Instrucció 2/2021; Decret llei 2/2025 (límits d'ingressos).",
     credits: "Elaborat amb intel·ligència artificial: Claude, d'Anthropic, n'ha fet el disseny i els textos, per encàrrec i sota la direcció de PACAgraf. Textos redactats a partir de les fonts oficials. Llicència CC BY-SA 4.0.",
@@ -133,9 +132,9 @@ export const LLENGUES = {
     passos: {
       t: "En 3 pasos",
       items: [
-        ["Comprueba si puedes optar", "Ingresos, requisitos y documentos (páginas 2 y 3). Calculadora en la web."],
+        ["Comprueba si puedes optar", "Ingresos, requisitos y documentos (páginas 2 y 3)."],
         ["Inscríbete en el Registro", "Es gratuito y puedes hacerlo en cualquier momento, en línea o en la oficina de vivienda."],
-        ["Espera los sorteos de tus municipios", "Activa los avisos en la web para saber cuándo sale uno."],
+        ["Espera los sorteos de tus municipios", "Los anuncios salen en la web del Registro (registresolicitants.cat)."],
       ],
     },
     tipus: {
@@ -189,7 +188,7 @@ export const LLENGUES = {
         ["Régimen general", "5 veces el IRSC en áreas de demanda residencial fuerte y acreditada; 5,5 veces en el resto"],
         ["Precio concertado", "6,5 veces el IRSC"],
       ],
-      nota: "El IRSC es el Indicador de Renta de Suficiencia de Cataluña. El límite en euros depende del régimen, del número de personas y, en los pisos más antiguos, de la zona del municipio. Calcula tu caso en la web («Puc optar-hi?»).",
+      nota: "El IRSC es el Indicador de Renta de Suficiencia de Cataluña. El límite en euros depende del régimen, del número de personas y, en los pisos más antiguos, de la zona del municipio. Las tablas oficiales están en habitatge.gencat.cat.",
     },
     modalitats: {
       t: "Compra, alquiler u opción de compra",
@@ -231,9 +230,8 @@ export const LLENGUES = {
         ["Registro de Solicitantes", `${R}/registre/`],
         ["Solicitud de inscripción", `${R}/registre/solicitud/index.jsp`],
         ["Vivienda (Generalitat)", "habitatge.gencat.cat"],
-        ["Tu oficina de vivienda", "en la web, pestaña «El meu perfil»"],
+        ["Tu oficina de vivienda o consejo comarcal (cita previa)", "https://www.registresolicitants.cat/registre/apuntate/citaprevia01.jsp"],
       ],
-      web: "Página web y app (herramienta ciudadana, no oficial):",
     },
     normativa: "Normativa: Ley 18/2007 del derecho a la vivienda; Decreto 106/2009 (Registro y adjudicación); Decreto 75/2014; Instrucción 2/2021; Decreto ley 2/2025 (límites de ingresos).",
     credits: "Elaborado con inteligencia artificial: Claude, de Anthropic, ha hecho el diseño y los textos, por encargo y bajo la dirección de PACAgraf. Textos redactados a partir de las fuentes oficiales. Licencia CC BY-SA 4.0.",
@@ -250,9 +248,9 @@ export const LLENGUES = {
     passos: {
       t: "In 3 steps",
       items: [
-        ["Check whether you qualify", "Income, requirements and documents (pages 2 and 3). There is a calculator on the website."],
+        ["Check whether you qualify", "Income, requirements and documents (pages 2 and 3)."],
         ["Sign up for the Register", "It is free and you can do it at any time, online or at your local housing office."],
-        ["Wait for the draws in your chosen towns", "Turn on alerts on the website to know when one opens."],
+        ["Wait for the draws in your chosen towns", "Announcements are published on the Register's website (registresolicitants.cat)."],
       ],
     },
     tipus: {
@@ -306,7 +304,7 @@ export const LLENGUES = {
         ["General scheme (règim general)", "5 times the IRSC in areas of strong, proven housing demand; 5.5 times elsewhere"],
         ["Agreed price (preu concertat)", "6.5 times the IRSC"],
       ],
-      nota: "The IRSC is Catalonia's Sufficiency Income Indicator. The limit in euros depends on the scheme, the number of people and, for older homes, the zone of the town. Work out your case on the website (\"Puc optar-hi?\").",
+      nota: "The IRSC is Catalonia's Sufficiency Income Indicator. The limit in euros depends on the scheme, the number of people and, for older homes, the zone of the town. The official tables are at habitatge.gencat.cat.",
     },
     modalitats: {
       t: "Buy, rent or rent-to-buy",
@@ -348,9 +346,8 @@ export const LLENGUES = {
         ["Register of Applicants", `${R}/registre/`],
         ["Registration application", `${R}/registre/solicitud/index.jsp`],
         ["Housing (Generalitat)", "habitatge.gencat.cat"],
-        ["Your housing office", "on the website, \"El meu perfil\" tab"],
+        ["Your housing office or county council (appointments)", "https://www.registresolicitants.cat/registre/apuntate/citaprevia01.jsp"],
       ],
-      web: "Website and app (citizen-run, unofficial tool):",
     },
     normativa: "Legislation: Law 18/2007 on the right to housing; Decree 106/2009 (Register and allocation); Decree 75/2014; Instruction 2/2021; Decree-law 2/2025 (income limits).",
     credits: "Made with artificial intelligence: Claude, by Anthropic, did the design and the texts, commissioned and directed by PACAgraf. Texts based on the official sources. Licence CC BY-SA 4.0.",
@@ -367,9 +364,9 @@ export const LLENGUES = {
     passos: {
       t: "في 3 خطوات",
       items: [
-        ["تحقّق مما إذا كنت مؤهلًا", "الدخل والشروط والوثائق (الصفحتان 2 و3). توجد آلة حاسبة على الموقع."],
+        ["تحقّق مما إذا كنت مؤهلًا", "الدخل والشروط والوثائق (الصفحتان 2 و3)."],
         ["سجّل في السجل", "التسجيل مجاني ويمكنك القيام به في أي وقت، عبر الإنترنت أو في مكتب السكن."],
-        ["انتظر القرعات في البلديات التي اخترتها", "فعّل التنبيهات على الموقع لتعرف متى تُفتح قرعة."],
+        ["انتظر القرعات في البلديات التي اخترتها", "تُنشر الإعلانات على موقع السجل (registresolicitants.cat)."],
       ],
     },
     tipus: {
@@ -423,7 +420,7 @@ export const LLENGUES = {
         ["النظام العام (règim general)", "5 مرات مؤشر IRSC في المناطق ذات الطلب السكني المرتفع والمثبت؛ 5.5 مرة في غيرها"],
         ["السعر المتفق عليه (preu concertat)", "6.5 مرة مؤشر IRSC"],
       ],
-      nota: "IRSC هو مؤشر دخل الكفاية في كتالونيا. يعتمد الحد باليورو على النظام وعدد الأشخاص، وفي المساكن الأقدم على منطقة البلدية. احسب حالتك على الموقع («Puc optar-hi?»).",
+      nota: "IRSC هو مؤشر دخل الكفاية في كتالونيا. يعتمد الحد باليورو على النظام وعدد الأشخاص، وفي المساكن الأقدم على منطقة البلدية. الجداول الرسمية على habitatge.gencat.cat.",
     },
     modalitats: {
       t: "شراء أو إيجار أو إيجار مع خيار الشراء",
@@ -465,9 +462,8 @@ export const LLENGUES = {
         ["سجل الطالبين", `${R}/registre/`],
         ["طلب التسجيل", `${R}/registre/solicitud/index.jsp`],
         ["السكن (حكومة كتالونيا)", "habitatge.gencat.cat"],
-        ["مكتب السكن الخاص بك", "على الموقع، تبويب «El meu perfil»"],
+        ["مكتب السكن أو المجلس المحلي للمنطقة (حجز موعد)", "https://www.registresolicitants.cat/registre/apuntate/citaprevia01.jsp"],
       ],
-      web: "الموقع الإلكتروني والتطبيق (أداة مدنية غير رسمية):",
     },
     normativa: "التشريعات: القانون 18/2007 بشأن الحق في السكن؛ المرسوم 106/2009 (السجل والتخصيص)؛ المرسوم 75/2014؛ التعليمة 2/2021؛ المرسوم بقانون 2/2025 (حدود الدخل).",
     credits: "أُعدّ بالذكاء الاصطناعي: قام Claude من Anthropic بالتصميم وكتابة النصوص، بتكليف من PACAgraf وتحت إشرافه. النصوص مستندة إلى المصادر الرسمية. الترخيص CC BY-SA 4.0.",
