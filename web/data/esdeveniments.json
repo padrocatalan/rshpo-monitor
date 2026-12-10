@@ -1,5 +1,29 @@
 [
  {
+  "id": "anunci_nou:11143",
+  "tipus": "anunci_nou",
+  "etiqueta": "Nou anunci al Registre",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 14 habitatges d'HPO de venda promoguts per PROMIMAT 2020 S.L al municipi de Mataró.",
+  "detectat": "2026-12-10T18:20:22Z",
+  "data": "2026-12-10",
+  "url": "https://www.registresolicitants.cat/files/File/Procediment%20adjudicacio%20v4_PROMIMAT.pdf",
+  "municipi": "Mataró",
+  "regim": "venda",
+  "modalitat": "compra"
+ },
+ {
+  "id": "anunci_nou:11162",
+  "tipus": "anunci_nou",
+  "etiqueta": "Nou anunci al Registre",
+  "titol": "AVÍS: Anul·lació de l'Anunci Inici Procediment d'Adjudicació de 51 habitatges d'HPO amb dret de superfície al municipi de Terrassa publicat el dia 05/11/2026 atès que s'ha detectat una errada a la qualificació definitiva dels habitatges.",
+  "detectat": "2026-12-10T18:20:19Z",
+  "data": "2026-12-10",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11162",
+  "municipi": "Terrassa",
+  "regim": "dret de superfície",
+  "modalitat": "dret_superficie"
+ },
+ {
   "id": "anunci_nou:7782",
   "tipus": "anunci_nou",
   "etiqueta": "Nou anunci al Registre",

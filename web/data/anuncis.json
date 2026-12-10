@@ -1,5 +1,44 @@
 [
  {
+  "id": 11162,
+  "data": "2026-12-10",
+  "titol": "AVÍS: Anul·lació de l'Anunci Inici Procediment d'Adjudicació de 51 habitatges d'HPO amb dret de superfície al municipi de Terrassa publicat el dia 05/11/2026 atès que s'ha detectat una errada a la qualificació definitiva dels habitatges.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11162",
+  "detectat": "2026-12-10T18:20:19Z",
+  "tipus": "anul·lacio",
+  "regim": "dret de superfície",
+  "habitatges": 51,
+  "municipi": "Terrassa",
+  "modalitat": "dret_superficie",
+  "qualificacio": null,
+  "promotor": null,
+  "tipus_promotor": null
+ },
+ {
+  "id": 11143,
+  "data": "2026-12-10",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 14 habitatges d'HPO de venda promoguts per PROMIMAT 2020 S.L al municipi de Mataró.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Procediment%20adjudicacio%20v4_PROMIMAT.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11143",
+  "detectat": "2026-12-10T18:20:22Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 14,
+  "municipi": "Mataró",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "PROMIMAT 2020 S.L",
+  "tipus_promotor": "privat"
+ },
+ {
   "id": 11125,
   "data": "2026-12-04",
   "titol": "AVÍS: Anul·lació de l’alerta del procediment d’adjudicació dels habitatges amb protecció oficial promoguts per TITAN ACTIVOS a Badalona, publicada el 16/07/2026.",
