@@ -54,7 +54,8 @@ ul, ol { margin: 0; padding-inline-start: 18px; }
 li { margin: 2px 0; }
 li::marker { color: var(--persiana); }
 b { font-weight: 700; }
-.marca b { background: linear-gradient(transparent 60%, rgb(242 194 48 / .65) 60%, rgb(242 194 48 / .65) 92%, transparent 92%); }
+.marca b { background: linear-gradient(#f6d56b, #f6d56b) no-repeat 0 88% / 100% 42%; }
+.dsub { margin: 6px 0 2px; font-weight: 700; }
 ul.dl { list-style: none; padding: 0; }
 ul.dl li { padding: 4px 0; border-bottom: 1px solid var(--ratlla); margin: 0; }
 ul.dl li:last-child { border-bottom: 0; }
@@ -92,7 +93,7 @@ ${sec(T.tipus.t, dl(T.tipus.items))}
 ${sec(T.registre.t, ul(T.registre.items), "marca")}
 <div class="dos">
 ${sec(T.requisits.t, `<p class="nota" style="margin:0 0 4px">${esc(T.requisits.intro)}</p>${ul(T.requisits.items.map(esc))}`)}
-${sec(T.documents.t, `${ul(T.documents.items.map(esc))}<p class="nota">${esc(T.documents.nota)}</p>`)}
+${sec(T.documents.t, `<p class="dsub">${esc(T.documents.sub)}</p>${ul(T.documents.items.map((x) => esc(x).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>')))}<p class="dsub">${esc(T.documents.siT)}</p>${ul(T.documents.si.map(([a, b]) => `<b>${esc(a)}:</b> ${esc(b)}`))}<p class="nota">${esc(T.documents.nota)}</p>`)}
 </div>
 ${sec(T.regims.t, `<table><thead><tr>${T.regims.cap.map((c) => `<th>${esc(c)}</th>`).join("")}</tr></thead><tbody>${T.regims.files.map((r) => `<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td></tr>`).join("")}</tbody></table><p class="nota">${esc(T.regims.nota)}</p>`)}
 ${sec(T.modalitats.t, dl(T.modalitats.items))}

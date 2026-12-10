@@ -43,8 +43,12 @@ const T = {
       ["dice", "Espera el sorteig", ["Només hi entres si ja estaves inscrit/a quan comença.", "Mira si surts a la llista. Si no hi ets, tens **10 dies hàbils** per reclamar.", "El dia del sorteig surt una llista per ordre."]],
       ["key", "Si et toca", ["Porta els papers en **10 dies hàbils**.", "Signa el contracte.", "Tens **3 mesos** per anar-hi a viure."]],
     ],
-    docsT: "Què has de preparar",
-    docs: ["DNI o NIE de totes les persones", "Certificat d'empadronament", "Declaració de la renda o certificat d'ingressos", "Llibre de família o prova que viviu junts"],
+    docsT: "Què has de portar per inscriure't",
+    docsSub: "Tothom ha de portar:",
+    docs: ["La **sol·licitud d'inscripció** emplenada i **signada per totes les persones majors d'edat** que viureu juntes.", "**Fotocòpia del DNI o NIE** de cada persona.", "**Fotocòpia del llibre de família**, o un document que demostri que viviu junts o que sou parella estable.", "**Certificat d'empadronament** amb la data d'alta. El demanes a l'ajuntament.", "**Justificants d'ingressos** de totes les persones: la declaració de la renda o certificats d'ingressos."],
+    siT: "I, a més, només si et passa això:",
+    si: [["No fas la declaració de la renda", "declaració responsable, justificants dels ingressos i retencions, i certificat d'Hisenda (Agència Tributària) que diu que no l'has presentada."], ["Estàs separat/da o divorciat/da", "el conveni regulador i la sentència que l'aprova."], ["Estàs afectat/da per la Llei 24/2015 (emergència d'habitatge)", "el document específic que hi ha a la web del Registre."]],
+    docsNota: "Segons el teu cas, a l'oficina et poden demanar altres papers. Font: registresolicitants.cat, «Requisits / Documentació».",
     impT: "Molt important",
     imp: [["alert", "Si renuncies a un pis sense motiu, estaràs **5 anys** sense poder-te inscriure."], ["user", "Ningú et demanarà contrasenyes ni diners per telèfon o missatge."], ["home", "Si pots perdre el pis on vius, ves de seguida als serveis socials de l'ajuntament."]],
     onT: "On t'ajuden",
@@ -61,8 +65,12 @@ const T = {
       ["dice", "Espera el sorteo", ["Solo entras si ya estabas inscrito/a cuando empieza.", "Mira si sales en la lista. Si no estás, tienes **10 días hábiles** para reclamar.", "El día del sorteo sale una lista por orden."]],
       ["key", "Si te toca", ["Lleva los papeles en **10 días hábiles**.", "Firma el contrato.", "Tienes **3 meses** para ir a vivir allí."]],
     ],
-    docsT: "Qué tienes que preparar",
-    docs: ["DNI o NIE de todas las personas", "Certificado de empadronamiento", "Declaración de la renta o certificado de ingresos", "Libro de familia o prueba de que vivís juntos"],
+    docsT: "Qué tienes que llevar para inscribirte",
+    docsSub: "Todo el mundo tiene que llevar:",
+    docs: ["La **solicitud de inscripción** rellenada y **firmada por todas las personas mayores de edad** que viviréis juntas.", "**Fotocopia del DNI o NIE** de cada persona.", "**Fotocopia del libro de familia**, o un documento que demuestre que vivís juntos o que sois pareja estable.", "**Certificado de empadronamiento** con la fecha de alta. Lo pides en el ayuntamiento.", "**Justificantes de ingresos** de todas las personas: la declaración de la renta o certificados de ingresos."],
+    siT: "Y, además, solo si te pasa esto:",
+    si: [["No haces la declaración de la renta", "declaración responsable, justificantes de los ingresos y retenciones, y certificado de Hacienda (Agencia Tributaria) que dice que no la has presentado."], ["Estás separado/a o divorciado/a", "el convenio regulador y la sentencia que lo aprueba."], ["Estás afectado/a por la Ley 24/2015 (emergencia de vivienda)", "el documento específico que hay en la web del Registro."]],
+    docsNota: "Según tu caso, en la oficina te pueden pedir otros papeles. Fuente: registresolicitants.cat, «Requisits / Documentació».",
     impT: "Muy importante",
     imp: [["alert", "Si renuncias a un piso sin motivo, estarás **5 años** sin poder inscribirte."], ["user", "Nadie te pedirá contraseñas ni dinero por teléfono o mensaje."], ["home", "Si puedes perder el piso donde vives, ve enseguida a los servicios sociales del ayuntamiento."]],
     onT: "Dónde te ayudan",
@@ -79,8 +87,12 @@ const T = {
       ["dice", "Wait for the draw", ["You only take part if you were already registered when it starts.", "Check if you're on the list. If not, you have **10 working days** to object.", "On the day of the draw, a ranked list is published."]],
       ["key", "If you're selected", ["Hand in your documents within **10 working days**.", "Sign the contract.", "You have **3 months** to move in."]],
     ],
-    docsT: "What to prepare",
-    docs: ["DNI or NIE (ID) of everyone", "Certificate of residence (empadronament)", "Tax return or proof of income", "Family book or proof that you live together"],
+    docsT: "What to bring to register",
+    docsSub: "Everyone must bring:",
+    docs: ["The **registration application**, filled in and **signed by every adult** who will live together.", "**A photocopy of the DNI or NIE** (ID) of each person.", "**A photocopy of the family book** (llibre de família), or a document proving that you live together or are a stable couple.", "**Certificate of residence** (certificat d'empadronament) showing the date you registered. Ask for it at the town council.", "**Proof of income** for everyone: the tax return (declaració de la renda) or income certificates."],
+    siT: "And also, only if this applies to you:",
+    si: [["You don't file a tax return", "a signed statement (declaració responsable), proof of income and tax withheld, and a certificate from the Tax Agency (Agència Tributària) saying you have not filed one."], ["You are separated or divorced", "the separation agreement (conveni regulador) and the court ruling that approves it."], ["You are covered by Law 24/2015 (housing emergency)", "the specific form on the Register's website."]],
+    docsNota: "Depending on your case, the office may ask for other papers. Source: registresolicitants.cat, \"Requisits / Documentació\".",
     impT: "Very important",
     imp: [["alert", "If you turn a home down without good reason, you can't register again for **5 years**."], ["user", "Nobody will ask you for passwords or money by phone or message."], ["home", "If you may lose your home, go straight away to the town council's social services."]],
     onT: "Where to get help",
@@ -97,8 +109,12 @@ const T = {
       ["dice", "انتظر القرعة", ["لا تشارك إلا إذا كنت مسجّلًا عند بدء الإجراء.", "تحقّق من ظهور اسمك في القائمة. إن لم يظهر، لديك **10 أيام عمل** للاعتراض.", "يوم القرعة تُنشر قائمة مرتبة."]],
       ["key", "إذا تم اختيارك", ["قدّم الوثائق خلال **10 أيام عمل**.", "وقّع العقد.", "لديك **3 أشهر** للانتقال إليه."]],
     ],
-    docsT: "ما الذي يجب أن تجهّزه",
-    docs: ["DNI أو NIE لجميع الأشخاص", "شهادة الإقامة (empadronament)", "التصريح الضريبي أو شهادة الدخل", "دفتر العائلة أو ما يثبت أنكم تعيشون معًا"],
+    docsT: "ما الذي يجب أن تحضره للتسجيل",
+    docsSub: "على الجميع إحضار:",
+    docs: ["**طلب التسجيل** مملوءًا و**موقّعًا من جميع البالغين** الذين سيعيشون معًا.", "**نسخة من DNI أو NIE** (الهوية) لكل شخص.", "**نسخة من دفتر العائلة** (llibre de família)، أو وثيقة تثبت أنكم تعيشون معًا أو أنكم شريكان مستقران.", "**شهادة الإقامة** (certificat d'empadronament) مع تاريخ التسجيل. تطلبها من البلدية.", "**إثباتات الدخل** لجميع الأشخاص: التصريح الضريبي (declaració de la renda) أو شهادات الدخل."],
+    siT: "وبالإضافة إلى ذلك، فقط في هذه الحالات:",
+    si: [["لا تقدّم تصريحًا ضريبيًا", "تصريح بالمسؤولية (declaració responsable)، وإثباتات الدخل والاقتطاعات، وشهادة من مصلحة الضرائب (Agència Tributària) تفيد بأنك لم تقدّمه."], ["أنت منفصل أو مطلّق", "اتفاقية الانفصال (conveni regulador) والحكم الذي يعتمدها."], ["أنت مشمول بالقانون 24/2015 (طوارئ السكن)", "الوثيقة الخاصة الموجودة على موقع السجل."]],
+    docsNota: "حسب حالتك، قد يطلب منك المكتب أوراقًا أخرى. المصدر: registresolicitants.cat، «Requisits / Documentació».",
     impT: "مهم جدًا",
     imp: [["alert", "إذا رفضت مسكنًا دون سبب، لن تتمكن من التسجيل لمدة **5 سنوات**."], ["user", "لن يطلب منك أحد كلمات مرور أو مالًا عبر الهاتف أو الرسائل."], ["home", "إذا كنت معرّضًا لفقدان مسكنك، توجّه فورًا إلى الخدمات الاجتماعية في البلدية."]],
     onT: "أين تجد المساعدة",
@@ -123,49 +139,66 @@ function html(lang) {
 * { box-sizing: border-box; }
 html, body { margin: 0; }
 body { width: 210mm; height: 297mm; padding: 12mm 13mm 9mm; display: flex; flex-direction: column;
-  font: 11.6pt/1.4 ${lang === "ar" ? "GA, G" : "G"}, sans-serif; color: var(--tinta); }
+  font: 11pt/1.38 ${lang === "ar" ? "GA, G" : "G"}, sans-serif; color: var(--tinta); }
 .ic { width: 1em; height: 1em; flex: none; }
-mark { background: linear-gradient(transparent 55%, rgb(242 194 48 / .75) 55%, rgb(242 194 48 / .75) 94%, transparent 94%); color: inherit; font-weight: 700; padding: 0 .06em; }
+mark { background: linear-gradient(#f6d56b, #f6d56b) no-repeat 0 88% / 100% 42%; color: inherit; font-weight: 700; padding: 0 .06em; }
 header { display: flex; align-items: center; gap: 5mm; padding-bottom: 4mm; border-bottom: 3px solid var(--persiana); }
 header > svg { width: 20mm; height: 20mm; flex: none; border-radius: 4mm; }
 h1 { margin: 0; font-size: 28pt; line-height: 1.02; color: var(--persiana); letter-spacing: -.01em; }
 .sub { margin: 1.5mm 0 0; font-size: 15pt; font-weight: 700; }
 
-/* el camí: 4 passos units per una línia */
-.cami { list-style: none; margin: 5mm 0 0; padding: 0; }
-.pas { position: relative; display: grid; grid-template-columns: 15mm 1fr; column-gap: 5mm; padding-bottom: 3.6mm; }
-.pas:not(:last-child)::before { content: ""; position: absolute; inset-inline-start: 7mm; top: 15mm; bottom: 0; width: 1.2mm; background: var(--persiana); }
-.num { width: 15mm; height: 15mm; border-radius: 50%; background: var(--persiana); color: #fff; display: grid; place-items: center; font-size: 22pt; font-weight: 700; }
-.pas h2 { margin: 0; display: flex; align-items: center; gap: 2.5mm; font-size: 17pt; line-height: 1.15; min-height: 15mm; }
-.pas h2 .ic { width: 9mm; height: 9mm; color: var(--persiana); }
-.pas ul { margin: -2mm 0 0; padding: 0; list-style: none; }
-.pas li { position: relative; padding-inline-start: 5mm; margin: .6mm 0; }
-.pas li::before { content: ""; position: absolute; inset-inline-start: 0; top: .62em; width: 2mm; height: 2mm; border-radius: 50%; background: var(--persiana); }
+/* els 4 passos, en dues columnes i per ordre */
+.cami { list-style: none; margin: 4.5mm 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 3.5mm 7mm; }
+.pas { display: grid; grid-template-columns: 11mm 1fr; column-gap: 3mm; align-items: start; }
+.num { width: 11mm; height: 11mm; border-radius: 50%; background: var(--persiana); color: #fff; display: grid; place-items: center; font-size: 17pt; font-weight: 700; }
+.pas h2 { margin: 0; display: flex; align-items: center; gap: 2mm; font-size: 14pt; line-height: 1.15; min-height: 11mm; }
+.pas h2 .ic { width: 7mm; height: 7mm; color: var(--persiana); }
+.pas ul { margin: .5mm 0 0; padding: 0; list-style: none; grid-column: 1 / -1; }
+.pas li { position: relative; padding-inline-start: 4.5mm; margin: .5mm 0; font-size: 10.4pt; line-height: 1.33; }
+.pas li::before { content: ""; position: absolute; inset-inline-start: .5mm; top: .58em; width: 1.8mm; height: 1.8mm; border-radius: 50%; background: var(--persiana); }
 
-/* blocs de sota */
-.baix { margin-top: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; }
-.bloc h3 { margin: 0 0 2mm; font-size: 13.5pt; padding-bottom: 1.5mm; border-bottom: 2px solid var(--tinta); }
-.bloc ul { margin: 0; padding: 0; list-style: none; }
-.bloc li { display: flex; gap: 2.5mm; align-items: flex-start; margin: 1.6mm 0; font-size: 10.8pt; line-height: 1.35; }
-.bloc li .ic { width: 6mm; height: 6mm; color: var(--persiana); margin-top: .3mm; }
-.docs li .ic { color: var(--persiana); }
+/* documentació: el bloc principal */
+.docs { margin-top: 4mm; border: 2.5px solid var(--persiana); border-radius: 3mm; padding: 4mm 5mm 3.5mm; }
+.docs h3 { margin: 0 0 2mm; display: flex; align-items: center; gap: 2.5mm; font-size: 16pt; color: var(--persiana); }
+.docs h3 .ic { width: 8mm; height: 8mm; }
+.docs-cols { display: grid; grid-template-columns: 1.15fr 1fr; gap: 6mm; }
+.docs-sub { margin: 0 0 1.5mm; font-weight: 700; font-size: 11pt; }
+.caixes, .si { margin: 0; padding: 0; list-style: none; }
+.caixes li { display: flex; gap: 2.5mm; align-items: flex-start; margin: 1.4mm 0; font-size: 10.4pt; line-height: 1.33; }
+.caixa { flex: none; width: 4.6mm; height: 4.6mm; border: 1.6px solid var(--tinta); border-radius: 1mm; margin-top: .4mm; background: #fff; }
+.caixes b, .caixes mark { font-weight: 700; }
+.caixes mark { background: none; }
+.si li { margin: 1.4mm 0; font-size: 10.2pt; line-height: 1.33; padding-inline-start: 3mm; border-inline-start: 0; position: relative; }
+.si li::before { content: ""; position: absolute; inset-inline-start: 0; top: .5em; width: 1.4mm; height: 1.4mm; background: var(--tinta); }
+.docs-nota { margin: 2mm 0 0; font-size: 9pt; color: var(--gris); line-height: 1.3; }
+
+/* avisos i ajuda, al costat */
+.baix { margin-top: 3.5mm; display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; align-items: start; }
+.bloc h3, .on h3 { margin: 0 0 2mm; font-size: 12.5pt; padding-bottom: 1.2mm; border-bottom: 2px solid var(--tinta); }
+.bloc ul, .on ul { margin: 0; padding: 0; list-style: none; }
+.bloc li, .on li { display: flex; gap: 2.2mm; align-items: flex-start; margin: 1.3mm 0; font-size: 9.9pt; line-height: 1.32; }
+.bloc li .ic, .on li .ic { width: 5.5mm; height: 5.5mm; color: var(--persiana); margin-top: .2mm; }
 .imp li .ic { color: #b3261e; }
-.on { margin-top: 4mm; border: 2px dashed var(--tinta); border-radius: 3mm; padding: 3.5mm 5mm; }
-.on h3 { margin: 0 0 1.5mm; font-size: 13.5pt; }
-.on ul { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr 1.25fr; gap: 4mm; }
-.on li { display: flex; gap: 2.5mm; align-items: flex-start; font-size: 10.2pt; line-height: 1.3; }
-.on li .ic { width: 6.5mm; height: 6.5mm; color: var(--persiana); }
+.on { border: 2px dashed var(--tinta); border-radius: 3mm; padding: 3mm 4mm 1.5mm; }
+.on h3 { border-bottom: 0; padding-bottom: 0; }
 .on li b { color: var(--persiana); }
-footer { margin-top: 4mm; font-size: 7.8pt; color: var(--gris); line-height: 1.35; }
+footer { margin-top: auto; padding-top: 3mm; font-size: 7.8pt; color: var(--gris); line-height: 1.35; }
 </style></head><body>
 <header>${LOGO}<div><h1>${esc(L.titol)}</h1><p class="sub">${esc(L.sub)}</p></div></header>
 <ol class="cami">${L.passos.map(([ic, t, items], i) => `<li class="pas"><div class="num">${i + 1}</div><div>
   <h2>${icona(ic)}${esc(t)}</h2><ul>${items.map((x) => `<li>${txt(x)}</li>`).join("")}</ul></div></li>`).join("")}</ol>
+<section class="docs">
+  <h3>${icona("file")}${esc(L.docsT)}</h3>
+  <div class="docs-cols">
+    <div><p class="docs-sub">${esc(L.docsSub)}</p><ul class="caixes">${L.docs.map((x) => `<li><span class="caixa"></span><span>${txt(x)}</span></li>`).join("")}</ul></div>
+    <div><p class="docs-sub">${esc(L.siT)}</p><ul class="si">${L.si.map(([c, x]) => `<li><b>${txt(c)}:</b> ${txt(x)}</li>`).join("")}</ul>
+      <p class="docs-nota">${txt(L.docsNota)}</p></div>
+  </div>
+</section>
 <div class="baix">
-  <section class="bloc docs"><h3>${esc(L.docsT)}</h3><ul>${L.docs.map((x) => `<li>${icona("file")}<span>${txt(x)}</span></li>`).join("")}</ul></section>
   <section class="bloc imp"><h3>${esc(L.impT)}</h3><ul>${L.imp.map(([ic, x]) => `<li>${icona(ic)}<span>${txt(x)}</span></li>`).join("")}</ul></section>
+  <section class="on"><h3>${esc(L.onT)}</h3><ul>${L.on.map(([ic, x]) => `<li>${icona(ic)}<span>${txt(x)}</span></li>`).join("")}</ul></section>
 </div>
-<section class="on"><h3>${esc(L.onT)}</h3><ul>${L.on.map(([ic, x]) => `<li>${icona(ic)}<span>${txt(x)}</span></li>`).join("")}</ul></section>
 <footer>${txt(L.peu(data))}</footer>
 </body></html>`;
 }
@@ -176,7 +209,7 @@ for (const lang of Object.keys(T)) {
   await page.setContent(html(lang), { waitUntil: "load" });
   await page.evaluate(() => document.fonts.ready);
   const desborda = await page.evaluate(() => document.body.scrollHeight > document.body.clientHeight + 1);
-  if (desborda) console.warn(`ATENCIÓ: la infografia en ${lang} no cap en una pàgina`);
+  if (desborda) console.warn(`ATENCIÓ: la infografia en ${lang} no cap en una pàgina (${await page.evaluate(() => document.body.scrollHeight - document.body.clientHeight)} px de més)`);
   await page.pdf({ path: join(OUT, `infografia-${lang}.pdf`), width: "210mm", height: "297mm", printBackground: true, pageRanges: "1" });
   await page.screenshot({ path: join(AQUI, `infografia-${lang}.png`), fullPage: true });
   console.log("infografia-" + lang + ".pdf");
