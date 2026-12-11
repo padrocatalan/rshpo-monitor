@@ -58,7 +58,7 @@ export const LLENGUES = {
       sub: "Tothom ha de portar:",
       items: ["La **sol·licitud d'inscripció** emplenada i **signada per totes les persones majors d'edat** que viureu juntes.", "**Fotocòpia del DNI o NIE** de cada persona.", "**Fotocòpia del llibre de família**, o un document que demostri que viviu junts o que sou parella estable.", "**Certificat d'empadronament** amb la data d'alta. El demanes a l'ajuntament.", "**Justificants d'ingressos** de totes les persones: la declaració de la renda o certificats d'ingressos."],
       siT: "I, a més, només si et passa això:",
-      si: [["No fas la declaració de la renda", "declaració responsable, justificants dels ingressos i retencions, i certificat d'Hisenda (Agència Tributària) que diu que no l'has presentada."], ["Estàs separat/da o divorciat/da", "el conveni regulador i la sentència que l'aprova."], ["Estàs afectat/da per la Llei 24/2015 (emergència d'habitatge)", "el document específic que hi ha a la web del Registre."]],
+      si: [["No fas la declaració de la renda", "declaració responsable, justificants d'ingressos i retencions, i certificat d'Hisenda que no l'has presentada."], ["Separat/da o divorciat/da", "conveni regulador i sentència."], ["Família nombrosa o monoparental", "el títol."], ["Discapacitat del 33% o més", "el certificat de discapacitat. Marca-ho a la sol·licitud."], ["Víctima de violència masclista", "explica-ho a l'oficina: algunes promocions reserven pisos."], ["Risc de desnonament (Llei 24/2015)", "el document específic de la web del Registre."]],
       nota: "Segons el teu cas, a l'oficina et poden demanar altres papers. Font: registresolicitants.cat, «Requisits / Documentació».",
     },
     regims: {
@@ -171,7 +171,7 @@ export const LLENGUES = {
       sub: "Todo el mundo tiene que llevar:",
       items: ["La **solicitud de inscripción** rellenada y **firmada por todas las personas mayores de edad** que viviréis juntas.", "**Fotocopia del DNI o NIE** de cada persona.", "**Fotocopia del libro de familia**, o un documento que demuestre que vivís juntos o que sois pareja estable.", "**Certificado de empadronamiento** con la fecha de alta. Lo pides en el ayuntamiento.", "**Justificantes de ingresos** de todas las personas: la declaración de la renta o certificados de ingresos."],
       siT: "Y, además, solo si te pasa esto:",
-      si: [["No haces la declaración de la renta", "declaración responsable, justificantes de los ingresos y retenciones, y certificado de Hacienda (Agencia Tributaria) que dice que no la has presentado."], ["Estás separado/a o divorciado/a", "el convenio regulador y la sentencia que lo aprueba."], ["Estás afectado/a por la Ley 24/2015 (emergencia de vivienda)", "el documento específico que hay en la web del Registro."]],
+      si: [["No haces la declaración de la renta", "declaración responsable, justificantes de ingresos y retenciones, y certificado de Hacienda de que no la has presentado."], ["Separado/a o divorciado/a", "convenio regulador y sentencia."], ["Familia numerosa o monoparental", "el título."], ["Discapacidad del 33% o más", "el certificado de discapacidad. Márcalo en la solicitud."], ["Víctima de violencia machista", "explícalo en la oficina: algunas promociones reservan pisos."], ["Riesgo de desahucio (Ley 24/2015)", "el documento específico de la web del Registro."]],
       nota: "Según tu caso, en la oficina te pueden pedir otros papeles. Fuente: registresolicitants.cat, «Requisits / Documentació».",
     },
     regims: {
@@ -284,7 +284,7 @@ export const LLENGUES = {
       sub: "Everyone must bring:",
       items: ["The **registration application**, filled in and **signed by every adult** who will live together.", "**A photocopy of the DNI or NIE** (ID) of each person.", "**A photocopy of the family book** (llibre de família), or a document proving that you live together or are a stable couple.", "**Certificate of residence** (certificat d'empadronament) showing the date you registered. Ask for it at the town council.", "**Proof of income** for everyone: the tax return (declaració de la renda) or income certificates."],
       siT: "And also, only if this applies to you:",
-      si: [["You don't file a tax return", "a signed statement (declaració responsable), proof of income and tax withheld, and a certificate from the Tax Agency (Agència Tributària) saying you have not filed one."], ["You are separated or divorced", "the separation agreement (conveni regulador) and the court ruling that approves it."], ["You are covered by Law 24/2015 (housing emergency)", "the specific form on the Register's website."]],
+      si: [["You don't file a tax return", "a signed statement (declaració responsable), proof of income and tax withheld, and a Tax Agency certificate saying you have not filed one."], ["Separated or divorced", "separation agreement (conveni regulador) and court ruling."], ["Large or single-parent family", "the official family certificate (títol)."], ["Disability of 33% or more", "the disability certificate. Tick it on the application."], ["Victim of gender-based violence", "tell the office: some developments reserve homes."], ["Risk of eviction (Law 24/2015)", "the specific form on the Register's website."]],
       nota: "Depending on your case, the office may ask for other papers. Source: registresolicitants.cat, \"Requisits / Documentació\".",
     },
     regims: {
@@ -397,7 +397,7 @@ export const LLENGUES = {
       sub: "على الجميع إحضار:",
       items: ["**طلب التسجيل** مملوءًا و**موقّعًا من جميع البالغين** الذين سيعيشون معًا.", "**نسخة من DNI أو NIE** (الهوية) لكل شخص.", "**نسخة من دفتر العائلة** (llibre de família)، أو وثيقة تثبت أنكم تعيشون معًا أو أنكم شريكان مستقران.", "**شهادة الإقامة** (certificat d'empadronament) مع تاريخ التسجيل. تطلبها من البلدية.", "**إثباتات الدخل** لجميع الأشخاص: التصريح الضريبي (declaració de la renda) أو شهادات الدخل."],
       siT: "وبالإضافة إلى ذلك، فقط في هذه الحالات:",
-      si: [["لا تقدّم تصريحًا ضريبيًا", "تصريح بالمسؤولية (declaració responsable)، وإثباتات الدخل والاقتطاعات، وشهادة من مصلحة الضرائب (Agència Tributària) تفيد بأنك لم تقدّمه."], ["أنت منفصل أو مطلّق", "اتفاقية الانفصال (conveni regulador) والحكم الذي يعتمدها."], ["أنت مشمول بالقانون 24/2015 (طوارئ السكن)", "الوثيقة الخاصة الموجودة على موقع السجل."]],
+      si: [["لا تقدّم تصريحًا ضريبيًا", "تصريح بالمسؤولية (declaració responsable)، وإثباتات الدخل والاقتطاعات، وشهادة من مصلحة الضرائب تفيد بأنك لم تقدّمه."], ["منفصل أو مطلّق", "اتفاقية الانفصال (conveni regulador) والحكم."], ["عائلة كبيرة أو أحادية الوالد", "الشهادة الرسمية (títol)."], ["إعاقة بنسبة 33% أو أكثر", "شهادة الإعاقة. أشِر إلى ذلك في الطلب."], ["ضحية عنف قائم على النوع الاجتماعي", "أخبر المكتب بذلك: بعض المشاريع تخصّص مساكن."], ["خطر الإخلاء (القانون 24/2015)", "الوثيقة الخاصة الموجودة على موقع السجل."]],
       nota: "حسب حالتك، قد يطلب منك المكتب أوراقًا أخرى. المصدر: registresolicitants.cat، «Requisits / Documentació».",
     },
     regims: {

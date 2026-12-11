@@ -47,12 +47,12 @@ const T = {
     docsSub: "Tothom ha de portar:",
     docs: ["La **sol·licitud d'inscripció** emplenada i **signada per totes les persones majors d'edat** que viureu juntes.", "**Fotocòpia del DNI o NIE** de cada persona.", "**Fotocòpia del llibre de família**, o un document que demostri que viviu junts o que sou parella estable.", "**Certificat d'empadronament** amb la data d'alta. El demanes a l'ajuntament.", "**Justificants d'ingressos** de totes les persones: la declaració de la renda o certificats d'ingressos."],
     siT: "I, a més, només si et passa això:",
-    si: [["No fas la declaració de la renda", "declaració responsable, justificants dels ingressos i retencions, i certificat d'Hisenda (Agència Tributària) que diu que no l'has presentada."], ["Estàs separat/da o divorciat/da", "el conveni regulador i la sentència que l'aprova."], ["Estàs afectat/da per la Llei 24/2015 (emergència d'habitatge)", "el document específic que hi ha a la web del Registre."]],
+    si: [["No fas la declaració de la renda", "declaració responsable, justificants d'ingressos i retencions, i certificat d'Hisenda que no l'has presentada."], ["Separat/da o divorciat/da", "conveni regulador i sentència."], ["Família nombrosa o monoparental", "el títol."], ["Discapacitat del 33% o més", "el certificat de discapacitat. Marca-ho a la sol·licitud."], ["Víctima de violència masclista", "explica-ho a l'oficina: algunes promocions reserven pisos."], ["Risc de desnonament (Llei 24/2015)", "el document específic de la web del Registre."]],
     docsNota: "Segons el teu cas, a l'oficina et poden demanar altres papers. Font: registresolicitants.cat, «Requisits / Documentació».",
     impT: "Molt important",
     imp: [["alert", "Si renuncies a un pis sense motiu, estaràs **5 anys** sense poder-te inscriure."], ["user", "Ningú et demanarà contrasenyes ni diners per telèfon o missatge."], ["home", "Si pots perdre el pis on vius, ves de seguida als serveis socials de l'ajuntament."]],
     onT: "On t'ajuden",
-    on: [["pin", "__Per inscriure't:__ l'oficina local d'habitatge o l'Oficina Comarcal d'Habitatge del teu consell comarcal"], ["phone", "__Informació:__ Agència de l'Habitatge, telèfon **012** i habitatge.gencat.cat"], ["file", "__Quina oficina et toca?__ registresolicitants.cat, apartat «Cita prèvia»"]],
+    on: [["pin", "__Per inscriure't:__ l'oficina local d'habitatge o l'Oficina Comarcal d'Habitatge del teu consell comarcal"], ["phone", "__Informació:__ Agència de l'Habitatge, telèfon **012**"], ["globe", "__Webs oficials:__ registresolicitants.cat i habitatge.gencat.cat"], ["file", "__Quina oficina et toca?__ registresolicitants.cat › «Cita prèvia»"]],
     peu: (d) => `Eina ciutadana, no oficial. La informació vàlida és la de registresolicitants.cat. Revisat el ${d}. Elaborat amb intel·ligència artificial (Claude, d'Anthropic) per a PACAgraf. CC BY-SA 4.0.`,
   },
   es: {
@@ -69,12 +69,12 @@ const T = {
     docsSub: "Todo el mundo tiene que llevar:",
     docs: ["La **solicitud de inscripción** rellenada y **firmada por todas las personas mayores de edad** que viviréis juntas.", "**Fotocopia del DNI o NIE** de cada persona.", "**Fotocopia del libro de familia**, o un documento que demuestre que vivís juntos o que sois pareja estable.", "**Certificado de empadronamiento** con la fecha de alta. Lo pides en el ayuntamiento.", "**Justificantes de ingresos** de todas las personas: la declaración de la renta o certificados de ingresos."],
     siT: "Y, además, solo si te pasa esto:",
-    si: [["No haces la declaración de la renta", "declaración responsable, justificantes de los ingresos y retenciones, y certificado de Hacienda (Agencia Tributaria) que dice que no la has presentado."], ["Estás separado/a o divorciado/a", "el convenio regulador y la sentencia que lo aprueba."], ["Estás afectado/a por la Ley 24/2015 (emergencia de vivienda)", "el documento específico que hay en la web del Registro."]],
+    si: [["No haces la declaración de la renta", "declaración responsable, justificantes de ingresos y retenciones, y certificado de Hacienda de que no la has presentado."], ["Separado/a o divorciado/a", "convenio regulador y sentencia."], ["Familia numerosa o monoparental", "el título."], ["Discapacidad del 33% o más", "el certificado de discapacidad. Márcalo en la solicitud."], ["Víctima de violencia machista", "explícalo en la oficina: algunas promociones reservan pisos."], ["Riesgo de desahucio (Ley 24/2015)", "el documento específico de la web del Registro."]],
     docsNota: "Según tu caso, en la oficina te pueden pedir otros papeles. Fuente: registresolicitants.cat, «Requisits / Documentació».",
     impT: "Muy importante",
     imp: [["alert", "Si renuncias a un piso sin motivo, estarás **5 años** sin poder inscribirte."], ["user", "Nadie te pedirá contraseñas ni dinero por teléfono o mensaje."], ["home", "Si puedes perder el piso donde vives, ve enseguida a los servicios sociales del ayuntamiento."]],
     onT: "Dónde te ayudan",
-    on: [["pin", "__Para inscribirte:__ la oficina local de vivienda o la Oficina Comarcal de Vivienda de tu consejo comarcal"], ["phone", "__Información:__ Agència de l'Habitatge, teléfono **012** y habitatge.gencat.cat"], ["file", "__¿Qué oficina te toca?__ registresolicitants.cat, apartado «Cita prèvia»"]],
+    on: [["pin", "__Para inscribirte:__ la oficina local de vivienda o la Oficina Comarcal de Vivienda de tu consejo comarcal"], ["phone", "__Información:__ Agència de l'Habitatge, teléfono **012**"], ["globe", "__Webs oficiales:__ registresolicitants.cat y habitatge.gencat.cat"], ["file", "__¿Qué oficina te toca?__ registresolicitants.cat › «Cita prèvia»"]],
     peu: (d) => `Herramienta ciudadana, no oficial. La información válida es la de registresolicitants.cat. Revisado el ${d}. Hecho con inteligencia artificial (Claude, de Anthropic) para PACAgraf. Traducción automática del original en catalán. CC BY-SA 4.0.`,
   },
   en: {
@@ -91,12 +91,12 @@ const T = {
     docsSub: "Everyone must bring:",
     docs: ["The **registration application**, filled in and **signed by every adult** who will live together.", "**A photocopy of the DNI or NIE** (ID) of each person.", "**A photocopy of the family book** (llibre de família), or a document proving that you live together or are a stable couple.", "**Certificate of residence** (certificat d'empadronament) showing the date you registered. Ask for it at the town council.", "**Proof of income** for everyone: the tax return (declaració de la renda) or income certificates."],
     siT: "And also, only if this applies to you:",
-    si: [["You don't file a tax return", "a signed statement (declaració responsable), proof of income and tax withheld, and a certificate from the Tax Agency (Agència Tributària) saying you have not filed one."], ["You are separated or divorced", "the separation agreement (conveni regulador) and the court ruling that approves it."], ["You are covered by Law 24/2015 (housing emergency)", "the specific form on the Register's website."]],
-    docsNota: "Depending on your case, the office may ask for other papers. Source: registresolicitants.cat, \"Requisits / Documentació\".",
+    si: [["You don't file a tax return", "a signed statement (declaració responsable), proof of income and tax withheld, and a Tax Agency certificate of non-filing."], ["Separated or divorced", "separation agreement (conveni regulador) and court ruling."], ["Large or single-parent family", "the official family certificate (títol)."], ["Disability of 33% or more", "the disability certificate. Tick it on the application."], ["Victim of gender-based violence", "tell the office: some developments reserve homes."], ["Risk of eviction (Law 24/2015)", "the specific form on the Register's website."]],
+    docsNota: "The office may ask for other papers depending on your case.",
     impT: "Very important",
     imp: [["alert", "If you turn a home down without good reason, you can't register again for **5 years**."], ["user", "Nobody will ask you for passwords or money by phone or message."], ["home", "If you may lose your home, go straight away to the town council's social services."]],
     onT: "Where to get help",
-    on: [["pin", "__To register:__ your local housing office or the County Housing Office of your county council (consell comarcal)"], ["phone", "__Information:__ Catalan Housing Agency, phone **012** and habitatge.gencat.cat"], ["file", "__Which office is yours?__ registresolicitants.cat, \"Cita prèvia\" section"]],
+    on: [["pin", "__To register:__ your local housing office or the County Housing Office (consell comarcal)"], ["phone", "__Information:__ Catalan Housing Agency, phone **012**"], ["globe", "__Official websites:__ registresolicitants.cat and habitatge.gencat.cat"], ["file", "__Which office is yours?__ registresolicitants.cat › \"Cita prèvia\""]],
     peu: (d) => `Citizen-run, unofficial tool. The official information is at registresolicitants.cat. Reviewed on ${d}. Made with artificial intelligence (Claude, by Anthropic) for PACAgraf. Machine translation of the Catalan original. CC BY-SA 4.0.`,
   },
   ar: {
@@ -113,12 +113,12 @@ const T = {
     docsSub: "على الجميع إحضار:",
     docs: ["**طلب التسجيل** مملوءًا و**موقّعًا من جميع البالغين** الذين سيعيشون معًا.", "**نسخة من DNI أو NIE** (الهوية) لكل شخص.", "**نسخة من دفتر العائلة** (llibre de família)، أو وثيقة تثبت أنكم تعيشون معًا أو أنكم شريكان مستقران.", "**شهادة الإقامة** (certificat d'empadronament) مع تاريخ التسجيل. تطلبها من البلدية.", "**إثباتات الدخل** لجميع الأشخاص: التصريح الضريبي (declaració de la renda) أو شهادات الدخل."],
     siT: "وبالإضافة إلى ذلك، فقط في هذه الحالات:",
-    si: [["لا تقدّم تصريحًا ضريبيًا", "تصريح بالمسؤولية (declaració responsable)، وإثباتات الدخل والاقتطاعات، وشهادة من مصلحة الضرائب (Agència Tributària) تفيد بأنك لم تقدّمه."], ["أنت منفصل أو مطلّق", "اتفاقية الانفصال (conveni regulador) والحكم الذي يعتمدها."], ["أنت مشمول بالقانون 24/2015 (طوارئ السكن)", "الوثيقة الخاصة الموجودة على موقع السجل."]],
+    si: [["لا تقدّم تصريحًا ضريبيًا", "تصريح بالمسؤولية (declaració responsable)، وإثباتات الدخل والاقتطاعات، وشهادة من مصلحة الضرائب تفيد بأنك لم تقدّمه."], ["منفصل أو مطلّق", "اتفاقية الانفصال (conveni regulador) والحكم."], ["عائلة كبيرة أو أحادية الوالد", "الشهادة الرسمية (títol)."], ["إعاقة بنسبة 33% أو أكثر", "شهادة الإعاقة. أشِر إلى ذلك في الطلب."], ["ضحية عنف قائم على النوع الاجتماعي", "أخبر المكتب بذلك: بعض المشاريع تخصّص مساكن."], ["خطر الإخلاء (القانون 24/2015)", "الوثيقة الخاصة الموجودة على موقع السجل."]],
     docsNota: "حسب حالتك، قد يطلب منك المكتب أوراقًا أخرى. المصدر: registresolicitants.cat، «Requisits / Documentació».",
     impT: "مهم جدًا",
     imp: [["alert", "إذا رفضت مسكنًا دون سبب، لن تتمكن من التسجيل لمدة **5 سنوات**."], ["user", "لن يطلب منك أحد كلمات مرور أو مالًا عبر الهاتف أو الرسائل."], ["home", "إذا كنت معرّضًا لفقدان مسكنك، توجّه فورًا إلى الخدمات الاجتماعية في البلدية."]],
     onT: "أين تجد المساعدة",
-    on: [["pin", "__للتسجيل:__ مكتب السكن المحلي أو مكتب السكن التابع للمجلس المحلي للمنطقة (consell comarcal)"], ["phone", "__للمعلومات:__ وكالة الإسكان في كتالونيا، الهاتف **012** وhabitatge.gencat.cat"], ["file", "__ما هو مكتبك؟__ registresolicitants.cat، قسم «Cita prèvia»"]],
+    on: [["pin", "__للتسجيل:__ مكتب السكن المحلي أو مكتب السكن التابع للمجلس المحلي للمنطقة (consell comarcal)"], ["phone", "__للمعلومات:__ وكالة الإسكان في كتالونيا، الهاتف **012**"], ["globe", "__المواقع الرسمية:__ registresolicitants.cat و habitatge.gencat.cat"], ["file", "__ما هو مكتبك؟__ registresolicitants.cat › «Cita prèvia»"]],
     peu: (d) => `أداة مدنية غير رسمية. المعلومات الرسمية على registresolicitants.cat. تمت المراجعة في ${d}. أُعدّت بالذكاء الاصطناعي (Claude من Anthropic) لصالح PACAgraf. ترجمة آلية للنص الأصلي بالكتالانية. CC BY-SA 4.0.`,
   },
 };
@@ -138,17 +138,17 @@ function html(lang) {
 :root { --persiana: #1d5a41; --ocre: #f2c230; --tinta: #1f2320; --gris: #4d554f; --ratlla: #c9cec3; --paret: #e9ece4; }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
-body { width: 210mm; height: 297mm; padding: 12mm 13mm 9mm; display: flex; flex-direction: column;
+body { width: 210mm; height: 297mm; padding: 10mm 13mm 8mm; display: flex; flex-direction: column;
   font: 11pt/1.38 ${lang === "ar" ? "GA, G" : "G"}, sans-serif; color: var(--tinta); }
 .ic { width: 1em; height: 1em; flex: none; }
 mark { background: linear-gradient(#f6d56b, #f6d56b) no-repeat 0 88% / 100% 42%; color: inherit; font-weight: 700; padding: 0 .06em; }
 header { display: flex; align-items: center; gap: 5mm; padding-bottom: 4mm; border-bottom: 3px solid var(--persiana); }
 header > svg { width: 20mm; height: 20mm; flex: none; border-radius: 4mm; }
-h1 { margin: 0; font-size: 28pt; line-height: 1.02; color: var(--persiana); letter-spacing: -.01em; }
+h1 { margin: 0; font-size: 26pt; line-height: 1.02; color: var(--persiana); letter-spacing: -.01em; }
 .sub { margin: 1.5mm 0 0; font-size: 15pt; font-weight: 700; }
 
 /* els 4 passos, en dues columnes i per ordre */
-.cami { list-style: none; margin: 4.5mm 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 3.5mm 7mm; }
+.cami { list-style: none; margin: 3.5mm 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 3.5mm 7mm; }
 .pas { display: grid; grid-template-columns: 11mm 1fr; column-gap: 3mm; align-items: start; }
 .num { width: 11mm; height: 11mm; border-radius: 50%; background: var(--persiana); color: #fff; display: grid; place-items: center; font-size: 17pt; font-weight: 700; }
 .pas h2 { margin: 0; display: flex; align-items: center; gap: 2mm; font-size: 14pt; line-height: 1.15; min-height: 11mm; }
@@ -158,27 +158,29 @@ h1 { margin: 0; font-size: 28pt; line-height: 1.02; color: var(--persiana); lett
 .pas li::before { content: ""; position: absolute; inset-inline-start: .5mm; top: .58em; width: 1.8mm; height: 1.8mm; border-radius: 50%; background: var(--persiana); }
 
 /* documentació: el bloc principal */
-.docs { margin-top: 4mm; border: 2.5px solid var(--persiana); border-radius: 3mm; padding: 4mm 5mm 3.5mm; }
+.docs { margin-top: 3mm; border: 2.5px solid var(--persiana); border-radius: 3mm; padding: 4mm 5mm 3.5mm; }
 .docs h3 { margin: 0 0 2mm; display: flex; align-items: center; gap: 2.5mm; font-size: 16pt; color: var(--persiana); }
 .docs h3 .ic { width: 8mm; height: 8mm; }
-.docs-cols { display: grid; grid-template-columns: 1.15fr 1fr; gap: 6mm; }
+.docs-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm; }
 .docs-sub { margin: 0 0 1.5mm; font-weight: 700; font-size: 11pt; }
 .caixes, .si { margin: 0; padding: 0; list-style: none; }
-.caixes li { display: flex; gap: 2.5mm; align-items: flex-start; margin: 1.4mm 0; font-size: 10.4pt; line-height: 1.33; }
+.caixes li { display: flex; gap: 2.5mm; align-items: flex-start; margin: 1.1mm 0; font-size: 10.4pt; line-height: 1.33; }
 .caixa { flex: none; width: 4.6mm; height: 4.6mm; border: 1.6px solid var(--tinta); border-radius: 1mm; margin-top: .4mm; background: #fff; }
 .caixes b, .caixes mark { font-weight: 700; }
 .caixes mark { background: none; }
-.si li { margin: 1.4mm 0; font-size: 10.2pt; line-height: 1.33; padding-inline-start: 3mm; border-inline-start: 0; position: relative; }
+.si li { margin: 1mm 0; font-size: 10pt; line-height: 1.33; padding-inline-start: 3mm; border-inline-start: 0; position: relative; }
 .si li::before { content: ""; position: absolute; inset-inline-start: 0; top: .5em; width: 1.4mm; height: 1.4mm; background: var(--tinta); }
 .docs-nota { margin: 2mm 0 0; font-size: 9pt; color: var(--gris); line-height: 1.3; }
 
 /* avisos i ajuda, al costat */
-.baix { margin-top: 3.5mm; display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; align-items: start; }
+.baix { margin-top: 3mm; display: grid; grid-template-columns: 1fr 1fr; gap: 6mm; align-items: start; }
 .bloc h3, .on h3 { margin: 0 0 2mm; font-size: 12.5pt; padding-bottom: 1.2mm; border-bottom: 2px solid var(--tinta); }
 .bloc ul, .on ul { margin: 0; padding: 0; list-style: none; }
 .bloc li, .on li { display: flex; gap: 2.2mm; align-items: flex-start; margin: 1.3mm 0; font-size: 9.9pt; line-height: 1.32; }
 .bloc li .ic, .on li .ic { width: 5.5mm; height: 5.5mm; color: var(--persiana); margin-top: .2mm; }
 .imp li .ic { color: #b3261e; }
+.imp { border: 2.5px solid #b3261e; border-radius: 3mm; padding: 3mm 4mm 1.5mm; }
+.imp h3 { border-bottom: 0; padding-bottom: 0; color: #b3261e; }
 .on { border: 2px dashed var(--tinta); border-radius: 3mm; padding: 3mm 4mm 1.5mm; }
 .on h3 { border-bottom: 0; padding-bottom: 0; }
 .on li b { color: var(--persiana); }
