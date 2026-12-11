@@ -1,6 +1,16 @@
 {
  "actualitat": [
   {
+   "id": "abf8fccac50d",
+   "font": "habitatge.gencat.cat",
+   "data": "2026-12-11",
+   "titol": "Paneque: \"Posem en marxa el nou servei de protecció integral, un pas més en les polítiques per preservar el dret a l'habitatge\"",
+   "resum": "L’SPER és un model d'atenció basat en l'acompanyament professional, la coordinació institucional i la proximitat territorial que reforça la capacitat de resposta del sistema públic davant les situacions de risc residencial i contribueix a garantir el dret a l'habitatge com a element essencial de cohesió social i igualtat d'oportunitats.",
+   "url": "https://govern.cat/salapremsa/notes-premsa/903244/paneque-posem-marxa-nou-servei-proteccio-integral-pas-mes-politiques-preservar-dret-lhabitatge",
+   "rellevant_hpo": false,
+   "detectat": "2026-12-11T10:56:39Z"
+  },
+  {
    "id": "35dd3a502e25",
    "font": "habitatge.gencat.cat",
    "data": "2026-12-09",
@@ -118,7 +128,7 @@
    "url": "https://habitatge.gencat.cat/ca/ambits/Habitatge-proteccio-oficial/hpo/",
    "hash": "d4b3da10ed8cd24d",
    "v": 2,
-   "comprovat": "2026-12-10T18:20:26Z",
+   "comprovat": "2026-12-11T10:56:41Z",
    "canviat": null,
    "resum": "--> Els habitatges amb protecció oficial són aquells que han estat declarats com a tals per l’Agència de l’Habitatge de Catalunya a petició d’un promotor. La normativa actual d'habitatges amb protecció oficial està regulada pel Pla per al Dret a l’Habitatge , aprovat pel Decret 75/2014 , de 27 de maig . Els adquirents d’habitatges amb protecció oficial l’han de destinar a residència habitual i per"
   },
@@ -128,7 +138,7 @@
    "url": "https://habitatge.gencat.cat/ca/ambits/Habitatge-proteccio-oficial/faqs-acces-habitatge/",
    "hash": "1bfd3ba6c70d8c1f",
    "v": 2,
-   "comprovat": "2026-12-10T18:20:29Z",
+   "comprovat": "2026-12-11T10:56:42Z",
    "canviat": null,
    "resum": "--> Com puc accedir a un habitatge amb protecció oficial? Si esteu interessats en la compra o lloguer d’habitatges amb protecció oficial us heu d’inscriure al Registre de sol·licitants d’Habitatge amb Protecció Oficia l, a través del web. Hi trobareu indicacions sobre els requisits i la documentació necessària per accedir-hi, la normativa que el regula i les oficines de tot Catalunya a les quals u"
   },
@@ -138,7 +148,7 @@
    "url": "https://habitatge.gencat.cat/ca/ambits/Habitatge-proteccio-oficial/faqs-tramits-igestions/",
    "hash": "eb4958038b62f7e6",
    "v": 2,
-   "comprovat": "2026-12-10T18:20:31Z",
+   "comprovat": "2026-12-11T10:56:44Z",
    "canviat": null,
    "resum": "--> Quins tràmits he de fer si vull vendre el meu habitatge protegit de promoció privada? Són habitatges de o amb protecció oficial de promoció privada els promoguts per persones físiques o jurídiques, públiques o privades, la promoció i adquisició dels quals es fa amb els ajuts establerts (préstecs hipotecaris amb una entitat de crèdit i/o subvencions) en els diferents plans d’habitatge. 1. Venda"
   },
@@ -148,7 +158,7 @@
    "url": "https://habitatge.gencat.cat/ca/ambits/preus-ingressos-i-zones/taules-dingressos-de-referencia-en-materia-dhabitatge-/taules-dingressos-per-accedir-a-un-habitatge-protegit/",
    "hash": "329321a0e83c2a57",
    "v": 2,
-   "comprovat": "2026-12-10T18:20:33Z",
+   "comprovat": "2026-12-11T10:56:46Z",
    "canviat": null,
    "resum": "--> El límit d'ingressos per accedir a un habitatge protegit varia en funció de: la normativa a l'empara de la qual està qualificat l'habitatge, el règim de la qualificació (general, especial o preu concertat), el nombre de membres que formen la unitat familiar o de convivència la zona on està ubicat l'habitatge. Per determinar la quantia dels ingressos familiars es pren com a referència la base i"
   },
@@ -158,7 +168,7 @@
    "url": "https://habitatge.gencat.cat/ca/ambits/preus-ingressos-i-zones/preus-maxims-de-venda-i-renda-dels-habitatges-protegits/",
    "hash": "60016e5c76fbc1b1",
    "v": 2,
-   "comprovat": "2026-12-10T18:20:35Z",
+   "comprovat": "2026-12-11T10:56:49Z",
    "canviat": null,
    "resum": "--> Preus d'habitatges nous Preus de venda d'habitatges en segones i posteriors transmissions Rendes dels habitatges qualificats en règim de lloguer"
   },
@@ -168,7 +178,7 @@
    "url": "https://habitatge.gencat.cat/ca/ambits/preus-ingressos-i-zones/arees_i_zones_de_referencia/zones-de-proteccio-oficial/",
    "hash": "fc1e5f06cfaa6d2b",
    "v": 2,
-   "comprovat": "2026-12-10T18:20:38Z",
+   "comprovat": "2026-12-11T10:56:51Z",
    "canviat": null,
    "resum": "--> Es consideren zones geogràfiques, els àmbits territorials en què es distribueixen els municipis de Catalunya a efectes d'aplicació del Pla per al dret a l'habitatge. Els municipis inclosos en cada una de les zones geogràfiques es determinen a proposta del titular del departament competent en matèria d'habitatge. S'estableixen a Catalunya quatre zones geogràfiques que es denominen A, B, C i D. "
   },
@@ -178,7 +188,7 @@
    "url": "https://habitatge.gencat.cat/ca/ajuts/ajuts-pagament-habitatge/",
    "hash": "5a44fa51359f44f3",
    "v": 2,
-   "comprovat": "2026-12-10T18:20:40Z",
+   "comprovat": "2026-12-11T10:56:52Z",
    "canviat": null,
    "resum": "--> Subvencions Bo Lloguer Jove No actiu Subvencions per al pagament del lloguer o cessió d'ús per a joves fins a 35 anys No Actiu Subvencions per al pagament del lloguer o cessió d'ús per a persones de 36 a 64 anys No actiu Subvencions per al pagament del lloguer per a persones de 65 anys o més No actiu Prestacions econòmiques d'especial urgència per a l'habitatge Actiu Renovacions de les prestac"
   },
@@ -188,7 +198,7 @@
    "url": "https://habitatge.gencat.cat/ca/ajuts/ajuts-pagament-habitatge/subvencions-lloguer-joves/",
    "hash": "72697a5b224f3267",
    "v": 2,
-   "comprovat": "2026-12-10T18:20:42Z",
+   "comprovat": "2026-12-11T10:56:54Z",
    "canviat": null,
    "resum": "--> Són subvencions per facilitar l'accés i la permanència en un habitatge o habitació en règim de lloguer o de cessió d'ús a les persones joves en risc d'exclusió residencial que a 31/01/2026 tinguin fins a 35 anys, l'edat de 35 anys inclosa. Estat: No actiu Beneficiaris Requisits Import de la subvenció Novetats de la convocatòria de 2026 Estat: No actiu El termini de presentació de sol·licituds "
   },
@@ -198,7 +208,7 @@
    "url": "https://habitatge.gencat.cat/ca/ajuts/ajuts-pagament-habitatge/subvencions-bo-lloguer-jove/",
    "hash": "544638ca6240d622",
    "v": 2,
-   "comprovat": "2026-12-10T18:20:44Z",
+   "comprovat": "2026-12-11T10:56:56Z",
    "canviat": null,
    "resum": "--> Subvencions per facilitar el gaudi d'un habitatge o habitació en règim de lloguer o de cessió d'ús a les persones joves amb escassos mitjans econòmics que en el moment de presentar la sol·licitud tinguin fins a 35 anys, l'edat de 35 anys inclosa. Estat: No actiu Beneficiaris Requisits Import de la subvenció Estat: No actiu El termini de presentació de sol·licituds s’inicia el 9 de març de 2026"
   },
@@ -208,7 +218,7 @@
    "url": "https://www.registresolicitants.cat/registre/paginas/02_Sghp.jsp",
    "hash": "53a9c5798b613d01",
    "v": 2,
-   "comprovat": "2026-12-10T18:20:47Z",
+   "comprovat": "2026-12-11T10:56:58Z",
    "canviat": null,
    "resum": "Registre de Sol·licitants d'HPO - Agència de l'Habitatge de Catalunya  català | castellà Mapa web | Contacte Inici Què és el Registre de Sol·licitants d'HPO On adreçar-se Normativa en vigor Sol·licitud d'inscripció Requisits / Documentació Inscripció Renovació de la Inscripció Adjudicació Comissió de Reclamació d'Habitatge Protegit --> Procediments adjudicació Consulta la teva participació Formali"
   },
@@ -218,7 +228,7 @@
    "url": "https://www.registresolicitants.cat/registre/paginas/pagina.jsp?idPagina=11",
    "hash": "7a7718e9ecf815fb",
    "v": 2,
-   "comprovat": "2026-12-10T18:20:49Z",
+   "comprovat": "2026-12-11T10:57:00Z",
    "canviat": null,
    "resum": "Registre de Sol·licitants d'HPO - Agència de l'Habitatge de Catalunya  català | castellà Mapa web | Contacte Inici Què és el Registre de Sol·licitants d'HPO On adreçar-se Normativa en vigor Sol·licitud d'inscripció Requisits / Documentació Inscripció Renovació de la Inscripció Adjudicació Comissió de Reclamació d'Habitatge Protegit --> Procediments adjudicació Consulta la teva participació Formali"
   },
@@ -228,7 +238,7 @@
    "url": "https://www.registresolicitants.cat/registre/paginas/04_Adjudicacion.jsp",
    "hash": "397e3adc931a6412",
    "v": 2,
-   "comprovat": "2026-12-10T18:20:51Z",
+   "comprovat": "2026-12-11T10:57:02Z",
    "canviat": null,
    "resum": "Registre de Sol·licitants d'HPO - Agència de l'Habitatge de Catalunya  català | castellà Mapa web | Contacte Inici Què és el Registre de Sol·licitants d'HPO On adreçar-se Normativa en vigor Sol·licitud d'inscripció Requisits / Documentació Inscripció Renovació de la Inscripció Adjudicació Comissió de Reclamació d'Habitatge Protegit --> Procediments adjudicació Consulta la teva participació Formali"
   },
@@ -238,7 +248,7 @@
    "url": "https://www.registresolicitants.cat/registre/paginas/06_FormalizacionAdjudicacion.jsp",
    "hash": "8201b63b17f109f1",
    "v": 2,
-   "comprovat": "2026-12-10T18:20:53Z",
+   "comprovat": "2026-12-11T10:57:04Z",
    "canviat": null,
    "resum": "Registre de Sol·licitants d'HPO - Agència de l'Habitatge de Catalunya  català | castellà Mapa web | Contacte Inici Què és el Registre de Sol·licitants d'HPO On adreçar-se Normativa en vigor Sol·licitud d'inscripció Requisits / Documentació Inscripció Renovació de la Inscripció Adjudicació Comissió de Reclamació d'Habitatge Protegit --> Procediments adjudicació Consulta la teva participació Formali"
   },
@@ -248,7 +258,7 @@
    "url": "https://www.registresolicitants.cat/registre/paginas/05_ComisionReclamacion.jsp",
    "hash": "1dfb6c861bbc295a",
    "v": 2,
-   "comprovat": "2026-12-10T18:20:55Z",
+   "comprovat": "2026-12-11T10:57:06Z",
    "canviat": null,
    "resum": "Registre de Sol·licitants d'HPO - Agència de l'Habitatge de Catalunya  català | castellà Mapa web | Contacte Inici Què és el Registre de Sol·licitants d'HPO On adreçar-se Normativa en vigor Sol·licitud d'inscripció Requisits / Documentació Inscripció Renovació de la Inscripció Adjudicació Comissió de Reclamació d'Habitatge Protegit --> Procediments adjudicació Consulta la teva participació Formali"
   },
@@ -258,7 +268,7 @@
    "url": "https://www.registresolicitants.cat/registre/apuntate/01_normativa.jsp",
    "hash": "39cabcf5672c7962",
    "v": 2,
-   "comprovat": "2026-12-10T18:20:58Z",
+   "comprovat": "2026-12-11T10:57:09Z",
    "canviat": null,
    "resum": "Registre de Sol·licitants d'HPO - Agència de l'Habitatge de Catalunya  català | castellà Mapa web | Contacte Inici Què és el Registre de Sol·licitants d'HPO On adreçar-se Normativa en vigor Sol·licitud d'inscripció Requisits / Documentació Inscripció Renovació de la Inscripció Adjudicació Comissió de Reclamació d'Habitatge Protegit --> Procediments adjudicació Consulta la teva participació Formali"
   }
