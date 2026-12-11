@@ -1,6 +1,6 @@
 /* Service worker: tot es demana primer a la xarxa; si no hi ha connexió, es fa servir la darrera
    còpia desada. Així una web nova no es barreja mai amb fitxers vells. */
-const VERSION = "rshpo-v11";
+const VERSION = "rshpo-v12";
 const SHELL = ["./", "index.html", "style.css", "app.js", "config.js", "icon.svg", "icons/icon-192.png", "icons/apple-touch-icon.png", "manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {

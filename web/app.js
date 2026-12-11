@@ -835,4 +835,17 @@ if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((r) => r.update()).catch(() => {});
 }
 init();
+
+// Comptador de visites anònim (Cloudflare Web Analytics, sense galetes). Només si hi ha token.
+(function analitica() {
+  const token = (window.RSHPO_CONFIG || {}).analyticsToken;
+  if (!token) return;
+  const sc = document.createElement("script");
+  sc.defer = true;
+  sc.src = "https://static.cloudflareinsights.com/beacon.min.js";
+  sc.setAttribute("data-cf-beacon", JSON.stringify({ token }));
+  document.body.appendChild(sc);
+  const nota = document.getElementById("analitica-nota");
+  if (nota) nota.hidden = false;
+})();
 }

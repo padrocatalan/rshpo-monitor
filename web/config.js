@@ -4,4 +4,6 @@ window.RSHPO_CONFIG = {
   telegramUrl: "",
   // Adreça del servei d'avisos push (Cloudflare Worker). La posa sola el workflow de desplegament.
   avisosUrl: "",
+  // Token públic de Cloudflare Web Analytics (comptador de visites sense galetes). Buit = desactivat.
+  analyticsToken: "",
 };
