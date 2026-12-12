@@ -1,5 +1,29 @@
 [
  {
+  "id": "anunci_nou:11202",
+  "tipus": "anunci_nou",
+  "etiqueta": "Nou anunci al Registre",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 56 habitatges d'HPO en règim de lloguer situats al carrer Cal Cisó, 44-48 de Barcelona.",
+  "detectat": "2026-12-12T05:55:45Z",
+  "data": "2026-12-11",
+  "url": "https://www.registresolicitants.cat/files/File/BASES_MARINA_PRAT_VERMELL_S10_P15_VDEF.pdf",
+  "municipi": "Barcelona",
+  "regim": "lloguer",
+  "modalitat": "lloguer"
+ },
+ {
+  "id": "anunci_nou:11182",
+  "tipus": "anunci_nou",
+  "etiqueta": "Nou anunci al Registre",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 40 habitatges d'HPO en règim de lloguer ubicats al carrer Vallromanes, 16-24 de Montornès del Vallès.",
+  "detectat": "2026-12-12T05:55:43Z",
+  "data": "2026-12-11",
+  "url": "https://www.registresolicitants.cat/files/File/_Bases%20Adjudicacio_Montornes_v12_QD_ok.pdf",
+  "municipi": "Montornès del Vallès",
+  "regim": "lloguer",
+  "modalitat": "lloguer"
+ },
+ {
   "id": "anunci_nou:11143",
   "tipus": "anunci_nou",
   "etiqueta": "Nou anunci al Registre",

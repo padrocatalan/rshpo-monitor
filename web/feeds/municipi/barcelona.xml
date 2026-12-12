@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
+<title>Pisos de Protecció Oficial · Barcelona</title>
+<id>urn:rshpo:municipi:barcelona</id>
+<link rel="alternate" href="https://padrocatalan.github.io/rshpo-monitor/"/>
+<link rel="self" href="https://padrocatalan.github.io/rshpo-monitor/feeds/municipi/barcelona.xml"/>
+<updated>2026-12-12T05:55:45Z</updated>
+<author><name>Pisos de Protecció Oficial (eina ciutadana no oficial)</name></author>
+<entry><title>Anunci Inici Procediment d'Adjudicació de 56 habitatges d'HPO en règim de lloguer situats al carrer Cal Cisó, 44-48 de Barcelona.</title><id>urn:rshpo:anunci_nou:11202</id><link href="https://www.registresolicitants.cat/files/File/BASES_MARINA_PRAT_VERMELL_S10_P15_VDEF.pdf"/><updated>2026-12-12T05:55:45Z</updated><published>2026-12-11T00:00:00Z</published><category term="Barcelona"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 56 habitatges d'HPO en règim de lloguer situats al carrer Cal Cisó, 44-48 de Barcelona.</summary></entry>
+</feed>

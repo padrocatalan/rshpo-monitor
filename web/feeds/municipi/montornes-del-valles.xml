@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
+<title>Pisos de Protecció Oficial · Montornès del Vallès</title>
+<id>urn:rshpo:municipi:montornes-del-valles</id>
+<link rel="alternate" href="https://padrocatalan.github.io/rshpo-monitor/"/>
+<link rel="self" href="https://padrocatalan.github.io/rshpo-monitor/feeds/municipi/montornes-del-valles.xml"/>
+<updated>2026-12-12T05:55:43Z</updated>
+<author><name>Pisos de Protecció Oficial (eina ciutadana no oficial)</name></author>
+<entry><title>Anunci Inici Procediment d'Adjudicació de 40 habitatges d'HPO en règim de lloguer ubicats al carrer Vallromanes, 16-24 de Montornès del Vallès.</title><id>urn:rshpo:anunci_nou:11182</id><link href="https://www.registresolicitants.cat/files/File/_Bases%20Adjudicacio_Montornes_v12_QD_ok.pdf"/><updated>2026-12-12T05:55:43Z</updated><published>2026-12-11T00:00:00Z</published><category term="Montornès del Vallès"/><category term="lloguer"/><category term="anunci_nou"/><summary>Anunci Inici Procediment d'Adjudicació de 40 habitatges d'HPO en règim de lloguer ubicats al carrer Vallromanes, 16-24 de Montornès del Vallès.</summary></entry>
+</feed>
