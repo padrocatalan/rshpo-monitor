@@ -1,5 +1,27 @@
 [
  {
+  "id": 11243,
+  "data": "2026-12-15",
+  "titol": "Anunci Inici Procediment d'Adjudicació d'11 habitatges d'HPO de venda promoguts per LANDCOMPANY 2020, S.L.U al municipi de Vilafranca del Penedès.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/261215%20%20Bases%20VPO%20LandCo%20Vilafranca%20Def.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11243",
+  "detectat": "2026-12-15T23:14:21Z",
+  "tipus": "inici",
+  "regim": "venda",
+  "habitatges": 11,
+  "municipi": "Vilafranca del Penedès",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "LANDCOMPANY 2020, S.L.U",
+  "tipus_promotor": "privat"
+ },
+ {
   "id": 11223,
   "data": "2026-12-14",
   "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per HPO LA BOBILA SL a Cambrils. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
