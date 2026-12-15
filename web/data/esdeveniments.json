@@ -1,5 +1,17 @@
 [
  {
+  "id": "anunci_nou:11223",
+  "tipus": "anunci_nou",
+  "etiqueta": "Nou anunci al Registre",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per HPO LA BOBILA SL a Cambrils. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "detectat": "2026-12-15T01:53:42Z",
+  "data": "2026-12-14",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11223",
+  "municipi": "Cambrils",
+  "regim": "venda",
+  "modalitat": "compra"
+ },
+ {
   "id": "anunci_nou:11202",
   "tipus": "anunci_nou",
   "etiqueta": "Nou anunci al Registre",

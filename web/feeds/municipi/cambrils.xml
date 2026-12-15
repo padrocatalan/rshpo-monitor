@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ca">
+<title>Pisos de Protecció Oficial · Cambrils</title>
+<id>urn:rshpo:municipi:cambrils</id>
+<link rel="alternate" href="https://padrocatalan.github.io/rshpo-monitor/"/>
+<link rel="self" href="https://padrocatalan.github.io/rshpo-monitor/feeds/municipi/cambrils.xml"/>
+<updated>2026-12-15T01:53:42Z</updated>
+<author><name>Pisos de Protecció Oficial (eina ciutadana no oficial)</name></author>
+<entry><title>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per HPO LA BOBILA SL a Cambrils. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.</title><id>urn:rshpo:anunci_nou:11223</id><link href="https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11223"/><updated>2026-12-15T01:53:42Z</updated><published>2026-12-14T00:00:00Z</published><category term="Cambrils"/><category term="venda"/><category term="anunci_nou"/><summary>ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per HPO LA BOBILA SL a Cambrils. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.</summary></entry>
+</feed>

@@ -1,5 +1,22 @@
 [
  {
+  "id": 11223,
+  "data": "2026-12-14",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per HPO LA BOBILA SL a Cambrils. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11223",
+  "detectat": "2026-12-15T01:53:42Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Cambrils",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "HPO LA BOBILA SL",
+  "tipus_promotor": "privat"
+ },
+ {
   "id": 11202,
   "data": "2026-12-11",
   "titol": "Anunci Inici Procediment d'Adjudicació de 56 habitatges d'HPO en règim de lloguer situats al carrer Cal Cisó, 44-48 de Barcelona.",
