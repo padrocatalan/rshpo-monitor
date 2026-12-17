@@ -1,5 +1,22 @@
 [
  {
+  "id": 11262,
+  "data": "2026-12-17",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per AVI RIERA 2022 SL a Vilassar de Dalt. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11262",
+  "detectat": "2026-12-17T09:56:45Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Vilassar de Dalt",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "AVI RIERA 2022 SL",
+  "tipus_promotor": "privat"
+ },
+ {
   "id": 11243,
   "data": "2026-12-15",
   "titol": "Anunci Inici Procediment d'Adjudicació d'11 habitatges d'HPO de venda promoguts per LANDCOMPANY 2020, S.L.U al municipi de Vilafranca del Penedès.",
