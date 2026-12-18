@@ -1,5 +1,15 @@
 [
  {
+  "id": "gencat_noticia:944d9ccad5a7",
+  "tipus": "gencat_noticia",
+  "etiqueta": "Notícia d'habitatge (Generalitat)",
+  "titol": "Reus construirà 190 pisos amb protecció oficial a l'entorn de Pich Aguilera",
+  "detectat": "2026-12-18T12:51:51Z",
+  "url": "https://govern.cat/salapremsa/notes-premsa/906400/reus-construira-190-pisos-proteccio-oficial-lentorn-pich-aguilera",
+  "data": "2026-12-18",
+  "text": "Aprovada una modificació del planejament que preveu destinar tot el sostre residencial nou de l’àrea Pich Aguilera a pisos protegits, així com protegir part de l’antiga sedera i reconèixer també part de les instal·lacions existents de l’IES Baix Camp com a equipament."
+ },
+ {
   "id": "anunci_nou:11262",
   "tipus": "anunci_nou",
   "etiqueta": "Nou anunci al Registre",
