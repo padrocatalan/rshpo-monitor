@@ -1,5 +1,15 @@
 [
  {
+  "id": "gencat_noticia:452f165a09e8",
+  "tipus": "gencat_noticia",
+  "etiqueta": "Notícia d'habitatge (Generalitat)",
+  "titol": "L'INCASÒL inicia les obres per construir 48 habitatges de protecció oficial a Girona",
+  "detectat": "2026-12-21T21:06:47Z",
+  "url": "https://govern.cat/salapremsa/notes-premsa/907304/lincasol-inicia-obres-construir-48-habitatges-proteccio-oficial-girona",
+  "data": "2026-12-19",
+  "text": "Es tracta dels dos primers edificis d’una promoció de tres situats al barri gironí de Domeny. L’INCASÒL invertirà 11,5 milions d’euros en aquests treballs, que s’espera que es puguin acabar l’any 2028."
+ },
+ {
   "id": "gencat_noticia:944d9ccad5a7",
   "tipus": "gencat_noticia",
   "etiqueta": "Notícia d'habitatge (Generalitat)",
