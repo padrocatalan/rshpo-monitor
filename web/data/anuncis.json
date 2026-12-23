@@ -1,5 +1,44 @@
 [
  {
+  "id": 11284,
+  "data": "2026-12-23",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 4 habitatges d'HPO en règim de lloguer promoguts per ARRENDAMIENTOS Y BIENES INMUEBLES, SL al municipi de Molins de Rei.",
+  "documents": [
+   {
+    "nom": "Document",
+    "url": "https://www.registresolicitants.cat/files/File/Bases%20adjudicacio%20Terraple92_definitiva%20firmada.pdf"
+   }
+  ],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11284",
+  "detectat": "2026-12-23T10:09:43Z",
+  "tipus": "inici",
+  "regim": "lloguer",
+  "habitatges": 4,
+  "municipi": "Molins de Rei",
+  "modalitat": "lloguer",
+  "qualificacio": null,
+  "promotor": "ARRENDAMIENTOS Y BIENES INMUEBLES, SL",
+  "tipus_promotor": "privat"
+ },
+ {
+  "id": 11283,
+  "data": "2026-12-23",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per INDORE PROYCO SL a Mataró. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "documents": [],
+  "cos": "",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11283",
+  "detectat": "2026-12-23T10:09:45Z",
+  "tipus": "alerta",
+  "regim": "venda",
+  "habitatges": null,
+  "municipi": "Mataró",
+  "modalitat": "compra",
+  "qualificacio": null,
+  "promotor": "INDORE PROYCO SL",
+  "tipus_promotor": "privat"
+ },
+ {
   "id": 11262,
   "data": "2026-12-17",
   "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per AVI RIERA 2022 SL a Vilassar de Dalt. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",

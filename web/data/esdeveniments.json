@@ -1,5 +1,29 @@
 [
  {
+  "id": "anunci_nou:11283",
+  "tipus": "anunci_nou",
+  "etiqueta": "Nou anunci al Registre",
+  "titol": "ALERTA: Propera adjudicació d'habitatges d'HPO de venda promoguts per INDORE PROYCO SL a Mataró. En el termini de 60 dies es publicarà l'anunci amb els detalls i on es recollirà el procediment d'adjudicació.",
+  "detectat": "2026-12-23T10:09:45Z",
+  "data": "2026-12-23",
+  "url": "https://www.registresolicitants.cat/registre/noticias/03_noticias_detalle.jsp?idNoticia=11283",
+  "municipi": "Mataró",
+  "regim": "venda",
+  "modalitat": "compra"
+ },
+ {
+  "id": "anunci_nou:11284",
+  "tipus": "anunci_nou",
+  "etiqueta": "Nou anunci al Registre",
+  "titol": "Anunci Inici Procediment d'Adjudicació de 4 habitatges d'HPO en règim de lloguer promoguts per ARRENDAMIENTOS Y BIENES INMUEBLES, SL al municipi de Molins de Rei.",
+  "detectat": "2026-12-23T10:09:43Z",
+  "data": "2026-12-23",
+  "url": "https://www.registresolicitants.cat/files/File/Bases%20adjudicacio%20Terraple92_definitiva%20firmada.pdf",
+  "municipi": "Molins de Rei",
+  "regim": "lloguer",
+  "modalitat": "lloguer"
+ },
+ {
   "id": "gencat_noticia:452f165a09e8",
   "tipus": "gencat_noticia",
   "etiqueta": "Notícia d'habitatge (Generalitat)",
